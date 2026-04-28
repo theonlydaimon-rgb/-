@@ -1,0 +1,37 @@
+﻿[2026-04-24 01:53:36] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=True, newsFilterMode=balanced
+[2026-04-24 01:53:36] [OK] backend reachable
+[2026-04-24 01:53:36] [OK] admin login ok: abo
+[2026-04-24 01:53:36] [OK] game type initialized
+[2026-04-24 01:53:36] [INFO] game type loaded: 22
+[2026-04-24 01:53:41] [INFO] loaded existing data: games=899, articleSource=1349, newsTitle=22, newsSource=22
+[2026-04-24 01:53:41] [INFO] game keyword loaded: 2070
+[2026-04-24 01:53:41] [INFO] repair existing guide articles start
+[2026-04-24 01:53:49] [INFO] guide repair progress: checked=35, updated=20
+[2026-04-24 01:53:54] [INFO] guide repair progress: checked=67, updated=40
+[2026-04-24 01:54:03] [INFO] guide repair progress: checked=95, updated=60
+[2026-04-24 01:54:11] [INFO] guide repair progress: checked=140, updated=80
+[2026-04-24 01:54:25] [INFO] guide repair progress: checked=180, updated=100
+[2026-04-24 01:54:46] [INFO] guide repair progress: checked=219, updated=120
+[2026-04-24 01:55:11] [INFO] guide repair progress: checked=255, updated=140
+[2026-04-24 01:55:31] [INFO] guide repair progress: checked=292, updated=160
+[2026-04-24 01:55:53] [INFO] guide repair progress: checked=333, updated=180
+[2026-04-24 01:56:11] [INFO] guide repair progress: checked=373, updated=200
+[2026-04-24 01:56:31] [INFO] guide repair progress: checked=404, updated=220
+[2026-04-24 01:56:58] [INFO] guide repair progress: checked=441, updated=240
+[2026-04-24 01:57:07] [INFO] guide repair by source summary: checked=449, updated=244
+[2026-04-24 01:57:07] [INFO] bangumi summary: seen=0, skippedNoName=0, keptNonCnName=0
+[2026-04-24 01:57:07] [INFO] type corrected summary: game=0, article=0
+[2026-04-24 01:57:07] [INFO] cover summary: defaultFallback=0, gameCoverCorrected=0, articleCoverCorrected=0
+[2026-04-24 01:57:07] [INFO] repair default cover start
+[2026-04-24 01:57:07] [INFO] repair default cover summary: checked=0, failed=0, gameCoverCorrected=0, articleCoverCorrected=0
+[2026-04-24 01:57:08] [INFO] article type sync by name summary: updated=0, failed=0
+[2026-04-24 01:57:08] [INFO] guide game pool prepared: 899, game keyword now: 2070
+[2026-04-24 01:57:08] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=4
+[2026-04-24 01:57:09] [INFO] news list parsed: https://www.gamersky.com/news/, added=1
+[2026-04-24 01:57:09] [INFO] news list parsed: https://www.gamersky.com/ent/, added=1
+[2026-04-24 01:57:09] [INFO] news parsed: 《刺客信条4：黑旗 记忆重置》实机公布！7月9日发售 248元 => cover=1, contentLen=12604, textLen=278, imgCount=37
+[2026-04-24 01:57:09] [OK] news inserted: 《刺客信条4：黑旗 记忆重置》实机公布！7月9日发售 248元
+[2026-04-24 01:57:10] [INFO] news parsed: 44度高温！印度新德里向学校下达喝水令 => cover=1, contentLen=1328, textLen=366, imgCount=3
+[2026-04-24 01:57:10] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-24 01:57:10] [INFO] END cn content sync, gameInserted=0, articleInserted=0, articleUpdated=244, newsInserted=1, newsUpdated=0, skipped=1, failed=0
+[2026-04-24 01:57:10] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260424-015336.log

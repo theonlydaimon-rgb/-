@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>交流论坛</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/theme.css" />
+  <link rel="stylesheet" href="../../css/common.css" />
+  <style>
+    body {
+      margin: 0;
+      color: #e2e8f0;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(45, 212, 191, 0.16), transparent 24%),
+        radial-gradient(circle at 90% 20%, rgba(56, 189, 248, 0.16), transparent 24%),
+        linear-gradient(180deg, #060d1d 0%, #0f172a 100%);
+    }
+    .forum-shell {
+      width: min(1200px, calc(100% - 28px));
+      margin: 18px auto 34px;
+    }
+    #swiper {
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 16px 40px rgba(2, 8, 23, 0.36);
+    }
+    #swiper .layui-carousel-ind ul {
+      background: rgba(2, 8, 23, 0.45);
+      border-radius: 999px;
+      padding: 4px 8px;
+    }
+    #swiper .layui-carousel-ind li {
+      width: 14px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.65);
+    }
+    #swiper .layui-carousel-ind li.layui-this {
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .header-card {
+      margin-top: 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: linear-gradient(130deg, rgba(15, 23, 42, 0.84), rgba(2, 6, 23, 0.72));
+      padding: 20px;
+      box-shadow: 0 14px 34px rgba(2, 8, 23, 0.34);
+    }
+    .header-card .title {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .header-card .desc {
+      margin: 8px 0 0;
+      color: #94a3b8;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+    .toolbar {
+      margin-top: 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(2, 6, 23, 0.62);
+      padding: 12px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .toolbar input,
+    .toolbar select {
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      background: rgba(15, 23, 42, 0.66);
+      color: #e2e8f0;
+      padding: 0 14px;
+      min-width: 180px;
+      outline: none;
+    }
+    .toolbar button {
+      height: 42px;
+      border-radius: 999px;
+      border: 0;
+      padding: 0 18px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn-main {
+      color: #031321;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .btn-sub {
+      color: #dbeafe;
+      border: 1px solid rgba(148, 163, 184, 0.5) !important;
+      background: rgba(15, 23, 42, 0.66);
+    }
+    .forum-list {
+      margin-top: 14px;
+      display: grid;
+      gap: 10px;
+    }
+    .forum-item {
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.26);
+      background: rgba(2, 6, 23, 0.58);
+      padding: 14px;
+      cursor: pointer;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .forum-item:hover {
+      transform: translateY(-1px);
+      border-color: rgba(45, 212, 191, 0.6);
+    }
+    .forum-title {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.35;
+      color: #e2e8f0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .forum-content {
+      margin: 0;
+      color: #94a3b8;
+      font-size: 14px;
+      line-height: 1.75;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .forum-meta {
+      margin-top: 10px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: #67e8f9;
+    }
+    .forum-status {
+      border-radius: 999px;
+      padding: 3px 10px;
+      border: 1px solid rgba(148, 163, 184, 0.45);
+    }
+    .forum-status.public {
+      color: #bbf7d0;
+      border-color: rgba(34, 197, 94, 0.5);
+      background: rgba(34, 197, 94, 0.16);
+    }
+    .forum-status.private {
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.14);
+    }
+    .empty {
+      margin-top: 14px;
+      border: 1px dashed rgba(148, 163, 184, 0.42);
+      border-radius: 14px;
+      text-align: center;
+      color: #94a3b8;
+      padding: 28px 12px;
+    }
+    .pager {
+      margin-top: 12px;
+      text-align: center;
+    }
+    .layui-laypage .layui-laypage-curr .layui-laypage-em {
+      background-color: #38bdf8;
+    }
+    @media (max-width: 768px) {
+      .forum-shell {
+        width: calc(100% - 16px);
+      }
+      .header-card .title {
+        font-size: 24px;
+      }
+      .forum-title {
+        font-size: 19px;
+      }
+      .toolbar {
+        padding: 10px;
+      }
+      .toolbar input,
+      .toolbar select {
+        min-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="forum-shell">
+    <div class="layui-carousel" id="swiper">
+      <div carousel-item id="swiper-item">
+        <div v-for="(item,index) in swiperList" :key="index">
+          <img style="width:100%;height:100%;object-fit:cover;" :src="item.img" alt="banner" />
+        </div>
+      </div>
+    </div>
+
+    <div class="header-card">
+      <h1 class="title">交流论坛</h1>
+      <p class="desc">
+        帖子数据来自项目 forum 表。支持按标题关键词和帖子状态筛选，点击帖子即可进入详情查看完整内容和评论回复。
+      </p>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" id="title" placeholder="输入帖子标题关键词">
+      <select id="status">
+        <option value="">全部状态</option>
+        <option value="公开">仅公开</option>
+        <option value="私密">仅私密</option>
+      </select>
+      <button class="btn-main" id="btn-search" type="button">搜索帖子</button>
+      <button class="btn-sub" type="button" @click="jump('../forum/add.html')">发布帖子</button>
+      <button class="btn-sub" type="button" @click="jump('../forum/list-my.html')">我的发布</button>
+    </div>
+
+    <div v-if="dataList.length" class="forum-list">
+      <article class="forum-item" v-for="(item,index) in dataList" :key="index" @click="openDetail(item)">
+        <h3 class="forum-title">{{ item.title || '未命名帖子' }}</h3>
+        <p class="forum-content">{{ brief(item.content, 110) }}</p>
+        <div class="forum-meta">
+          <span>发布人 {{ item.username || '匿名用户' }}</span>
+          <span class="forum-status" :class="statusClass(item.isdone)">{{ statusText(item.isdone) }}</span>
+          <span>{{ item.addtime || '-' }}</span>
+        </div>
+      </article>
+    </div>
+    <div v-else class="empty">没有找到符合条件的帖子</div>
+
+    <div class="pager" id="pager"></div>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script>
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        swiperList: [{ img: '../../img/banner.jpg' }],
+        dataList: [],
+        total: 0,
+        pageSize: 10,
+        page: 1,
+        keyword: '',
+        status: '',
+        baseurl: ''
+      },
+      methods: {
+        jump: function(url) {
+          jump(url)
+        },
+        stripHtml: function(val) {
+          if (!val) return '';
+          return String(val)
+            .replace(/<[^>]*>/g, ' ')
+            .replace(/&nbsp;/g, ' ')
+            .replace(/\s+/g, ' ')
+            .trim();
+        },
+        brief: function(val, len) {
+          var text = this.stripHtml(val);
+          if (!text) return '暂无内容';
+          var maxLen = len || 80;
+          return text.length > maxLen ? text.substring(0, maxLen) + '...' : text;
+        },
+        statusText: function(status) {
+          var raw = (status || '').toString();
+          if (!raw) return '公开';
+          if (/(关|private|closed|鍏抽棴)/i.test(raw)) return '私密';
+          return '公开';
+        },
+        statusClass: function(status) {
+          return this.statusText(status) === '私密' ? 'private' : 'public';
+        },
+        openDetail: function(item) {
+          if (!item || !item.id) return;
+          this.jump('../forum/detail.html?id=' + item.id);
+        },
+        requestStatusValue: function() {
+          if (this.status === '公开') return '公开';
+          if (this.status === '私密') return '关闭';
+          return '';
+        },
+        loadPosts: function(targetPage) {
+          var req = {
+            page: targetPage || 1,
+            limit: this.pageSize,
+            parentid: 0,
+            sort: 'addtime',
+            order: 'desc'
+          };
+          if (this.keyword) {
+            req.title = '%' + this.keyword + '%';
+          }
+          var statusValue = this.requestStatusValue();
+          if (statusValue) {
+            req.isdone = statusValue;
+          }
+          var self = this;
+          layui.http.request('forum/flist', 'get', req, function(res) {
+            var data = res && res.data ? res.data : {};
+            self.dataList = data.list || [];
+            self.total = data.total || 0;
+            self.page = targetPage || 1;
+            self.renderPager();
+          });
+        },
+        renderPager: function() {
+          var self = this;
+          layui.laypage.render({
+            elem: 'pager',
+            count: self.total,
+            limit: self.pageSize,
+            curr: self.page,
+            groups: 5,
+            layout: ['prev', 'page', 'next'],
+            jump: function(obj, first) {
+              if (!first) {
+                self.loadPosts(obj.curr);
+              }
+            }
+          });
+        },
+        initSwiper: function() {
+          layui.http.request('config/list', 'get', { page: 1, limit: 6 }, function(res) {
+            var rows = res && res.data && res.data.list ? res.data.list : [];
+            var banners = [];
+            for (var i = 0; i < rows.length; i++) {
+              var item = rows[i];
+              if (item && item.value) {
+                banners.push({ img: layui.http.baseurl + item.value });
+              }
+            }
+            if (!banners.length) {
+              banners.push({ img: '../../img/banner.jpg' });
+            }
+            vue.swiperList = banners;
+            vue.$nextTick(function() {
+              layui.carousel.render({
+                elem: '#swiper',
+                width: '100%',
+                height: '240px',
+                arrow: 'hover',
+                anim: 'fade',
+                autoplay: true,
+                interval: 3200,
+                indicator: 'inside'
+              });
+            });
+          });
+        }
+      }
+    });
+
+    layui.use(['carousel', 'laypage', 'http', 'jquery'], function() {
+      var jquery = layui.jquery;
+      vue.baseurl = layui.http.baseurl;
+      vue.initSwiper();
+      vue.loadPosts(1);
+
+      jquery('#btn-search').click(function() {
+        vue.keyword = (jquery('#title').val() || '').trim();
+        vue.status = (jquery('#status').val() || '').trim();
+        vue.loadPosts(1);
+      });
+    });
+  </script>
+</body>
+</html>

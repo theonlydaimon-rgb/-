@@ -1,0 +1,9 @@
+﻿[2026-04-23 12:24:34] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=True
+[2026-04-23 12:24:34] [OK] backend reachable
+[2026-04-23 12:24:34] [OK] admin login ok: abo
+[2026-04-23 12:24:34] [OK] game type initialized
+[2026-04-23 12:24:34] [INFO] loaded existing data: games=0, articleSource=0, newsTitle=0, newsSource=0
+[2026-04-23 12:24:34] [INFO] game keyword loaded: 0
+[2026-04-23 12:24:46] [INFO] bangumi page offset=0, count=10
+[2026-04-23 12:24:46] [INFO] guide game pool prepared: 0, game keyword now: 0
+[2026-04-23 12:24:46] [INFO] guide fill start: min=5, max=10, searchPagesPerGame=2

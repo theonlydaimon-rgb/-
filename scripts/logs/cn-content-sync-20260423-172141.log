@@ -1,0 +1,194 @@
+﻿[2026-04-23 17:21:41] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=False, newsFilterMode=balanced
+[2026-04-23 17:21:41] [OK] backend reachable
+[2026-04-23 17:21:41] [OK] admin login ok: abo
+[2026-04-23 17:21:41] [OK] game type initialized
+[2026-04-23 17:21:41] [INFO] game type loaded: 22
+[2026-04-23 17:21:44] [INFO] loaded existing data: games=899, articleSource=1193, newsTitle=23, newsSource=23
+[2026-04-23 17:21:44] [INFO] game keyword loaded: 2070
+[2026-04-23 17:21:55] [INFO] bangumi page offset=0, count=30
+[2026-04-23 17:21:58] [INFO] bangumi page offset=30, count=30
+[2026-04-23 17:22:01] [INFO] bangumi page offset=60, count=30
+[2026-04-23 17:22:04] [INFO] bangumi page offset=90, count=30
+[2026-04-23 17:22:07] [INFO] bangumi page offset=120, count=30
+[2026-04-23 17:22:10] [INFO] bangumi page offset=150, count=30
+[2026-04-23 17:22:13] [INFO] bangumi page offset=180, count=30
+[2026-04-23 17:22:13] [OK] article inserted: 絶対音感オトダマスター
+[2026-04-23 17:22:13] [OK] article inserted: 圣洁传说
+[2026-04-23 17:22:13] [OK] article inserted: 失落的魔法
+[2026-04-23 17:22:13] [OK] article inserted: コンタクト
+[2026-04-23 17:22:13] [OK] article inserted: ダンジョンエクスプローラー 邪神の領域
+[2026-04-23 17:22:17] [INFO] bangumi page offset=210, count=30
+[2026-04-23 17:22:17] [OK] article inserted: SD高达G世纪 DS
+[2026-04-23 17:22:17] [OK] article inserted: 我们的太阳DS·强哥与萨巴塔
+[2026-04-23 17:22:17] [OK] article inserted: 降魔霊符伝イヅナ ぐっどぷらいす
+[2026-04-23 17:22:17] [OK] article inserted: 降魔灵符传
+[2026-04-23 17:22:17] [OK] article inserted: ロンドニアンゴシックス ~迷宮のロリィタ~
+[2026-04-23 17:22:17] [OK] article inserted: 生存之子 迷失蔚蓝
+[2026-04-23 17:22:17] [OK] article inserted: 冒険王ビィト ヴァンデル バーサス バスターズ
+[2026-04-23 17:22:17] [OK] article inserted: 翼·年代记
+[2026-04-23 17:22:17] [OK] article inserted: メルへヴン -カルデアの悪魔-
+[2026-04-23 17:22:17] [OK] article inserted: 翼·年代记 Vol.2
+[2026-04-23 17:22:17] [OK] article inserted: TAO~魔物の塔と魔法の卵~
+[2026-04-23 17:22:17] [OK] article inserted: 女神异闻录4
+[2026-04-23 17:22:17] [OK] article inserted: 足球经理2009
+[2026-04-23 17:22:17] [OK] article inserted: 偶像大师 Live for You！
+[2026-04-23 17:22:17] [OK] article inserted: 命令与征服3：泰伯利亚战争
+[2026-04-23 17:22:17] [OK] article inserted: 半衰期：反恐精英
+[2026-04-23 17:22:17] [OK] article inserted: 战地2
+[2026-04-23 17:22:17] [OK] article inserted: 暗黑破坏神Ⅱ：毁灭之王
+[2026-04-23 17:22:17] [OK] article inserted: VOCALOID2 角色主唱系列 CV01 初音未來
+[2026-04-23 17:22:17] [OK] article inserted: VOCALOID2 角色主唱系列 CV02 镜音铃・连
+[2026-04-23 17:22:17] [OK] article inserted: 火爆狂飙：天堂
+[2026-04-23 17:22:17] [OK] article inserted: 极限竞速2
+[2026-04-23 17:22:20] [INFO] bangumi page offset=240, count=30
+[2026-04-23 17:22:20] [OK] article inserted: 皇牌空战6 解放的战火
+[2026-04-23 17:22:20] [OK] article inserted: 世界街头赛车3
+[2026-04-23 17:22:20] [OK] article inserted: 光环3
+[2026-04-23 17:22:20] [OK] article inserted: 刺客信条
+[2026-04-23 17:22:20] [OK] article inserted: 战地：叛逆连队
+[2026-04-23 17:22:20] [OK] article inserted: 无间战神
+[2026-04-23 17:22:20] [OK] article inserted: 忍者龙剑传2
+[2026-04-23 17:22:20] [OK] article inserted: 使命召唤2
+[2026-04-23 17:22:20] [OK] article inserted: 彩虹六号：维加斯2
+[2026-04-23 17:22:20] [OK] article inserted: 生化奇兵
+[2026-04-23 17:22:20] [OK] article inserted: 战争机器2
+[2026-04-23 17:22:20] [OK] article inserted: 辐射3
+[2026-04-23 17:22:20] [OK] article inserted: 鬼泣4
+[2026-04-23 17:22:20] [OK] article inserted: 黑暗
+[2026-04-23 17:22:20] [OK] article inserted: 钢铁侠
+[2026-04-23 17:22:20] [OK] article inserted: 火爆玫瑰XX
+[2026-04-23 17:22:20] [OK] article inserted: 死或生4
+[2026-04-23 17:22:20] [OK] article inserted: 杀手俱乐部
+[2026-04-23 17:22:20] [OK] article inserted: 教父
+[2026-04-23 17:22:20] [OK] article inserted: 维京人：神域之战
+[2026-04-23 17:22:20] [OK] article inserted: 掠食 (2006)
+[2026-04-23 17:22:20] [OK] article inserted: 杀手4：血钱
+[2026-04-23 17:22:20] [OK] article inserted: VR战士5
+[2026-04-23 17:22:20] [OK] article inserted: 黑暗地带51区
+[2026-04-23 17:22:23] [INFO] bangumi page offset=270, count=30
+[2026-04-23 17:22:23] [OK] article inserted: 极度恐慌 文档
+[2026-04-23 17:22:23] [OK] article inserted: 梦幻之星 宇宙
+[2026-04-23 17:22:23] [OK] article inserted: 狂野西部
+[2026-04-23 17:22:23] [OK] article inserted: 孤岛惊魂2
+[2026-04-23 17:22:23] [OK] article inserted: 细胞分裂：双重间谍
+[2026-04-23 17:22:23] [OK] article inserted: 宇宙战争：地球突袭战
+[2026-04-23 17:22:23] [OK] article inserted: 全副武装
+[2026-04-23 17:22:23] [OK] article inserted: 雷神之锤4
+[2026-04-23 17:22:23] [OK] article inserted: 街头霸王4
+[2026-04-23 17:22:23] [OK] article inserted: X战警：官方游戏
+[2026-04-23 17:22:23] [OK] article inserted: 蜘蛛侠 3
+[2026-04-23 17:22:23] [OK] article inserted: 神鬼寓言2
+[2026-04-23 17:22:23] [OK] article inserted: 上古卷轴4：湮灭
+[2026-04-23 17:22:23] [OK] article inserted: 失落的奥德赛
+[2026-04-23 17:22:23] [OK] article inserted: 蓝龙
+[2026-04-23 17:22:23] [OK] article inserted: 最终幻想11
+[2026-04-23 17:22:23] [OK] article inserted: 炽焰帝国：毁灭之环
+[2026-04-23 17:22:23] [OK] article inserted: 最终幻想13
+[2026-04-23 17:22:23] [OK] article inserted: 命令与征服3：凯恩之怒（XBOX360版）
+[2026-04-23 17:22:23] [OK] article inserted: 正当防卫
+[2026-04-23 17:22:23] [OK] article inserted: Superman Returns
+[2026-04-23 17:22:23] [OK] article inserted: 星际迷航：遗产
+[2026-04-23 17:22:23] [OK] article inserted: 失落的星球：极限状态
+[2026-04-23 17:22:23] [OK] article inserted: 镇压
+[2026-04-23 17:22:23] [OK] article inserted: 精灵宝可梦 绿宝石
+[2026-04-23 17:22:26] [INFO] bangumi page offset=300, count=30
+[2026-04-23 17:22:26] [OK] article inserted: 精灵宝可梦 火红
+[2026-04-23 17:22:26] [OK] article inserted: 精灵宝可梦 蓝宝石
+[2026-04-23 17:22:26] [OK] article inserted: 精灵宝可梦 红宝石
+[2026-04-23 17:22:26] [OK] article inserted: 超级马力欧兄弟3
+[2026-04-23 17:22:26] [OK] article inserted: 王国之心 记忆之链
+[2026-04-23 17:22:27] [OK] article inserted: 最终幻想6
+[2026-04-23 17:22:27] [OK] article inserted: 最终幻想5
+[2026-04-23 17:22:27] [OK] article inserted: 最终幻想1+2
+[2026-04-23 17:22:27] [OK] article inserted: 超级马力欧USA
+[2026-04-23 17:22:27] [OK] article inserted: 耀西岛
+[2026-04-23 17:22:27] [OK] article inserted: 赛车总动员
+[2026-04-23 17:22:27] [OK] article inserted: 火焰之纹章 圣魔之光石
+[2026-04-23 17:22:27] [OK] article inserted: 黄金太阳 开启的封印
+[2026-04-23 17:22:27] [OK] article inserted: 黄金太阳 失落的时代
+[2026-04-23 17:22:27] [OK] article inserted: 最终幻想战略版Advance
+[2026-04-23 17:22:27] [OK] article inserted: 密特罗德 零点任务
+[2026-04-23 17:22:27] [OK] article inserted: 密特罗德 融合
+[2026-04-23 17:22:27] [OK] article inserted: 星之卡比 梦之泉DX
+[2026-04-23 17:22:27] [OK] article inserted: 马力欧医生
+[2026-04-23 17:22:27] [OK] article inserted: 高级战争2：黑洞的崛起
+[2026-04-23 17:22:27] [OK] article inserted: 恶魔城 月之轮回
+[2026-04-23 17:22:27] [OK] article inserted: 恶魔城 晓月圆舞曲
+[2026-04-23 17:22:27] [OK] article inserted: 索尼克進化3
+[2026-04-23 17:22:30] [INFO] bangumi page offset=330, count=30
+[2026-04-23 17:22:30] [OK] article inserted: 索尼克 战斗
+[2026-04-23 17:22:30] [OK] article inserted: 索尼克進化2
+[2026-04-23 17:22:30] [OK] article inserted: 马里奥高尔夫巡回赛
+[2026-04-23 17:22:30] [OK] article inserted: 马里奥网球Advance
+[2026-04-23 17:22:30] [OK] article inserted: 高级战争
+[2026-04-23 17:22:30] [OK] article inserted: 指环王：双塔奇兵
+[2026-04-23 17:22:30] [OK] article inserted: 幻想传说
+[2026-04-23 17:22:30] [OK] article inserted: 召唤之夜 铸剑物语2
+[2026-04-23 17:22:30] [OK] article inserted: 超级机器人大战OG2
+[2026-04-23 17:22:30] [OK] article inserted: 超级机器人大战OG
+[2026-04-23 17:22:30] [OK] article inserted: 召唤之夜 铸剑物语
+[2026-04-23 17:22:30] [OK] article inserted: 皇家骑士团外传：罗迪斯的骑士
+[2026-04-23 17:22:30] [OK] article inserted: 战国婆娑罗
+[2026-04-23 17:22:30] [OK] article inserted: 战国Basara X
+[2026-04-23 17:22:30] [OK] article inserted: 无冬之夜2
+[2026-04-23 17:22:30] [OK] article inserted: 波斯王子
+[2026-04-23 17:22:30] [OK] article inserted: 英雄传说：空之轨迹 the 3rd
+[2026-04-23 17:22:30] [OK] article inserted: 血狮
+[2026-04-23 17:22:30] [OK] article inserted: 三国志11
+[2026-04-23 17:22:30] [OK] article inserted: 女仆咖啡帕露菲
+[2026-04-23 17:22:30] [OK] article inserted: 星之梦
+[2026-04-23 17:22:30] [OK] article inserted: 秘密游戏 杀手皇后
+[2026-04-23 17:22:30] [OK] article inserted: 多罗罗
+[2026-04-23 17:22:30] [OK] article inserted: 双星物语Ⅱ
+[2026-04-23 17:22:30] [OK] article inserted: 帝国时代II：征服者
+[2026-04-23 17:22:33] [INFO] bangumi page offset=360, count=30
+[2026-04-23 17:22:33] [OK] article inserted: 超级机器人大战W
+[2026-04-23 17:22:33] [OK] article inserted: Fate/hollow ataraxia
+[2026-04-23 17:22:33] [OK] article inserted: 生化危机5
+[2026-04-23 17:22:33] [OK] article inserted: 七龙战记
+[2026-04-23 17:22:33] [OK] article inserted: 女神异闻录 恶魔幸存者
+[2026-04-23 17:22:33] [OK] article inserted: 塞尔达传说：幻影沙漏
+[2026-04-23 17:22:33] [OK] article inserted: ヴァンパイア騎士DS
+[2026-04-23 17:22:33] [OK] article inserted: Fate/stay night
+[2026-04-23 17:22:33] [OK] article inserted: 黄昏旅馆：215房间
+[2026-04-23 17:22:33] [OK] article inserted: 最终幻想战略版A2 封穴的魔法书
+[2026-04-23 17:22:33] [OK] article inserted: 纸牌
+[2026-04-23 17:22:33] [OK] article inserted: 逆转裁判：复苏的逆转
+[2026-04-23 17:22:33] [OK] article inserted: 逆转裁判2
+[2026-04-23 17:22:33] [OK] article inserted: 扫雷
+[2026-04-23 17:22:33] [OK] article inserted: 逆转裁判3
+[2026-04-23 17:22:34] [OK] article inserted: 节奏天国
+[2026-04-23 17:22:34] [OK] article inserted: 俄罗斯方块 DS
+[2026-04-23 17:22:34] [OK] article inserted: 塞尔达传说：黄昏公主
+[2026-04-23 17:22:34] [OK] article inserted: 手舞足蹈瓦力欧制造
+[2026-04-23 17:22:34] [OK] article inserted: 雷顿教授与最后的时间旅行
+[2026-04-23 17:22:34] [OK] article inserted: 428 ～被封锁的涩谷～
+[2026-04-23 17:22:34] [OK] article inserted: 异色代码：R 记忆之门
+[2026-04-23 17:22:34] [OK] article inserted: 街 ~命运的交叉点~
+[2026-04-23 17:22:34] [OK] article inserted: 忌火起草
+[2026-04-23 17:22:37] [INFO] bangumi page offset=390, count=30
+[2026-04-23 17:22:37] [OK] article inserted: 恶魔城 苍月十字架
+[2026-04-23 17:22:37] [OK] article inserted: 世界传说 光明神话2
+[2026-04-23 17:22:37] [OK] article inserted: 发明工坊
+[2026-04-23 17:22:37] [OK] article inserted: 思乡之风
+[2026-04-23 17:22:37] [OK] article inserted: 索尼克编年史 ： 黑暗兄弟会
+[2026-04-23 17:22:37] [OK] article inserted: 忍者龙剑传：龙剑
+[2026-04-23 17:22:37] [OK] article inserted: Spore Creatures
+[2026-04-23 17:22:37] [OK] article inserted: 符文工房 -新牧场物语-
+[2026-04-23 17:22:40] [INFO] bangumi page offset=420, count=30
+[2026-04-23 17:22:44] [INFO] bangumi page offset=450, count=30
+[2026-04-23 17:22:47] [INFO] bangumi page offset=480, count=30
+[2026-04-23 17:22:50] [INFO] bangumi page offset=510, count=30
+[2026-04-23 17:22:53] [INFO] bangumi page offset=540, count=30
+[2026-04-23 17:22:56] [INFO] bangumi page offset=570, count=30
+[2026-04-23 17:22:56] [INFO] bangumi summary: seen=600, skippedNoName=0, keptNonCnName=38
+[2026-04-23 17:22:56] [INFO] type corrected summary: game=0, article=0
+[2026-04-23 17:22:59] [INFO] article type sync by name summary: updated=438, failed=0
+[2026-04-23 17:22:59] [INFO] guide game pool prepared: 899, game keyword now: 2070
+[2026-04-23 17:22:59] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=4
+[2026-04-23 17:22:59] [INFO] news list parsed: https://www.gamersky.com/news/, added=1
+[2026-04-23 17:22:59] [INFO] news list parsed: https://www.gamersky.com/ent/, added=1
+[2026-04-23 17:23:00] [INFO] news skipped(not game related): 她让士官长摘下头盔！微软高层震动：资深制作人离职
+[2026-04-23 17:23:00] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 17:23:00] [INFO] END cn content sync, gameInserted=0, articleInserted=156, newsInserted=0, skipped=2, failed=0
+[2026-04-23 17:23:00] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-172141.log

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>发表评论</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/theme.css" />
+  <link rel="stylesheet" href="../../css/common.css" />
+  <style>
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(45, 212, 191, 0.12), transparent 22%),
+        radial-gradient(circle at 90% 18%, rgba(56, 189, 248, 0.12), transparent 24%),
+        linear-gradient(180deg, #061022 0%, #0f172a 100%);
+      color: #e2e8f0;
+    }
+    .comment-shell {
+      padding: 14px;
+    }
+    .form-card {
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.72));
+      box-shadow: 0 12px 28px rgba(2, 8, 23, 0.32);
+      padding: 14px;
+    }
+    .form-card h2 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+    .form-card .desc {
+      margin: 6px 0 0;
+      color: #94a3b8;
+      font-size: 13px;
+    }
+    .layui-form {
+      margin-top: 10px;
+    }
+    .layui-textarea {
+      min-height: 150px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.46);
+      background: rgba(15, 23, 42, 0.66);
+      color: #e2e8f0;
+      line-height: 1.8;
+    }
+    .layui-textarea:focus {
+      border-color: rgba(56, 189, 248, 0.72) !important;
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.16);
+    }
+    .actions {
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .actions button {
+      border: 0;
+      border-radius: 999px;
+      height: 36px;
+      padding: 0 14px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .btn-main {
+      color: #031321;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .btn-sub {
+      color: #dbeafe;
+      border: 1px solid rgba(148, 163, 184, 0.52) !important;
+      background: rgba(15, 23, 42, 0.66);
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="comment-shell">
+    <section class="form-card">
+      <h2>发表评论</h2>
+      <p class="desc">评论会作为当前帖子下的子内容保存。</p>
+      <form class="layui-form">
+        <div class="layui-form-item layui-form-text">
+          <textarea name="content" required lay-verify="required" class="layui-textarea" placeholder="输入评论内容"></textarea>
+        </div>
+        <div class="actions">
+          <button type="reset" class="btn-sub">重置</button>
+          <button type="button" class="btn-main" lay-submit lay-filter="submitComment">提交评论</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script>
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        pid: ''
+      }
+    });
+
+    layui.use(['http', 'form'], function() {
+      var form = layui.form;
+      vue.pid = layui.http.getParam('pid') || '';
+
+      form.on('submit(submitComment)', function(data) {
+        var field = data.field || {};
+        field.username = localStorage.getItem('adminName') || '匿名用户';
+        field.userid = Number(localStorage.getItem('userid') || 0);
+        field.parentid = vue.pid;
+        layui.http.requestJson('forum/add', 'post', field, function() {
+          layui.layer.msg('评论成功', { time: 1200 }, function() {
+            if (window.parent) {
+              window.parent.location.reload();
+            } else {
+              window.location.reload();
+            }
+          });
+        });
+        return false;
+      });
+    });
+  </script>
+</body>
+</html>

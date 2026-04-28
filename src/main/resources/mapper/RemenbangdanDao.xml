@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.RemenbangdanDao">
+
+	<!-- 通用查询映射结果 -->
+	<resultMap id="BaseResultMap" type="com.entity.RemenbangdanEntity">
+		<id column="id" property="id" />
+		<result column="addtime" property="addtime" />
+		<result column="youxiid" property="youxiid" />
+		<result column="paiming" property="paiming" />
+		<result column="leixing" property="leixing" />
+		<result column="beizhu" property="beizhu" />
+		<result column="hotscore" property="hotscore" />
+	</resultMap>
+
+	<!-- 通用查询结果列 -->
+	<sql id="Base_Column_List">
+		id, addtime, youxiid, paiming, leixing, beizhu, hotscore
+	</sql>
+
+	<!-- 查询单个 -->
+	<select id="selectById" resultMap="BaseResultMap" parameterType="java.lang.Long">
+		select
+		<include refid="Base_Column_List" />
+		from remenbangdan
+		where id = #{id}
+	</select>
+
+	<!-- 查询指定行数据 -->
+	<select id="selectByMap" resultMap="BaseResultMap" parameterType="java.util.Map">
+		select
+		<include refid="Base_Column_List" />
+		from remenbangdan
+		where 1=1
+		<if test="leixing != null">
+			and leixing = #{leixing}
+		</if>
+		order by paiming asc
+	</select>
+
+	<!-- 统计数量 -->
+	<select id="count" parameterType="java.util.Map" resultType="java.lang.Integer">
+		select count(1) from remenbangdan
+		where 1=1
+		<if test="leixing != null">
+			and leixing = #{leixing}
+		</if>
+	</select>
+
+	<!-- 插入所有字段 -->
+	<insert id="insert" keyProperty="id" useGeneratedKeys="true" parameterType="com.entity.RemenbangdanEntity">
+		insert into remenbangdan
+		(id, addtime, youxiid, paiming, leixing, beizhu, hotscore)
+		values
+		(#{id}, #{addtime}, #{youxiid}, #{paiming}, #{leixing}, #{beizhu}, #{hotscore})
+	</insert>
+
+	<!-- 更新 -->
+	<update id="update" parameterType="com.entity.RemenbangdanEntity">
+		update remenbangdan
+		set
+		<if test="paiming != null">paiming = #{paiming},</if>
+		<if test="beizhu != null">beizhu = #{beizhu},</if>
+		<if test="hotscore != null">hotscore = #{hotscore}</if>
+		where id = #{id}
+	</update>
+
+	<!-- 删除 -->
+	<delete id="deleteByType" parameterType="java.lang.String">
+		delete from remenbangdan where leixing = #{leixing}
+	</delete>
+
+</mapper>

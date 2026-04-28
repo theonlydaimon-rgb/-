@@ -1,0 +1,841 @@
+﻿[2026-04-23 16:41:10] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=False, newsFilterMode=balanced
+[2026-04-23 16:41:10] [OK] backend reachable
+[2026-04-23 16:41:10] [OK] admin login ok: abo
+[2026-04-23 16:41:10] [OK] game type initialized
+[2026-04-23 16:41:10] [INFO] game type loaded: 10
+[2026-04-23 16:41:10] [OK] game type synced: 角色扮演
+[2026-04-23 16:41:10] [OK] game type synced: 射击
+[2026-04-23 16:41:10] [OK] game type synced: 动作
+[2026-04-23 16:41:10] [OK] game type synced: 策略
+[2026-04-23 16:41:10] [OK] game type synced: 模拟经营
+[2026-04-23 16:41:10] [OK] game type synced: 卡牌对战
+[2026-04-23 16:41:10] [OK] game type synced: 体育竞技
+[2026-04-23 16:41:10] [OK] game type synced: 竞速
+[2026-04-23 16:41:10] [OK] game type synced: 沙盒
+[2026-04-23 16:41:10] [OK] game type synced: 开放世界
+[2026-04-23 16:41:10] [OK] game type synced: 冒险
+[2026-04-23 16:41:10] [OK] game type synced: 其他
+[2026-04-23 16:41:13] [INFO] loaded existing data: games=600, articleSource=871, newsTitle=23, newsSource=23
+[2026-04-23 16:41:13] [INFO] game keyword loaded: 1415
+[2026-04-23 16:41:17] [INFO] bangumi page offset=0, count=30
+[2026-04-23 16:41:17] [OK] game type corrected: 军团要塞2 => 射击
+[2026-04-23 16:41:18] [OK] article inserted: 军团要塞2
+[2026-04-23 16:41:18] [OK] game type corrected: 虚幻竞技场3 => 射击
+[2026-04-23 16:41:18] [OK] article inserted: 虚幻竞技场3
+[2026-04-23 16:41:18] [OK] game type corrected: 节奏天国 金 => 动作
+[2026-04-23 16:41:18] [OK] article inserted: 节奏天国 金
+[2026-04-23 16:41:18] [OK] game type corrected: CLANNAD => 冒险
+[2026-04-23 16:41:18] [OK] article inserted: CLANNAD
+[2026-04-23 16:41:18] [OK] game type corrected: 潜龙谍影4 爱国者之枪 => 动作
+[2026-04-23 16:41:18] [OK] article inserted: 潜龙谍影4 爱国者之枪
+[2026-04-23 16:41:18] [OK] article inserted: 恶魔城 被夺走的刻印
+[2026-04-23 16:41:18] [OK] article inserted: 动物之森：城市大家庭
+[2026-04-23 16:41:18] [OK] game type corrected: 仙剑奇侠传 => 角色扮演
+[2026-04-23 16:41:18] [OK] article type corrected: 仙剑奇侠传 => 角色扮演
+[2026-04-23 16:41:18] [OK] game type corrected: 新仙剑奇侠传 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 新仙剑奇侠传
+[2026-04-23 16:41:18] [OK] article inserted: 仙剑奇侠传二
+[2026-04-23 16:41:18] [OK] article inserted: 仙剑奇侠传三
+[2026-04-23 16:41:18] [OK] article inserted: 仙剑奇侠传三外传·问情篇
+[2026-04-23 16:41:18] [OK] article inserted: 仙剑奇侠传四
+[2026-04-23 16:41:18] [OK] game type corrected: 超级机器人大战A 便携版 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 超级机器人大战A 便携版
+[2026-04-23 16:41:18] [OK] game type corrected: 魔兽争霸III：混乱之治 => 策略
+[2026-04-23 16:41:18] [OK] article inserted: 魔兽争霸III：混乱之治
+[2026-04-23 16:41:18] [OK] game type corrected: 宝石迷阵 2 => 策略
+[2026-04-23 16:41:18] [OK] article inserted: 宝石迷阵 2
+[2026-04-23 16:41:18] [OK] article inserted: 世界毁灭 被引导的意志
+[2026-04-23 16:41:18] [OK] article inserted: 无尽的未知
+[2026-04-23 16:41:18] [OK] game type corrected: 雷电4 => 射击
+[2026-04-23 16:41:18] [OK] article inserted: 雷电4
+[2026-04-23 16:41:18] [OK] game type corrected: 灵魂能力4 => 动作
+[2026-04-23 16:41:18] [OK] article inserted: 灵魂能力4
+[2026-04-23 16:41:18] [OK] game type corrected: 信赖铃音 肖邦之梦 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 信赖铃音 肖邦之梦
+[2026-04-23 16:41:18] [OK] game type corrected: 交叉利刃 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 交叉利刃
+[2026-04-23 16:41:18] [OK] game type corrected: 噗哟噗哟！15周年纪念版 => 动作
+[2026-04-23 16:41:18] [OK] article inserted: 噗哟噗哟！15周年纪念版
+[2026-04-23 16:41:18] [OK] game type corrected: 最终幻想战略版 狮子战争 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 最终幻想战略版 狮子战争
+[2026-04-23 16:41:18] [OK] article inserted: 最终幻想12 亡灵之翼
+[2026-04-23 16:41:18] [OK] game type corrected: 最终幻想4 => 角色扮演
+[2026-04-23 16:41:18] [OK] article inserted: 最终幻想4
+[2026-04-23 16:41:18] [OK] article inserted: 勇者斗恶龙4 被引导的人们
+[2026-04-23 16:41:18] [OK] game type corrected: 雷顿教授与恶魔之箱 => 冒险
+[2026-04-23 16:41:18] [OK] article inserted: 雷顿教授与恶魔之箱
+[2026-04-23 16:41:18] [OK] game type corrected: 雷顿教授与不可思议的小镇 => 冒险
+[2026-04-23 16:41:18] [OK] article inserted: 雷顿教授与不可思议的小镇
+[2026-04-23 16:41:21] [INFO] bangumi page offset=30, count=30
+[2026-04-23 16:41:21] [OK] game type corrected: 远古封印之炎 => 策略
+[2026-04-23 16:41:21] [OK] article inserted: 远古封印之炎
+[2026-04-23 16:41:21] [OK] article inserted: 世界树的迷宫Ⅱ 诸王的圣杯
+[2026-04-23 16:41:21] [OK] article inserted: 灵光守护者
+[2026-04-23 16:41:21] [OK] article inserted: 海格力斯的荣光 ~魂之证明~
+[2026-04-23 16:41:21] [OK] article inserted: 神霊狩 ~GHOST HOUND DS~
+[2026-04-23 16:41:21] [OK] game type corrected: 梦幻之星携带版 => 角色扮演
+[2026-04-23 16:41:21] [OK] article inserted: 梦幻之星携带版
+[2026-04-23 16:41:21] [OK] game type corrected: ヴァルハラナイツ2 => 角色扮演
+[2026-04-23 16:41:22] [OK] article inserted: ヴァルハラナイツ2
+[2026-04-23 16:41:22] [OK] game type corrected: 剑与魔法与学园 => 角色扮演
+[2026-04-23 16:41:22] [OK] article inserted: 剑与魔法与学园
+[2026-04-23 16:41:22] [OK] article inserted: 幻霧ノ塔ト剣ノ掟
+[2026-04-23 16:41:22] [OK] game type corrected: Kanon => 冒险
+[2026-04-23 16:41:22] [OK] article inserted: Kanon
+[2026-04-23 16:41:22] [OK] article inserted: 精灵宝可梦 白金
+[2026-04-23 16:41:22] [OK] article inserted: 超级机器人大战Z
+[2026-04-23 16:41:22] [OK] article inserted: 无限边境 超级机器人大战OG传说
+[2026-04-23 16:41:22] [OK] game type corrected: 宵星传说 => 角色扮演
+[2026-04-23 16:41:22] [OK] article inserted: 宵星传说
+[2026-04-23 16:41:22] [OK] article inserted: タクティカルギルド
+[2026-04-23 16:41:22] [OK] game type corrected: 盗贼皇女 => 角色扮演
+[2026-04-23 16:41:22] [OK] article inserted: 盗贼皇女
+[2026-04-23 16:41:22] [OK] article inserted: 玛鲁王国的人形公主 天使演奏的爱之歌
+[2026-04-23 16:41:22] [OK] article inserted: 召唤之夜2
+[2026-04-23 16:41:22] [OK] game type corrected: 一骑当千：雄辩之拳 => 动作
+[2026-04-23 16:41:22] [OK] article inserted: 一骑当千：雄辩之拳
+[2026-04-23 16:41:22] [OK] article inserted: 火焰之纹章 新·暗黑龙与光之剑
+[2026-04-23 16:41:22] [OK] game type corrected: 真‧三国无双5 特别版 => 动作
+[2026-04-23 16:41:22] [OK] article inserted: 真‧三国无双5 特别版
+[2026-04-23 16:41:22] [OK] article inserted: のだめカンタービレ ドリーム☆オーケストラ
+[2026-04-23 16:41:22] [OK] game type corrected: 交响情人梦 => 冒险
+[2026-04-23 16:41:22] [OK] article inserted: 交响情人梦
+[2026-04-23 16:41:22] [OK] article inserted: のだめカンタービレ
+[2026-04-23 16:41:22] [OK] article inserted: ピンキーストリート キラキラ☆ミュージックナイト
+[2026-04-23 16:41:22] [OK] article inserted: That's QT
+[2026-04-23 16:41:22] [OK] game type corrected: 模拟大楼DS => 策略
+[2026-04-23 16:41:22] [OK] article inserted: 模拟大楼DS
+[2026-04-23 16:41:22] [OK] game type corrected: 模拟城市DS 2 => 模拟经营
+[2026-04-23 16:41:22] [OK] article type corrected: 模拟城市DS 2 => 模拟经营
+[2026-04-23 16:41:22] [OK] article inserted: Away：混乱迷宫
+[2026-04-23 16:41:25] [INFO] bangumi page offset=60, count=30
+[2026-04-23 16:41:25] [OK] game type corrected: 蓝龙PLUS => 策略
+[2026-04-23 16:41:25] [OK] article inserted: 蓝龙PLUS
+[2026-04-23 16:41:25] [OK] article inserted: 龙珠DS
+[2026-04-23 16:41:25] [OK] article inserted: キン肉マン マッスルグランプリ2 特盛
+[2026-04-23 16:41:25] [OK] game type corrected: Wii 运动 => 策略
+[2026-04-23 16:41:25] [OK] article type corrected: Wii 运动 => 策略
+[2026-04-23 16:41:25] [OK] game type corrected: 死魂曲 新生 => 冒险
+[2026-04-23 16:41:25] [OK] article inserted: 死魂曲 新生
+[2026-04-23 16:41:25] [OK] article inserted: AQUANAUT'S HOLIDAY ~隠された記録~
+[2026-04-23 16:41:25] [OK] article inserted: シナモロール おはなししょっ! キラキラDEコレCafe
+[2026-04-23 16:41:25] [OK] game type corrected: 头文字D EXTREME STAGE => 竞速
+[2026-04-23 16:41:25] [OK] article inserted: 头文字D EXTREME STAGE
+[2026-04-23 16:41:25] [OK] game type corrected: 侠盗猎车手4 => 动作
+[2026-04-23 16:41:25] [OK] article inserted: 侠盗猎车手4
+[2026-04-23 16:41:25] [OK] game type corrected: GT赛车5 预告 => 竞速
+[2026-04-23 16:41:25] [OK] article inserted: GT赛车5 预告
+[2026-04-23 16:41:25] [OK] game type corrected: 抵抗：灭绝人类 => 射击
+[2026-04-23 16:41:25] [OK] article inserted: 抵抗：灭绝人类
+[2026-04-23 16:41:25] [OK] game type corrected: 神秘海域：德雷克船长的宝藏 => 射击
+[2026-04-23 16:41:25] [OK] article inserted: 神秘海域：德雷克船长的宝藏
+[2026-04-23 16:41:25] [OK] game type corrected: 星球大战: 原力释放 => 动作
+[2026-04-23 16:41:25] [OK] article inserted: 星球大战: 原力释放
+[2026-04-23 16:41:25] [OK] game type corrected: 机车风暴 => 竞速
+[2026-04-23 16:41:25] [OK] article inserted: 机车风暴
+[2026-04-23 16:41:25] [OK] game type corrected: 超级房车赛：起点 => 竞速
+[2026-04-23 16:41:25] [OK] article inserted: 超级房车赛：起点
+[2026-04-23 16:41:25] [OK] game type corrected: 小小大星球 => 动作
+[2026-04-23 16:41:25] [OK] article inserted: 小小大星球
+[2026-04-23 16:41:25] [OK] article inserted: 北京奥运2008
+[2026-04-23 16:41:25] [OK] game type corrected: 虚拟网球3 => 体育竞技
+[2026-04-23 16:41:25] [OK] article inserted: 虚拟网球3
+[2026-04-23 16:41:25] [OK] game type corrected: 刺猬索尼克（次世代） => 动作
+[2026-04-23 16:41:25] [OK] article type corrected: 刺猬索尼克（次世代） => 动作
+[2026-04-23 16:41:25] [OK] article inserted: Guitar Hero Aerosmith
+[2026-04-23 16:41:25] [OK] article inserted: 摇滚乐团2
+[2026-04-23 16:41:25] [OK] article inserted: 摇滚乐团
+[2026-04-23 16:41:25] [OK] article inserted: 吉他英雄：世界巡演
+[2026-04-23 16:41:25] [OK] game type corrected: F1锦标赛 => 竞速
+[2026-04-23 16:41:25] [OK] article inserted: F1锦标赛
+[2026-04-23 16:41:25] [OK] game type corrected: 薄雾 => 射击
+[2026-04-23 16:41:25] [OK] article inserted: 薄雾
+[2026-04-23 16:41:25] [OK] game type corrected: 使命召唤3 => 射击
+[2026-04-23 16:41:25] [OK] article inserted: 使命召唤3
+[2026-04-23 16:41:25] [OK] game type corrected: 未名传奇：黑暗王国 => 角色扮演
+[2026-04-23 16:41:25] [OK] article inserted: 未名传奇：黑暗王国
+[2026-04-23 16:41:25] [OK] game type corrected: 化解危机4 => 射击
+[2026-04-23 16:41:25] [OK] article inserted: 化解危机4
+[2026-04-23 16:41:25] [OK] game type corrected: 霸王之地狱重生 => 角色扮演
+[2026-04-23 16:41:25] [OK] article type corrected: 霸王之地狱重生 => 角色扮演
+[2026-04-23 16:41:26] [OK] game type corrected: 黑暗地带 => 射击
+[2026-04-23 16:41:26] [OK] article inserted: 黑暗地带
+[2026-04-23 16:41:28] [INFO] bangumi page offset=90, count=30
+[2026-04-23 16:41:28] [OK] game type corrected: 极品飞车10：生死卡本谷 => 竞速
+[2026-04-23 16:41:28] [OK] article inserted: 极品飞车10：生死卡本谷
+[2026-04-23 16:41:28] [OK] game type corrected: Wall-E => 动作
+[2026-04-23 16:41:28] [OK] article type corrected: Wall-E => 动作
+[2026-04-23 16:41:28] [OK] game type corrected: 幽灵行动之次世代战士2 => 射击
+[2026-04-23 16:41:28] [OK] article inserted: 幽灵行动之次世代战士2
+[2026-04-23 16:41:28] [OK] game type corrected: 龙穴 => 动作
+[2026-04-23 16:41:28] [OK] article inserted: 龙穴
+[2026-04-23 16:41:28] [OK] article inserted: New 超级马力欧兄弟
+[2026-04-23 16:41:28] [OK] article inserted: 超级马力欧64
+[2026-04-23 16:41:28] [OK] game type corrected: 马力欧卡丁车DS => 竞速
+[2026-04-23 16:41:28] [OK] article inserted: 马力欧卡丁车DS
+[2026-04-23 16:41:29] [OK] game type corrected: 索尼克衝刺大冒險 => 动作
+[2026-04-23 16:41:29] [OK] article inserted: 索尼克衝刺大冒險
+[2026-04-23 16:41:29] [OK] game type corrected: 索尼克衝刺 => 动作
+[2026-04-23 16:41:29] [OK] article inserted: 索尼克衝刺
+[2026-04-23 16:41:29] [OK] article inserted: 超级碧奇公主
+[2026-04-23 16:41:29] [OK] game type corrected: 欢迎来到 动物之森 => 模拟经营
+[2026-04-23 16:41:29] [OK] article inserted: 欢迎来到 动物之森
+[2026-04-23 16:41:29] [OK] game type corrected: 任天狗：拉布拉多犬与它的朋友 => 模拟经营
+[2026-04-23 16:41:29] [OK] article inserted: 任天狗：拉布拉多犬与它的朋友
+[2026-04-23 16:41:29] [OK] game type corrected: 任天狗：吉娃娃与它的朋友 => 模拟经营
+[2026-04-23 16:41:29] [OK] article inserted: 任天狗：吉娃娃与它的朋友
+[2026-04-23 16:41:29] [OK] game type corrected: 任天狗：大麦町与它的朋友 => 模拟经营
+[2026-04-23 16:41:29] [OK] article inserted: 任天狗：大麦町与它的朋友
+[2026-04-23 16:41:29] [OK] game type corrected: 任天狗：腊肠犬与它的朋友 => 模拟经营
+[2026-04-23 16:41:29] [OK] article inserted: 任天狗：腊肠犬与它的朋友
+[2026-04-23 16:41:29] [OK] game type corrected: Drawn to Life => 动作
+[2026-04-23 16:41:29] [OK] article inserted: Drawn to Life
+[2026-04-23 16:41:29] [OK] article inserted: 勇者斗恶龙 怪兽篇 Joker
+[2026-04-23 16:41:29] [OK] game type corrected: 高级战争：毁灭日 => 策略
+[2026-04-23 16:41:29] [OK] article inserted: 高级战争：毁灭日
+[2026-04-23 16:41:29] [OK] article inserted: 美妙世界
+[2026-04-23 16:41:29] [OK] article inserted: 虚伪的轮舞曲
+[2026-04-23 16:41:29] [OK] game type corrected: 任天堂明星大乱斗X => 动作
+[2026-04-23 16:41:29] [OK] article inserted: 任天堂明星大乱斗X
+[2026-04-23 16:41:29] [OK] article inserted: 英雄不再
+[2026-04-23 16:41:29] [OK] game type corrected: 生化危机4 => 射击
+[2026-04-23 16:41:29] [OK] article inserted: 生化危机4
+[2026-04-23 16:41:29] [OK] article inserted: 超级纸片马里奥
+[2026-04-23 16:41:29] [OK] article inserted: 马里奥聚会8
+[2026-04-23 16:41:29] [OK] article inserted: 超级马力欧银河
+[2026-04-23 16:41:29] [OK] article inserted: 火焰之纹章 晓之女神
+[2026-04-23 16:41:32] [INFO] bangumi page offset=120, count=30
+[2026-04-23 16:41:32] [OK] game type corrected: 马里奥赛车Wii => 竞速
+[2026-04-23 16:41:32] [OK] article inserted: 马里奥赛车Wii
+[2026-04-23 16:41:32] [OK] article inserted: Wii Fit
+[2026-04-23 16:41:32] [OK] article inserted: 偶像大师
+[2026-04-23 16:41:32] [OK] game type corrected: 极品飞车11：街道争霸 => 竞速
+[2026-04-23 16:41:32] [OK] article inserted: 极品飞车11：街道争霸
+[2026-04-23 16:41:32] [OK] game type corrected: 战锤40K：战争黎明 => 策略
+[2026-04-23 16:41:32] [OK] article inserted: 战锤40K：战争黎明
+[2026-04-23 16:41:32] [OK] game type corrected: 战锤40000：战争黎明：冬季攻势 => 策略
+[2026-04-23 16:41:32] [OK] article type corrected: 战锤40000：战争黎明：冬季攻势 => 策略
+[2026-04-23 16:41:32] [OK] game type corrected: 战锤40000：战争黎明：黑暗远征 => 策略
+[2026-04-23 16:41:32] [OK] article inserted: 战锤40000：战争黎明：黑暗远征
+[2026-04-23 16:41:32] [OK] game type corrected: 战锤40000：战争黎明：灵魂风暴 => 策略
+[2026-04-23 16:41:32] [OK] article inserted: 战锤40000：战争黎明：灵魂风暴
+[2026-04-23 16:41:32] [OK] game type corrected: 英雄传说6：空之轨迹 => 角色扮演
+[2026-04-23 16:41:32] [OK] article inserted: 英雄传说6：空之轨迹
+[2026-04-23 16:41:32] [OK] game type corrected: 怪物猎人携带版 2nd G => 动作
+[2026-04-23 16:41:32] [OK] article type corrected: 怪物猎人携带版 2nd G => 动作
+[2026-04-23 16:41:32] [OK] game type corrected: 超执刀：神使之杖 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: 超执刀：神使之杖
+[2026-04-23 16:41:32] [OK] game type corrected: 战争机器 => 射击
+[2026-04-23 16:41:32] [OK] article inserted: 战争机器
+[2026-04-23 16:41:32] [OK] game type corrected: 全美职业篮球联赛2K7 => 体育竞技
+[2026-04-23 16:41:32] [OK] article inserted: 全美职业篮球联赛2K7
+[2026-04-23 16:41:32] [OK] game type corrected: 太鼓达人 便携版 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: 太鼓达人 便携版
+[2026-04-23 16:41:32] [OK] game type corrected: 太鼓达人 便携版 2 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: 太鼓达人 便携版 2
+[2026-04-23 16:41:32] [OK] article inserted: 摸摸瓦力欧制造
+[2026-04-23 16:41:32] [OK] game type corrected: Jump明星大乱斗 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: Jump明星大乱斗
+[2026-04-23 16:41:32] [OK] game type corrected: 押忍！战斗！应援团 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: 押忍！战斗！应援团
+[2026-04-23 16:41:32] [OK] game type corrected: 战神：奥林匹斯之链 => 动作
+[2026-04-23 16:41:32] [OK] article inserted: 战神：奥林匹斯之链
+[2026-04-23 16:41:32] [OK] game type corrected: 魔兽世界 => 角色扮演
+[2026-04-23 16:41:32] [OK] article inserted: 魔兽世界
+[2026-04-23 16:41:32] [OK] article inserted: 秘密潜入
+[2026-04-23 16:41:32] [OK] article inserted: 燃烧吧！热血旋律魂 押忍！战斗！应援团2
+[2026-04-23 16:41:32] [OK] game type corrected: 极品飞车：地下狂飙2 => 竞速
+[2026-04-23 16:41:32] [OK] article inserted: 极品飞车：地下狂飙2
+[2026-04-23 16:41:32] [OK] game type corrected: 孤岛危机 => 射击
+[2026-04-23 16:41:32] [OK] article inserted: 孤岛危机
+[2026-04-23 16:41:32] [OK] article inserted: 秦殇
+[2026-04-23 16:41:32] [OK] game type corrected: 英雄传说：空之轨迹SC => 角色扮演
+[2026-04-23 16:41:32] [OK] article inserted: 英雄传说：空之轨迹SC
+[2026-04-23 16:41:32] [OK] article inserted: CODE GEASS 反逆的鲁鲁修R2 盘上的GEASS剧场
+[2026-04-23 16:41:32] [OK] article inserted: 学研 中国語三昧DS
+[2026-04-23 16:41:32] [OK] game type corrected: 信长之野望DS 2 => 策略
+[2026-04-23 16:41:32] [OK] article inserted: 信长之野望DS 2
+[2026-04-23 16:41:32] [OK] game type corrected: 侠盗猎车手：圣安地列斯 => 动作
+[2026-04-23 16:41:32] [OK] article type corrected: 侠盗猎车手：圣安地列斯 => 动作
+[2026-04-23 16:41:35] [INFO] bangumi page offset=150, count=30
+[2026-04-23 16:41:35] [OK] game type corrected: 三国志DS2 => 策略
+[2026-04-23 16:41:35] [OK] article inserted: 三国志DS2
+[2026-04-23 16:41:35] [OK] article inserted: 信長の野望DS
+[2026-04-23 16:41:35] [OK] game type corrected: 大战略DS => 策略
+[2026-04-23 16:41:35] [OK] article inserted: 大战略DS
+[2026-04-23 16:41:35] [OK] game type corrected: 高级战争：双重打击 => 策略
+[2026-04-23 16:41:35] [OK] article inserted: 高级战争：双重打击
+[2026-04-23 16:41:35] [OK] game type corrected: 战锤Online：决战世纪 => 角色扮演
+[2026-04-23 16:41:35] [OK] article type corrected: 战锤Online：决战世纪 => 角色扮演
+[2026-04-23 16:41:35] [OK] game type corrected: 简单DS系列 Vol.20 THE 战舰 => 策略
+[2026-04-23 16:41:35] [OK] article inserted: 简单DS系列 Vol.20 THE 战舰
+[2026-04-23 16:41:35] [OK] article inserted: 千万不能看
+[2026-04-23 16:41:35] [OK] article inserted: 学校の怪談DS
+[2026-04-23 16:41:35] [OK] article inserted: 学校のコワイうわさ 花子さんがきた!!
+[2026-04-23 16:41:35] [OK] game type corrected: 流行之神2 警视厅怪异事件档案 => 冒险
+[2026-04-23 16:41:35] [OK] article inserted: 流行之神2 警视厅怪异事件档案
+[2026-04-23 16:41:35] [OK] game type corrected: 不可饶恕 => 冒险
+[2026-04-23 16:41:35] [OK] article inserted: 不可饶恕
+[2026-04-23 16:41:35] [OK] article inserted: アパシー ~鳴神学園都市伝説探偵局~
+[2026-04-23 16:41:35] [OK] article inserted: 刑警J.B. 哈罗德事件簿 杀人俱乐部
+[2026-04-23 16:41:35] [OK] game type corrected: 新世纪福音战士 绫波育成计划 => 模拟经营
+[2026-04-23 16:41:35] [OK] article inserted: 新世纪福音战士 绫波育成计划
+[2026-04-23 16:41:35] [OK] article inserted: To LOVEる ワクワク!林間学校編
+[2026-04-23 16:41:35] [OK] game type corrected: 雷缪欧尔的炼金术师 => 模拟经营
+[2026-04-23 16:41:35] [OK] article inserted: 雷缪欧尔的炼金术师
+[2026-04-23 16:41:35] [OK] article inserted: 明星乐团大合奏DX
+[2026-04-23 16:41:35] [OK] game type corrected: 太鼓达人 DS ：七岛大冒险 => 角色扮演
+[2026-04-23 16:41:35] [OK] article inserted: 太鼓达人 DS ：七岛大冒险
+[2026-04-23 16:41:36] [OK] article inserted: 太鼓达人DS 触摸演奏
+[2026-04-23 16:41:36] [OK] article inserted: 弾いて歌えるDSギター
+[2026-04-23 16:41:36] [OK] article inserted: 明星乐团大合奏
+[2026-04-23 16:41:36] [OK] article inserted: 家庭教师HITMAN REBORN！DS 炎之命运
+[2026-04-23 16:41:36] [OK] game type corrected: フロントミッション ザ・ファースト => 角色扮演
+[2026-04-23 16:41:36] [OK] article inserted: フロントミッション ザ・ファースト
+[2026-04-23 16:41:36] [OK] article inserted: フロントミッション 2089 ボーダー・オブ・マッドネス
+[2026-04-23 16:41:36] [OK] game type corrected: エンブレム オブ ガンダム => 角色扮演
+[2026-04-23 16:41:36] [OK] article inserted: エンブレム オブ ガンダム
+[2026-04-23 16:41:36] [OK] article inserted: 汀格尔的蔷薇色卢比乐园
+[2026-04-23 16:41:36] [OK] game type corrected: くりきん ナノアイランドストーリー => 角色扮演
+[2026-04-23 16:41:36] [OK] article type corrected: くりきん ナノアイランドストーリー => 角色扮演
+[2026-04-23 16:41:36] [OK] article inserted: 召唤之夜: 孪生时代 精灵的共鸣
+[2026-04-23 16:41:39] [INFO] bangumi page offset=180, count=30
+[2026-04-23 16:41:39] [OK] article inserted: 甲虫王者ムシキング スーパーコレクション
+[2026-04-23 16:41:39] [OK] game type corrected: 天外魔境II 万字丸 => 角色扮演
+[2026-04-23 16:41:39] [OK] article inserted: 天外魔境II 万字丸
+[2026-04-23 16:41:39] [OK] article inserted: 召唤之夜
+[2026-04-23 16:41:39] [OK] game type corrected: 圣剑传说DS：玛娜之子 => 角色扮演
+[2026-04-23 16:41:39] [OK] article type corrected: 圣剑传说DS：玛娜之子 => 角色扮演
+[2026-04-23 16:41:39] [OK] game type corrected: 樱花大战 因为有你 => 策略
+[2026-04-23 16:41:39] [OK] article inserted: 樱花大战 因为有你
+[2026-04-23 16:41:39] [OK] article inserted: 风雨传说
+[2026-04-23 16:41:39] [OK] article inserted: 圣剑传说：玛娜英雄
+[2026-04-23 16:41:39] [OK] article inserted: 数码兽物语
+[2026-04-23 16:41:39] [OK] article inserted: デジモンチャンピオンシップ
+[2026-04-23 16:41:39] [OK] article inserted: 数码宝贝物语：日光
+[2026-04-23 16:41:39] [OK] article inserted: ドラゴンボールZ 遙かなる悟空伝説
+[2026-04-23 16:41:39] [OK] article inserted: 哆啦A梦：大雄的恐龙2006 DS
+[2026-04-23 16:41:39] [OK] article inserted: 哆啦A梦：大雄的新魔界大冒险 DS
+[2026-04-23 16:41:39] [OK] article inserted: クレヨンしんちゃんDS 嵐を呼ぶ ぬってクレヨ〜ン大作戦!
+[2026-04-23 16:41:39] [OK] article inserted: ドラえもん のび太と緑の巨人伝DS
+[2026-04-23 16:41:39] [OK] article inserted: 魔法假日 五星连珠之时
+[2026-04-23 16:41:39] [OK] article inserted: 洛克人 ZX
+[2026-04-23 16:41:39] [OK] game type corrected: 絶対音感オトダマスター => 角色扮演
+[2026-04-23 16:41:39] [OK] article type corrected: 絶対音感オトダマスター => 角色扮演
+[2026-04-23 16:41:42] [INFO] bangumi page offset=210, count=30
+[2026-04-23 16:41:42] [OK] game type corrected: SD高达G世纪 DS => 策略
+[2026-04-23 16:41:42] [OK] article type corrected: SD高达G世纪 DS => 策略
+[2026-04-23 16:41:42] [OK] game type corrected: エッグモンスターHERO => 角色扮演
+[2026-04-23 16:41:42] [OK] article type corrected: エッグモンスターHERO => 角色扮演
+[2026-04-23 16:41:42] [OK] game type corrected: 一笔吃豆 => 动作
+[2026-04-23 16:41:42] [OK] article type corrected: 一笔吃豆 => 动作
+[2026-04-23 16:41:43] [OK] game type corrected: 生存之子 迷失蔚蓝 => 模拟经营
+[2026-04-23 16:41:43] [OK] article type corrected: 生存之子 迷失蔚蓝 => 模拟经营
+[2026-04-23 16:41:43] [OK] game type corrected: 伊苏 战略版 => 策略
+[2026-04-23 16:41:43] [OK] article type corrected: 伊苏 战略版 => 策略
+[2026-04-23 16:41:43] [OK] game type corrected: TAO~魔物の塔と魔法の卵~ => 角色扮演
+[2026-04-23 16:41:43] [OK] article type corrected: TAO~魔物の塔と魔法の卵~ => 角色扮演
+[2026-04-23 16:41:43] [OK] game type corrected: 足球经理2009 => 体育竞技
+[2026-04-23 16:41:43] [OK] article type corrected: 足球经理2009 => 体育竞技
+[2026-04-23 16:41:43] [OK] game type corrected: 命令与征服3：泰伯利亚战争 => 策略
+[2026-04-23 16:41:43] [OK] article type corrected: 命令与征服3：泰伯利亚战争 => 策略
+[2026-04-23 16:41:43] [OK] game type corrected: 战地2 => 射击
+[2026-04-23 16:41:43] [OK] article type corrected: 战地2 => 射击
+[2026-04-23 16:41:43] [OK] game type corrected: 星际争霸 => 策略
+[2026-04-23 16:41:43] [OK] article type corrected: 星际争霸 => 策略
+[2026-04-23 16:41:43] [OK] game type corrected: 火爆狂飙：天堂 => 动作
+[2026-04-23 16:41:43] [OK] article type corrected: 火爆狂飙：天堂 => 动作
+[2026-04-23 16:41:43] [OK] game type corrected: 极限竞速2 => 竞速
+[2026-04-23 16:41:43] [OK] article type corrected: 极限竞速2 => 竞速
+[2026-04-23 16:41:46] [INFO] bangumi page offset=240, count=30
+[2026-04-23 16:41:46] [OK] game type corrected: 怪兽卡车 => 竞速
+[2026-04-23 16:41:46] [OK] article type corrected: 怪兽卡车 => 竞速
+[2026-04-23 16:41:46] [OK] game type corrected: 皇牌空战6 解放的战火 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 皇牌空战6 解放的战火 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: Project Gotham Racing 4 => 竞速
+[2026-04-23 16:41:46] [OK] article type corrected: Project Gotham Racing 4 => 竞速
+[2026-04-23 16:41:46] [OK] game type corrected: 世界街头赛车3 => 竞速
+[2026-04-23 16:41:46] [OK] article type corrected: 世界街头赛车3 => 竞速
+[2026-04-23 16:41:46] [OK] game type corrected: 刺客信条 => 动作
+[2026-04-23 16:41:46] [OK] article type corrected: 刺客信条 => 动作
+[2026-04-23 16:41:46] [OK] game type corrected: 战地：叛逆连队 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 战地：叛逆连队 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 无间战神 => 动作
+[2026-04-23 16:41:46] [OK] article type corrected: 无间战神 => 动作
+[2026-04-23 16:41:46] [OK] game type corrected: 彩虹六号：维加斯2 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 彩虹六号：维加斯2 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 生化奇兵 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 生化奇兵 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 战争机器2 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 战争机器2 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 辐射3 => 角色扮演
+[2026-04-23 16:41:46] [OK] article type corrected: 辐射3 => 角色扮演
+[2026-04-23 16:41:46] [OK] game type corrected: 鬼泣4 => 动作
+[2026-04-23 16:41:46] [OK] article type corrected: 鬼泣4 => 动作
+[2026-04-23 16:41:46] [OK] game type corrected: 黑暗 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 黑暗 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 钢铁侠 => 动作
+[2026-04-23 16:41:46] [OK] article type corrected: 钢铁侠 => 动作
+[2026-04-23 16:41:46] [OK] game type corrected: 极度恐慌 => 射击
+[2026-04-23 16:41:46] [OK] article type corrected: 极度恐慌 => 射击
+[2026-04-23 16:41:46] [OK] game type corrected: 死或生4 => 动作
+[2026-04-23 16:41:46] [OK] article type corrected: 死或生4 => 动作
+[2026-04-23 16:41:47] [OK] game type corrected: 杀手俱乐部 => 射击
+[2026-04-23 16:41:47] [OK] article type corrected: 杀手俱乐部 => 射击
+[2026-04-23 16:41:47] [OK] game type corrected: 功夫熊猫 => 动作
+[2026-04-23 16:41:47] [OK] article type corrected: 功夫熊猫 => 动作
+[2026-04-23 16:41:47] [OK] game type corrected: 教父 => 射击
+[2026-04-23 16:41:47] [OK] article type corrected: 教父 => 射击
+[2026-04-23 16:41:47] [OK] game type corrected: 维京人：神域之战 => 动作
+[2026-04-23 16:41:47] [OK] article type corrected: 维京人：神域之战 => 动作
+[2026-04-23 16:41:47] [OK] game type corrected: 杀手4：血钱 => 射击
+[2026-04-23 16:41:47] [OK] article type corrected: 杀手4：血钱 => 射击
+[2026-04-23 16:41:47] [OK] game type corrected: 黑暗地带51区 => 射击
+[2026-04-23 16:41:47] [OK] article type corrected: 黑暗地带51区 => 射击
+[2026-04-23 16:41:49] [INFO] bangumi page offset=270, count=30
+[2026-04-23 16:41:50] [OK] game type corrected: 狂野西部 => 射击
+[2026-04-23 16:41:50] [OK] article type corrected: 狂野西部 => 射击
+[2026-04-23 16:41:50] [OK] game type corrected: 孤岛惊魂2 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: 孤岛惊魂2 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 寂静岭: 归乡 => 射击
+[2026-04-23 16:41:50] [OK] article type corrected: 寂静岭: 归乡 => 射击
+[2026-04-23 16:41:50] [OK] game type corrected: 细胞分裂：双重间谍 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: 细胞分裂：双重间谍 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 宇宙战争：地球突袭战 => 策略
+[2026-04-23 16:41:50] [OK] article type corrected: 宇宙战争：地球突袭战 => 策略
+[2026-04-23 16:41:50] [OK] game type corrected: 镜之边缘 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: 镜之边缘 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 街头霸王4 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: 街头霸王4 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: X战警：官方游戏 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: X战警：官方游戏 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 上古卷轴4：湮灭 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 上古卷轴4：湮灭 => 角色扮演
+[2026-04-23 16:41:50] [OK] game type corrected: 失落的奥德赛 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 失落的奥德赛 => 角色扮演
+[2026-04-23 16:41:50] [OK] game type corrected: 蓝龙 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 蓝龙 => 角色扮演
+[2026-04-23 16:41:50] [OK] game type corrected: 最终幻想11 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 最终幻想11 => 角色扮演
+[2026-04-23 16:41:50] [OK] game type corrected: 最终幻想13 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 最终幻想13 => 角色扮演
+[2026-04-23 16:41:50] [OK] game type corrected: 命令与征服3：凯恩之怒（XBOX360版） => 策略
+[2026-04-23 16:41:50] [OK] article type corrected: 命令与征服3：凯恩之怒（XBOX360版） => 策略
+[2026-04-23 16:41:50] [OK] game type corrected: Superman Returns => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: Superman Returns => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 星际迷航：遗产 => 策略
+[2026-04-23 16:41:50] [OK] article type corrected: 星际迷航：遗产 => 策略
+[2026-04-23 16:41:50] [OK] game type corrected: 失落的星球：极限状态 => 射击
+[2026-04-23 16:41:50] [OK] article type corrected: 失落的星球：极限状态 => 射击
+[2026-04-23 16:41:50] [OK] game type corrected: 镇压 => 动作
+[2026-04-23 16:41:50] [OK] article type corrected: 镇压 => 动作
+[2026-04-23 16:41:50] [OK] game type corrected: 精灵宝可梦 绿宝石 => 角色扮演
+[2026-04-23 16:41:50] [OK] article type corrected: 精灵宝可梦 绿宝石 => 角色扮演
+[2026-04-23 16:41:53] [INFO] bangumi page offset=300, count=30
+[2026-04-23 16:41:53] [OK] game type corrected: 精灵宝可梦 叶绿 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 精灵宝可梦 叶绿 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 精灵宝可梦 火红 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 精灵宝可梦 火红 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 精灵宝可梦 蓝宝石 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 精灵宝可梦 蓝宝石 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 精灵宝可梦 红宝石 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 精灵宝可梦 红宝石 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 最终幻想6 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 最终幻想6 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 最终幻想5 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 最终幻想5 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 最终幻想1+2 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 最终幻想1+2 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 马力欧与路易吉RPG => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 马力欧与路易吉RPG => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 塞尔达传说 众神的三角力量&四支剑 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 塞尔达传说 众神的三角力量&四支剑 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 赛车总动员 => 竞速
+[2026-04-23 16:41:53] [OK] article type corrected: 赛车总动员 => 竞速
+[2026-04-23 16:41:53] [OK] game type corrected: 塞尔达传说 缩小帽 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 塞尔达传说 缩小帽 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 火焰之纹章 烈火之剑 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 火焰之纹章 烈火之剑 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 火焰之纹章 圣魔之光石 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 火焰之纹章 圣魔之光石 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 黄金太阳 开启的封印 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 黄金太阳 开启的封印 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 黄金太阳 失落的时代 => 角色扮演
+[2026-04-23 16:41:53] [OK] article type corrected: 黄金太阳 失落的时代 => 角色扮演
+[2026-04-23 16:41:53] [OK] game type corrected: 最终幻想战略版Advance => 角色扮演
+[2026-04-23 16:41:54] [OK] article type corrected: 最终幻想战略版Advance => 角色扮演
+[2026-04-23 16:41:54] [OK] game type corrected: 高级战争2：黑洞的崛起 => 策略
+[2026-04-23 16:41:54] [OK] article type corrected: 高级战争2：黑洞的崛起 => 策略
+[2026-04-23 16:41:56] [INFO] bangumi page offset=330, count=30
+[2026-04-23 16:41:56] [OK] game type corrected: 马里奥网球Advance => 体育竞技
+[2026-04-23 16:41:56] [OK] article type corrected: 马里奥网球Advance => 体育竞技
+[2026-04-23 16:41:56] [OK] game type corrected: 高级战争 => 策略
+[2026-04-23 16:41:56] [OK] article type corrected: 高级战争 => 策略
+[2026-04-23 16:41:56] [OK] game type corrected: 指环王：双塔奇兵 => 角色扮演
+[2026-04-23 16:41:56] [OK] article type corrected: 指环王：双塔奇兵 => 角色扮演
+[2026-04-23 16:41:56] [OK] game type corrected: 幻想传说 => 角色扮演
+[2026-04-23 16:41:56] [OK] article type corrected: 幻想传说 => 角色扮演
+[2026-04-23 16:41:56] [OK] game type corrected: 指环王：王者归来 => 角色扮演
+[2026-04-23 16:41:56] [OK] article type corrected: 指环王：王者归来 => 角色扮演
+[2026-04-23 16:41:56] [OK] game type corrected: 超级机器人大战OG2 => 策略
+[2026-04-23 16:41:56] [OK] article type corrected: 超级机器人大战OG2 => 策略
+[2026-04-23 16:41:56] [OK] game type corrected: 超级机器人大战OG => 策略
+[2026-04-23 16:41:56] [OK] article type corrected: 超级机器人大战OG => 策略
+[2026-04-23 16:41:57] [OK] game type corrected: 皇家骑士团外传：罗迪斯的骑士 => 角色扮演
+[2026-04-23 16:41:57] [OK] article type corrected: 皇家骑士团外传：罗迪斯的骑士 => 角色扮演
+[2026-04-23 16:41:57] [OK] game type corrected: 战国Basara X => 动作
+[2026-04-23 16:41:57] [OK] article type corrected: 战国Basara X => 动作
+[2026-04-23 16:41:57] [OK] game type corrected: 无冬之夜 => 角色扮演
+[2026-04-23 16:41:57] [OK] article type corrected: 无冬之夜 => 角色扮演
+[2026-04-23 16:41:57] [OK] game type corrected: 无冬之夜2 => 角色扮演
+[2026-04-23 16:41:57] [OK] article type corrected: 无冬之夜2 => 角色扮演
+[2026-04-23 16:41:57] [OK] game type corrected: 极品飞车5：保时捷之旅 => 竞速
+[2026-04-23 16:41:57] [OK] article type corrected: 极品飞车5：保时捷之旅 => 竞速
+[2026-04-23 16:41:57] [OK] game type corrected: 波斯王子 => 动作
+[2026-04-23 16:41:57] [OK] article type corrected: 波斯王子 => 动作
+[2026-04-23 16:41:57] [OK] game type corrected: 英雄传说：空之轨迹 the 3rd => 角色扮演
+[2026-04-23 16:41:57] [OK] article type corrected: 英雄传说：空之轨迹 the 3rd => 角色扮演
+[2026-04-23 16:41:57] [OK] game type corrected: 血狮 => 策略
+[2026-04-23 16:41:57] [OK] article type corrected: 血狮 => 策略
+[2026-04-23 16:41:57] [OK] game type corrected: 三国志11 => 策略
+[2026-04-23 16:41:57] [OK] article type corrected: 三国志11 => 策略
+[2026-04-23 16:41:57] [OK] game type corrected: 女仆咖啡帕露菲 => 冒险
+[2026-04-23 16:41:57] [OK] article type corrected: 女仆咖啡帕露菲 => 冒险
+[2026-04-23 16:41:57] [OK] game type corrected: 星之梦 => 冒险
+[2026-04-23 16:41:57] [OK] article type corrected: 星之梦 => 冒险
+[2026-04-23 16:41:57] [OK] game type corrected: 秘密游戏 杀手皇后 => 沙盒
+[2026-04-23 16:41:57] [OK] article type corrected: 秘密游戏 杀手皇后 => 沙盒
+[2026-04-23 16:41:57] [OK] game type corrected: 帝国时代II：征服者 => 策略
+[2026-04-23 16:41:57] [OK] article type corrected: 帝国时代II：征服者 => 策略
+[2026-04-23 16:42:00] [INFO] bangumi page offset=360, count=30
+[2026-04-23 16:42:00] [OK] game type corrected: 使命召唤：战争世界 => 射击
+[2026-04-23 16:42:00] [OK] article type corrected: 使命召唤：战争世界 => 射击
+[2026-04-23 16:42:00] [OK] game type corrected: Fate/hollow ataraxia => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: Fate/hollow ataraxia => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 生化危机5 => 射击
+[2026-04-23 16:42:00] [OK] article type corrected: 生化危机5 => 射击
+[2026-04-23 16:42:00] [OK] game type corrected: 脆弱～再见月之废墟~ => 角色扮演
+[2026-04-23 16:42:00] [OK] article type corrected: 脆弱～再见月之废墟~ => 角色扮演
+[2026-04-23 16:42:00] [OK] game type corrected: 名侦探柯南&金田一少年事件薄：交错的两位名侦探 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 名侦探柯南&金田一少年事件薄：交错的两位名侦探 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 塞尔达传说：幻影沙漏 => 角色扮演
+[2026-04-23 16:42:00] [OK] article type corrected: 塞尔达传说：幻影沙漏 => 角色扮演
+[2026-04-23 16:42:00] [OK] game type corrected: ヴァンパイア騎士DS => 策略
+[2026-04-23 16:42:00] [OK] article type corrected: ヴァンパイア騎士DS => 策略
+[2026-04-23 16:42:00] [OK] game type corrected: Fate/stay night => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: Fate/stay night => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 黄昏旅馆：215房间 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 黄昏旅馆：215房间 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 纸牌 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 纸牌 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 逆转裁判：复苏的逆转 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 逆转裁判：复苏的逆转 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 逆转裁判2 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 逆转裁判2 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 扫雷 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 扫雷 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 逆转裁判3 => 冒险
+[2026-04-23 16:42:00] [OK] article type corrected: 逆转裁判3 => 冒险
+[2026-04-23 16:42:00] [OK] game type corrected: 塞尔达传说：黄昏公主 => 角色扮演
+[2026-04-23 16:42:00] [OK] article type corrected: 塞尔达传说：黄昏公主 => 角色扮演
+[2026-04-23 16:42:00] [OK] game type corrected: 手舞足蹈瓦力欧制造 => 动作
+[2026-04-23 16:42:00] [OK] article type corrected: 手舞足蹈瓦力欧制造 => 动作
+[2026-04-23 16:42:01] [OK] game type corrected: 雷顿教授与最后的时间旅行 => 冒险
+[2026-04-23 16:42:01] [OK] article type corrected: 雷顿教授与最后的时间旅行 => 冒险
+[2026-04-23 16:42:01] [OK] game type corrected: 428 ～被封锁的涩谷～ => 冒险
+[2026-04-23 16:42:01] [OK] article type corrected: 428 ～被封锁的涩谷～ => 冒险
+[2026-04-23 16:42:01] [OK] game type corrected: 异色代码：R 记忆之门 => 冒险
+[2026-04-23 16:42:01] [OK] article type corrected: 异色代码：R 记忆之门 => 冒险
+[2026-04-23 16:42:01] [OK] game type corrected: 街 ~命运的交叉点~ => 冒险
+[2026-04-23 16:42:01] [OK] article type corrected: 街 ~命运的交叉点~ => 冒险
+[2026-04-23 16:42:01] [OK] game type corrected: 忌火起草 => 冒险
+[2026-04-23 16:42:01] [OK] article type corrected: 忌火起草 => 冒险
+[2026-04-23 16:42:01] [OK] game type corrected: 啪嗒嘭 => 动作
+[2026-04-23 16:42:01] [OK] article type corrected: 啪嗒嘭 => 动作
+[2026-04-23 16:42:04] [INFO] bangumi page offset=390, count=30
+[2026-04-23 16:42:04] [OK] game type corrected: 极度恐慌2：起源计划 => 射击
+[2026-04-23 16:42:04] [OK] article type corrected: 极度恐慌2：起源计划 => 射击
+[2026-04-23 16:42:04] [OK] game type corrected: 世界传说 光明神话2 => 角色扮演
+[2026-04-23 16:42:04] [OK] article type corrected: 世界传说 光明神话2 => 角色扮演
+[2026-04-23 16:42:04] [OK] game type corrected: 发明工坊 => 策略
+[2026-04-23 16:42:04] [OK] article type corrected: 发明工坊 => 策略
+[2026-04-23 16:42:04] [OK] game type corrected: Spore Creatures => 模拟经营
+[2026-04-23 16:42:04] [OK] article type corrected: Spore Creatures => 模拟经营
+[2026-04-23 16:42:04] [OK] game type corrected: 符文工房 -新牧场物语- => 模拟经营
+[2026-04-23 16:42:04] [OK] article type corrected: 符文工房 -新牧场物语- => 模拟经营
+[2026-04-23 16:42:04] [OK] game type corrected: 蔷薇守则 => 冒险
+[2026-04-23 16:42:04] [OK] article type corrected: 蔷薇守则 => 冒险
+[2026-04-23 16:42:04] [OK] game type corrected: 最终幻想 纷争 => 动作
+[2026-04-23 16:42:04] [OK] article type corrected: 最终幻想 纷争 => 动作
+[2026-04-23 16:42:04] [OK] game type corrected: 符文工房 2 => 模拟经营
+[2026-04-23 16:42:04] [OK] article type corrected: 符文工房 2 => 模拟经营
+[2026-04-23 16:42:04] [OK] game type corrected: 纪元1701：探索的开端 => 策略
+[2026-04-23 16:42:04] [OK] article type corrected: 纪元1701：探索的开端 => 策略
+[2026-04-23 16:42:04] [OK] game type corrected: 魔术大全 => 模拟经营
+[2026-04-23 16:42:04] [OK] article type corrected: 魔术大全 => 模拟经营
+[2026-04-23 16:42:04] [OK] game type corrected: 海猫鸣泣之时 => 冒险
+[2026-04-23 16:42:04] [OK] article type corrected: 海猫鸣泣之时 => 冒险
+[2026-04-23 16:42:04] [OK] game type corrected: 魂斗罗 4 => 动作
+[2026-04-23 16:42:04] [OK] article type corrected: 魂斗罗 4 => 动作
+[2026-04-23 16:42:04] [OK] game type corrected: 开花吧！ 小机器人 => 冒险
+[2026-04-23 16:42:04] [OK] article type corrected: 开花吧！ 小机器人 => 冒险
+[2026-04-23 16:42:04] [OK] game type corrected: 漆黑的夏尔诺斯 ～何等美好的明日～ => 冒险
+[2026-04-23 16:42:04] [OK] article type corrected: 漆黑的夏尔诺斯 ～何等美好的明日～ => 冒险
+[2026-04-23 16:42:04] [OK] game type corrected: 百战天虫 开战 2 => 策略
+[2026-04-23 16:42:04] [OK] article type corrected: 百战天虫 开战 2 => 策略
+[2026-04-23 16:42:07] [INFO] bangumi page offset=420, count=30
+[2026-04-23 16:42:07] [OK] game type corrected: 伊苏VI 纳比斯汀的方舟 => 角色扮演
+[2026-04-23 16:42:07] [OK] article type corrected: 伊苏VI 纳比斯汀的方舟 => 角色扮演
+[2026-04-23 16:42:07] [OK] game type corrected: 帝国时代III => 策略
+[2026-04-23 16:42:07] [OK] article type corrected: 帝国时代III => 策略
+[2026-04-23 16:42:07] [OK] game type corrected: 帝国时代 => 策略
+[2026-04-23 16:42:07] [OK] article type corrected: 帝国时代 => 策略
+[2026-04-23 16:42:07] [OK] game type corrected: 益智之谜：战神的挑战 => 角色扮演
+[2026-04-23 16:42:07] [OK] article type corrected: 益智之谜：战神的挑战 => 角色扮演
+[2026-04-23 16:42:07] [OK] game type corrected: Wifi对应 谁都能玩大全 => 策略
+[2026-04-23 16:42:07] [OK] article type corrected: Wifi对应 谁都能玩大全 => 策略
+[2026-04-23 16:42:07] [OK] game type corrected: 古堡迷踪 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 古堡迷踪 => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: 祝福的钟声 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 祝福的钟声 => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: I/O => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: I/O => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: To Heart => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: To Heart => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: Diddy Kong Racing DS => 竞速
+[2026-04-23 16:42:07] [OK] article type corrected: Diddy Kong Racing DS => 竞速
+[2026-04-23 16:42:07] [OK] game type corrected: Lの季節2 -invisible memories- => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: Lの季節2 -invisible memories- => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: 逆转裁判 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 逆转裁判 => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: 逆转裁判4 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 逆转裁判4 => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: 秋之回忆5：中断的胶片 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 秋之回忆5：中断的胶片 => 冒险
+[2026-04-23 16:42:07] [OK] game type corrected: 第七夜：无限轮回的终结 => 冒险
+[2026-04-23 16:42:07] [OK] article type corrected: 第七夜：无限轮回的终结 => 冒险
+[2026-04-23 16:42:10] [INFO] bangumi page offset=450, count=30
+[2026-04-23 16:42:10] [OK] game type corrected: 时空轮回 => 冒险
+[2026-04-23 16:42:10] [OK] article type corrected: 时空轮回 => 冒险
+[2026-04-23 16:42:10] [OK] game type corrected: Remember11：无限轮回的时光 => 冒险
+[2026-04-23 16:42:10] [OK] article type corrected: Remember11：无限轮回的时光 => 冒险
+[2026-04-23 16:42:10] [OK] game type corrected: 林克的十字弓訓練 => 射击
+[2026-04-23 16:42:10] [OK] article type corrected: 林克的十字弓訓練 => 射击
+[2026-04-23 16:42:10] [OK] game type corrected: 交响乐之雨 => 冒险
+[2026-04-23 16:42:10] [OK] article type corrected: 交响乐之雨 => 冒险
+[2026-04-23 16:42:10] [OK] game type corrected: 天使小夜曲 => 冒险
+[2026-04-23 16:42:10] [OK] article type corrected: 天使小夜曲 => 冒险
+[2026-04-23 16:42:10] [OK] game type corrected: 东方绯想天 ～ Scarlet Weather Rhapsody. => 动作
+[2026-04-23 16:42:10] [OK] article type corrected: 东方绯想天 ～ Scarlet Weather Rhapsody. => 动作
+[2026-04-23 16:42:10] [OK] game type corrected: 东方萃梦想 ～ Immaterial and Missing Power. => 动作
+[2026-04-23 16:42:10] [OK] article type corrected: 东方萃梦想 ～ Immaterial and Missing Power. => 动作
+[2026-04-23 16:42:10] [OK] game type corrected: 东方灵异传 ～ Highly Responsive to Prayers. => 射击
+[2026-04-23 16:42:10] [OK] article type corrected: 东方灵异传 ～ Highly Responsive to Prayers. => 射击
+[2026-04-23 16:42:11] [OK] game type corrected: 东方烈华传 => 射击
+[2026-04-23 16:42:11] [OK] article type corrected: 东方烈华传 => 射击
+[2026-04-23 16:42:11] [OK] game type corrected: 水仙 => 冒险
+[2026-04-23 16:42:11] [OK] article type corrected: 水仙 => 冒险
+[2026-04-23 16:42:11] [OK] game type corrected: 水仙2 => 冒险
+[2026-04-23 16:42:11] [OK] article type corrected: 水仙2 => 冒险
+[2026-04-23 16:42:11] [OK] game type corrected: 120日元之春 => 冒险
+[2026-04-23 16:42:11] [OK] article type corrected: 120日元之春 => 冒险
+[2026-04-23 16:42:11] [OK] game type corrected: 青空下的约定 => 冒险
+[2026-04-23 16:42:11] [OK] article type corrected: 青空下的约定 => 冒险
+[2026-04-23 16:42:11] [OK] game type corrected: 红楼梦 => 模拟经营
+[2026-04-23 16:42:11] [OK] article type corrected: 红楼梦 => 模拟经营
+[2026-04-23 16:42:11] [OK] game type corrected: 上旋高手3 => 策略
+[2026-04-23 16:42:11] [OK] article type corrected: 上旋高手3 => 策略
+[2026-04-23 16:42:11] [OK] game type corrected: 传颂之物 致逝者的摇篮曲 => 角色扮演
+[2026-04-23 16:42:11] [OK] article type corrected: 传颂之物 致逝者的摇篮曲 => 角色扮演
+[2026-04-23 16:42:14] [INFO] bangumi page offset=480, count=30
+[2026-04-23 16:42:14] [OK] game type corrected: 订购吧！我们的世界 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 订购吧！我们的世界 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: 魔界战记 携带版 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 魔界战记 携带版 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: 最终幻想7 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 最终幻想7 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: 伊苏 -纳比斯汀的方舟- 特别版 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 伊苏 -纳比斯汀的方舟- 特别版 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: インフィニットループ 古城が見せた夢 => 冒险
+[2026-04-23 16:42:14] [OK] article type corrected: インフィニットループ 古城が見せた夢 => 冒险
+[2026-04-23 16:42:14] [OK] game type corrected: 天诛4 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 天诛4 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 偶像大师 SP 完美之日 => 策略
+[2026-04-23 16:42:14] [OK] article type corrected: 偶像大师 SP 完美之日 => 策略
+[2026-04-23 16:42:14] [OK] game type corrected: 偶像大师 SP 漫游之星 => 模拟经营
+[2026-04-23 16:42:14] [OK] article type corrected: 偶像大师 SP 漫游之星 => 模拟经营
+[2026-04-23 16:42:14] [OK] game type corrected: 偶像大师 SP 思念之月 => 模拟经营
+[2026-04-23 16:42:14] [OK] article type corrected: 偶像大师 SP 思念之月 => 模拟经营
+[2026-04-23 16:42:14] [OK] game type corrected: アメサラサ => 冒险
+[2026-04-23 16:42:14] [OK] article type corrected: アメサラサ => 冒险
+[2026-04-23 16:42:14] [OK] game type corrected: 无尽的传说 ：勇者密码 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 无尽的传说 ：勇者密码 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: 地牢围攻：痛苦王座 => 角色扮演
+[2026-04-23 16:42:14] [OK] article type corrected: 地牢围攻：痛苦王座 => 角色扮演
+[2026-04-23 16:42:14] [OK] game type corrected: 秋之回忆：从今以后again => 冒险
+[2026-04-23 16:42:14] [OK] article type corrected: 秋之回忆：从今以后again => 冒险
+[2026-04-23 16:42:14] [OK] game type corrected: 恶魔城 审判 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 恶魔城 审判 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 拳皇98 终极之战 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 拳皇98 终极之战 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 街头霸王3.3：战出未来 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 街头霸王3.3：战出未来 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 真·三国无双 联合突袭 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 真·三国无双 联合突袭 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 人中之龙3 => 动作
+[2026-04-23 16:42:14] [OK] article type corrected: 人中之龙3 => 动作
+[2026-04-23 16:42:14] [OK] game type corrected: 混沌头 => 冒险
+[2026-04-23 16:42:15] [OK] article type corrected: 混沌头 => 冒险
+[2026-04-23 16:42:15] [OK] game type corrected: 幕末恋华：新选组 DS => 冒险
+[2026-04-23 16:42:15] [OK] article type corrected: 幕末恋华：新选组 DS => 冒险
+[2026-04-23 16:42:15] [OK] game type corrected: 战场女武神 => 角色扮演
+[2026-04-23 16:42:15] [OK] article type corrected: 战场女武神 => 角色扮演
+[2026-04-23 16:42:15] [OK] game type corrected: 王国的兴起： 传奇延续 => 策略
+[2026-04-23 16:42:15] [OK] article type corrected: 王国的兴起： 传奇延续 => 策略
+[2026-04-23 16:42:15] [OK] game type corrected: 杀戮地带2 => 射击
+[2026-04-23 16:42:15] [OK] article type corrected: 杀戮地带2 => 射击
+[2026-04-23 16:42:15] [OK] game type corrected: 花 => 动作
+[2026-04-23 16:42:15] [OK] article type corrected: 花 => 动作
+[2026-04-23 16:42:15] [OK] game type corrected: 东方幻想麻将 => 动作
+[2026-04-23 16:42:15] [OK] article type corrected: 东方幻想麻将 => 动作
+[2026-04-23 16:42:17] [INFO] bangumi page offset=510, count=30
+[2026-04-23 16:42:17] [OK] game type corrected: 咎狗之血PS2版 => 冒险
+[2026-04-23 16:42:17] [OK] article type corrected: 咎狗之血PS2版 => 冒险
+[2026-04-23 16:42:17] [OK] game type corrected: 潜龙谍影 => 动作
+[2026-04-23 16:42:17] [OK] article type corrected: 潜龙谍影 => 动作
+[2026-04-23 16:42:17] [OK] game type corrected: 龙虎斗：携带版 => 冒险
+[2026-04-23 16:42:17] [OK] article type corrected: 龙虎斗：携带版 => 冒险
+[2026-04-23 16:42:18] [OK] game type corrected: 水仙3 => 冒险
+[2026-04-23 16:42:18] [OK] article type corrected: 水仙3 => 冒险
+[2026-04-23 16:42:18] [OK] game type corrected: 超级无敌掌门狗的华丽冒险：血战大黄蜂 => 冒险
+[2026-04-23 16:42:18] [OK] article type corrected: 超级无敌掌门狗的华丽冒险：血战大黄蜂 => 冒险
+[2026-04-23 16:42:18] [OK] game type corrected: 大神 => 动作
+[2026-04-23 16:42:18] [OK] article type corrected: 大神 => 动作
+[2026-04-23 16:42:18] [OK] game type corrected: 核心危机 -最终幻想7- => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 核心危机 -最终幻想7- => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 重生传说 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 重生传说 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 世界传说 光明神话 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 世界传说 光明神话 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 宿命传说2 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 宿命传说2 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 世界传说-召唤者之血统 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 世界传说-召唤者之血统 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 传说世界-换装迷宫3 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 传说世界-换装迷宫3 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 传说迷传说2 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 传说迷传说2 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 传说迷传说1 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 传说迷传说1 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 平凡传说 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 平凡传说 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 凉宫春日的约定 => 冒险
+[2026-04-23 16:42:18] [OK] article type corrected: 凉宫春日的约定 => 冒险
+[2026-04-23 16:42:18] [OK] game type corrected: 捉猴啦 猴子爱作战 => 动作
+[2026-04-23 16:42:18] [OK] article type corrected: 捉猴啦 猴子爱作战 => 动作
+[2026-04-23 16:42:18] [OK] game type corrected: 星之海洋 初次启程 => 角色扮演
+[2026-04-23 16:42:18] [OK] article type corrected: 星之海洋 初次启程 => 角色扮演
+[2026-04-23 16:42:18] [OK] game type corrected: 荣誉勋章：英雄2 => 射击
+[2026-04-23 16:42:18] [OK] article type corrected: 荣誉勋章：英雄2 => 射击
+[2026-04-23 16:42:21] [INFO] bangumi page offset=540, count=30
+[2026-04-23 16:42:21] [OK] game type corrected: 公主联盟 => 角色扮演
+[2026-04-23 16:42:21] [OK] article type corrected: 公主联盟 => 角色扮演
+[2026-04-23 16:42:21] [OK] game type corrected: 大众高尔夫 便携版2 => 体育竞技
+[2026-04-23 16:42:21] [OK] article type corrected: 大众高尔夫 便携版2 => 体育竞技
+[2026-04-23 16:42:21] [OK] game type corrected: 无限回廊 => 冒险
+[2026-04-23 16:42:21] [OK] article type corrected: 无限回廊 => 冒险
+[2026-04-23 16:42:21] [OK] game type corrected: 无双 大蛇 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 无双 大蛇 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 勇者别嚣张 => 策略
+[2026-04-23 16:42:21] [OK] article type corrected: 勇者别嚣张 => 策略
+[2026-04-23 16:42:21] [OK] game type corrected: 北欧女神 蕾娜斯 => 角色扮演
+[2026-04-23 16:42:21] [OK] article type corrected: 北欧女神 蕾娜斯 => 角色扮演
+[2026-04-23 16:42:21] [OK] game type corrected: 乐克乐克 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 乐克乐克 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 罪恶装备XX ACCENT CORE PLUS => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 罪恶装备XX ACCENT CORE PLUS => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: Fate/老虎大乱斗 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: Fate/老虎大乱斗 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 勇者别嚣张or2 => 策略
+[2026-04-23 16:42:21] [OK] article type corrected: 勇者别嚣张or2 => 策略
+[2026-04-23 16:42:21] [OK] game type corrected: 啪嗒嘭2 咚锵 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 啪嗒嘭2 咚锵 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 伊加传说 水之魔石 => 角色扮演
+[2026-04-23 16:42:21] [OK] article type corrected: 伊加传说 水之魔石 => 角色扮演
+[2026-04-23 16:42:21] [OK] game type corrected: 乐克乐克2 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 乐克乐克2 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 零·超兄貴 => 射击
+[2026-04-23 16:42:21] [OK] article type corrected: 零·超兄貴 => 射击
+[2026-04-23 16:42:21] [OK] game type corrected: 普利尼 俺当主角行吗？ => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 普利尼 俺当主角行吗？ => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 无双大蛇 魔王再临 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 无双大蛇 魔王再临 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 战国BASARA 战斗英雄 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 战国BASARA 战斗英雄 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 幻想高尔夫 魔法飞球 便携版 => 体育竞技
+[2026-04-23 16:42:21] [OK] article type corrected: 幻想高尔夫 魔法飞球 便携版 => 体育竞技
+[2026-04-23 16:42:21] [OK] game type corrected: 夢想灯籠 => 冒险
+[2026-04-23 16:42:21] [OK] article type corrected: 夢想灯籠 => 冒险
+[2026-04-23 16:42:21] [OK] game type corrected: 噬魂师：战斗共鸣 => 动作
+[2026-04-23 16:42:21] [OK] article type corrected: 噬魂师：战斗共鸣 => 动作
+[2026-04-23 16:42:21] [OK] game type corrected: 牧场物语 蜜糖村与村民的愿望 => 模拟经营
+[2026-04-23 16:42:21] [OK] article type corrected: 牧场物语 蜜糖村与村民的愿望 => 模拟经营
+[2026-04-23 16:42:21] [OK] game type corrected: 零～月蚀的假面～ => 冒险
+[2026-04-23 16:42:21] [OK] article type corrected: 零～月蚀的假面～ => 冒险
+[2026-04-23 16:42:21] [OK] game type corrected: 零～刺青之声～ => 冒险
+[2026-04-23 16:42:21] [OK] article type corrected: 零～刺青之声～ => 冒险
+[2026-04-23 16:42:21] [OK] game type corrected: 零～ZERO～ => 冒险
+[2026-04-23 16:42:21] [OK] article type corrected: 零～ZERO～ => 冒险
+[2026-04-23 16:42:24] [INFO] bangumi page offset=570, count=30
+[2026-04-23 16:42:24] [OK] game type corrected: 模拟人生3 => 模拟经营
+[2026-04-23 16:42:24] [OK] article type corrected: 模拟人生3 => 模拟经营
+[2026-04-23 16:42:24] [OK] game type corrected: 星际争霸2：自由之翼 => 策略
+[2026-04-23 16:42:24] [OK] article type corrected: 星际争霸2：自由之翼 => 策略
+[2026-04-23 16:42:24] [OK] game type corrected: 秋之回忆6：三角波动 => 冒险
+[2026-04-23 16:42:24] [OK] article type corrected: 秋之回忆6：三角波动 => 冒险
+[2026-04-23 16:42:24] [OK] game type corrected: 初音未来：歌姬计划 => 模拟经营
+[2026-04-23 16:42:24] [OK] article type corrected: 初音未来：歌姬计划 => 模拟经营
+[2026-04-23 16:42:24] [OK] game type corrected: Fate/unlimited codes => 动作
+[2026-04-23 16:42:24] [OK] article type corrected: Fate/unlimited codes => 动作
+[2026-04-23 16:42:24] [OK] game type corrected: GT赛车4 => 竞速
+[2026-04-23 16:42:24] [OK] article type corrected: GT赛车4 => 竞速
+[2026-04-23 16:42:24] [OK] game type corrected: 爆炸头武士 => 动作
+[2026-04-23 16:42:24] [OK] article type corrected: 爆炸头武士 => 动作
+[2026-04-23 16:42:24] [OK] game type corrected: 虐杀原形 => 动作
+[2026-04-23 16:42:24] [OK] article type corrected: 虐杀原形 => 动作
+[2026-04-23 16:42:24] [OK] game type corrected: 上吧!源先生 ～大力工头晚霞木工物语 => 动作
+[2026-04-23 16:42:24] [OK] article type corrected: 上吧!源先生 ～大力工头晚霞木工物语 => 动作
+[2026-04-23 16:42:24] [OK] game type corrected: 英雄传说4：朱红之泪 => 角色扮演
+[2026-04-23 16:42:24] [OK] article type corrected: 英雄传说4：朱红之泪 => 角色扮演
+[2026-04-23 16:42:24] [OK] game type corrected: 死神：魂之热斗5 => 动作
+[2026-04-23 16:42:24] [OK] article type corrected: 死神：魂之热斗5 => 动作
+[2026-04-23 16:42:24] [OK] game type corrected: 伊苏7 => 角色扮演
+[2026-04-23 16:42:24] [OK] article type corrected: 伊苏7 => 角色扮演
+[2026-04-23 16:42:24] [OK] game type corrected: 神隐之狼 => 冒险
+[2026-04-23 16:42:24] [OK] article type corrected: 神隐之狼 => 冒险
+[2026-04-23 16:42:24] [OK] game type corrected: 秋之回忆 => 冒险
+[2026-04-23 16:42:24] [OK] article type corrected: 秋之回忆 => 冒险
+[2026-04-23 16:42:24] [OK] game type corrected: 秋之回忆2 => 冒险
+[2026-04-23 16:42:24] [OK] article type corrected: 秋之回忆2 => 冒险
+[2026-04-23 16:42:25] [OK] game type corrected: 沦为回忆的你 ~秋之回忆~ => 冒险
+[2026-04-23 16:42:25] [OK] article type corrected: 沦为回忆的你 ~秋之回忆~ => 冒险
+[2026-04-23 16:42:25] [OK] game type corrected: 秋之回忆：从今以后 => 冒险
+[2026-04-23 16:42:25] [OK] article type corrected: 秋之回忆：从今以后 => 冒险
+[2026-04-23 16:42:25] [OK] game type corrected: 12R跳跃的时空 => 冒险
+[2026-04-23 16:42:25] [OK] article type corrected: 12R跳跃的时空 => 冒险
+[2026-04-23 16:42:25] [OK] game type corrected: EA运动活力 => 动作
+[2026-04-23 16:42:25] [OK] article type corrected: EA运动活力 => 动作
+[2026-04-23 16:42:25] [OK] game type corrected: 大富翁4 => 策略
+[2026-04-23 16:42:25] [OK] article type corrected: 大富翁4 => 策略
+[2026-04-23 16:42:25] [OK] game type corrected: 克莱夫·巴克的耶利哥 => 射击
+[2026-04-23 16:42:25] [OK] article type corrected: 克莱夫·巴克的耶利哥 => 射击
+[2026-04-23 16:42:25] [INFO] bangumi summary: seen=600, skippedNoName=0, keptNonCnName=38
+[2026-04-23 16:42:25] [INFO] type corrected summary: game=354, article=260
+[2026-04-23 16:42:25] [INFO] guide game pool prepared: 600, game keyword now: 1415
+[2026-04-23 16:42:25] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=4
+[2026-04-23 16:42:25] [INFO] news list parsed: https://www.gamersky.com/news/, added=1
+[2026-04-23 16:42:25] [INFO] news list parsed: https://www.gamersky.com/ent/, added=1
+[2026-04-23 16:42:26] [INFO] news skipped(not game related): 2026年艺考结果已公布 脸有观众缘么？
+[2026-04-23 16:42:26] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 16:42:26] [INFO] END cn content sync, gameInserted=0, articleInserted=178, newsInserted=0, skipped=2, failed=0
+[2026-04-23 16:42:26] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-164110.log

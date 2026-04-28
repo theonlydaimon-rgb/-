@@ -1,0 +1,34 @@
+flowchart LR
+  U1["游客/前台用户<br/>front/front"] -->|HTTP| APP
+  U2["管理员<br/>admin Vue"] -->|HTTP| APP
+  OPS["脚本/运维调用"] -->|HTTP| APP
+
+  subgraph APP["Spring Boot 单体应用（context-path: /springboot49c2c）"]
+    WEB["Controller API 层"]
+    AUTH["鉴权层<br/>AuthorizationInterceptor + TokenService"]
+    SVC["业务层<br/>Service / ServiceImpl"]
+    DAO["数据层<br/>DAO + Mapper XML（MyBatis-Plus）"]
+    JOB["定时任务<br/>HotRankingScheduler"]
+    HOTFIX["启动热修复<br/>SchemaHotfixRunner"]
+  end
+
+  WEB --> AUTH
+  WEB --> SVC
+  SVC --> DAO
+  JOB --> SVC
+  HOTFIX --> DB
+
+  subgraph STATIC["静态与文件资源"]
+    FRONT["前台静态页<br/>classpath:/front"]
+    ADMIN["后台静态页<br/>classpath:/admin"]
+    UPLOAD["上传文件<br/>static/upload"]
+  end
+
+  WEB --> FRONT
+  WEB --> ADMIN
+  WEB --> UPLOAD
+  SVC --> UPLOAD
+
+  DAO --> DB[("MySQL: springboot49c2c")]
+  WEB --> EXT["外部接口/站点<br/>FreeToGame API、资讯源、来源网页、百度人脸API"]
+  SVC --> EXT

@@ -1,0 +1,73 @@
+﻿[2026-04-23 12:39:51] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=True
+[2026-04-23 12:39:51] [OK] backend reachable
+[2026-04-23 12:39:51] [OK] admin login ok: abo
+[2026-04-23 12:39:51] [OK] game type initialized
+[2026-04-23 12:39:51] [INFO] loaded existing data: games=0, articleSource=0, newsTitle=0, newsSource=0
+[2026-04-23 12:39:51] [INFO] game keyword loaded: 0
+[2026-04-23 12:40:01] [INFO] bangumi page offset=0, count=10
+[2026-04-23 12:40:01] [OK] game inserted: 合金弹头7
+[2026-04-23 12:40:01] [OK] article inserted: 合金弹头7
+[2026-04-23 12:40:01] [OK] game inserted: 军团要塞2
+[2026-04-23 12:40:01] [OK] article inserted: 军团要塞2
+[2026-04-23 12:40:01] [OK] game inserted: 虚幻竞技场3
+[2026-04-23 12:40:01] [OK] article inserted: 虚幻竞技场3
+[2026-04-23 12:40:01] [OK] game inserted: 节奏天国 金
+[2026-04-23 12:40:01] [OK] article inserted: 节奏天国 金
+[2026-04-23 12:40:01] [OK] game inserted: CLANNAD
+[2026-04-23 12:40:01] [OK] article inserted: CLANNAD
+[2026-04-23 12:40:01] [OK] game inserted: 潜龙谍影4 爱国者之枪
+[2026-04-23 12:40:01] [OK] article inserted: 潜龙谍影4 爱国者之枪
+[2026-04-23 12:40:01] [OK] game inserted: 恶魔城 被夺走的刻印
+[2026-04-23 12:40:01] [OK] article inserted: 恶魔城 被夺走的刻印
+[2026-04-23 12:40:01] [OK] game inserted: 动物之森：城市大家庭
+[2026-04-23 12:40:01] [OK] article inserted: 动物之森：城市大家庭
+[2026-04-23 12:40:01] [OK] game inserted: 仙剑奇侠传
+[2026-04-23 12:40:01] [OK] article inserted: 仙剑奇侠传
+[2026-04-23 12:40:01] [OK] game inserted: 新仙剑奇侠传
+[2026-04-23 12:40:01] [OK] article inserted: 新仙剑奇侠传
+[2026-04-23 12:40:01] [INFO] bangumi summary: seen=10, skippedNoName=0, keptNonCnName=1
+[2026-04-23 12:40:01] [INFO] guide game pool prepared: 10, game keyword now: 20
+[2026-04-23 12:40:01] [INFO] guide fill start: min=5, max=10, searchPagesPerGame=2
+[2026-04-23 12:40:04] [WARN] guide fill no match: game=合金弹头7, current=0, target=5
+[2026-04-23 12:40:06] [WARN] guide search empty: 军团要塞2
+[2026-04-23 12:40:08] [WARN] guide search empty: 虚幻竞技场3
+[2026-04-23 12:40:10] [OK] guide article inserted: game=节奏天国 金, title=NDS《节奏天国 黄金版》全游戏详解
+[2026-04-23 12:40:10] [INFO] guide fill result: game=节奏天国 金, added=1, now=1
+[2026-04-23 12:40:12] [WARN] guide search empty: CLANNAD
+[2026-04-23 12:40:14] [OK] guide article inserted: game=潜龙谍影4 爱国者之枪, title=《合金装备4》剧情电影 全中文剧情视频
+[2026-04-23 12:40:14] [INFO] guide fill result: game=潜龙谍影4 爱国者之枪, added=1, now=1
+[2026-04-23 12:40:17] [OK] guide article inserted: game=恶魔城 被夺走的刻印, title=NDS《恶魔城 被夺走的刻印》剧情对话攻略
+[2026-04-23 12:40:17] [OK] guide article inserted: game=恶魔城 被夺走的刻印, title=NDS《恶魔城：被夺走的刻印》详攻+隐藏要素和BOSS无伤打法
+[2026-04-23 12:40:17] [OK] guide article inserted: game=恶魔城 被夺走的刻印, title=NDS《恶魔城：被夺走的刻印》boss无伤视频
+[2026-04-23 12:40:18] [OK] guide article inserted: game=恶魔城 被夺走的刻印, title=《赤痕夜之仪式》恶魔城系列彩蛋盘点 赤痕夜之仪式有哪些彩蛋
+[2026-04-23 12:40:18] [INFO] guide fill result: game=恶魔城 被夺走的刻印, added=4, now=4
+[2026-04-23 12:40:20] [WARN] guide fill no match: game=动物之森：城市大家庭, current=0, target=5
+[2026-04-23 12:40:23] [OK] guide article inserted: game=仙剑奇侠传, title=《仙剑奇侠传7》图文攻略 主、支线任务流程攻略
+[2026-04-23 12:40:24] [OK] guide article inserted: game=仙剑奇侠传, title=《仙剑奇侠传6》图文攻略 主线任务图文流程攻略
+[2026-04-23 12:40:24] [INFO] guide fill result: game=仙剑奇侠传, added=2, now=2
+[2026-04-23 12:40:26] [OK] guide article inserted: game=新仙剑奇侠传, title=《新仙剑奇侠传》极限最低等级通关视频攻略
+[2026-04-23 12:40:26] [INFO] guide fill result: game=新仙剑奇侠传, added=1, now=1
+[2026-04-23 12:40:27] [INFO] news list parsed: https://www.gamersky.com/news/, added=10
+[2026-04-23 12:40:27] [INFO] news list parsed: https://www.gamersky.com/ent/, added=10
+[2026-04-23 12:40:27] [INFO] news skipped(not game related): 诺基亚市值突破4000亿 从砸核桃神器到靠AI逆袭
+[2026-04-23 12:40:27] [OK] news inserted: 破解组织又破两城！《AC》作品又遭殃 育碧雪上加霜
+[2026-04-23 12:40:27] [INFO] news skipped(not game related): 华晨宇直播道歉！超级自责直接哭了 演唱会延期
+[2026-04-23 12:40:28] [OK] news inserted: 小岛拿到新Xbox开发机了？手握神秘盒子和新CEO合影！
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 影后查理兹·塞隆出席新片首映礼
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 《法环》片场新流出：食粪者处刑！还有玛莉卡女王
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 陈妍希告了陈晓粉丝 并申请强制执行：造谣辱骂长达十年
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 千万网红蓝战非复出带货：曾年入9位数 如今蹲直播间卖枸杞汁
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 宝可梦被冲烂了！选手挥拳庆祝夺冠却被判负 回应来了
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 陈坤回应饰演林则徐：他是活人感特别强的“人味儿”英雄
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 李小冉双臂写满小抄 曾自嘲自己50岁记不住歌词
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 98年女大学生做保洁爸妈认为扫大街 质疑学历什么用
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): “虞书欣戛纳生图”登上热搜 戛纳官方迅速辟谣
+[2026-04-23 12:40:28] [INFO] news skipped(not game related): 朱之文回应翻红：是网友太优秀喜欢普通的我
+[2026-04-23 12:40:29] [INFO] news skipped(not game related): 查理兹塞隆自述家庭惨剧：我妈妈为救我杀了爸爸
+[2026-04-23 12:40:29] [INFO] news skipped(not game related): 健身佬对药娘如同新兵蛋子 连裤袜一定要有中锋的囧图
+[2026-04-23 12:40:29] [INFO] news skipped(not game related): 67岁六小龄童公开表演耍金箍棒 美猴王风采不减当年
+[2026-04-23 12:40:29] [INFO] news skipped(not game related): 卤鹅哥宣布“追随”甲亢哥！向世界传播荣昌美食
+[2026-04-23 12:40:29] [INFO] news skipped(not game related): 美食博主做出"玻璃炸鸡" 网友:艺术还是邪术？
+[2026-04-23 12:40:29] [INFO] END cn content sync, gameInserted=10, articleInserted=19, newsInserted=2, skipped=18, failed=0
+[2026-04-23 12:40:29] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-123951.log

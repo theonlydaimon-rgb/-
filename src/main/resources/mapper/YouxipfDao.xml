@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.YouxipfDao">
+
+	<!-- 通用查询映射结果 -->
+	<resultMap id="BaseResultMap" type="com.entity.YouxipfEntity">
+		<id column="id" property="id" />
+		<result column="addtime" property="addtime" />
+		<result column="userid" property="userid" />
+		<result column="gameid" property="gameid" />
+		<result column="score" property="score" />
+	</resultMap>
+
+	<!-- 通用查询结果列 -->
+	<sql id="Base_Column_List">
+		id, addtime, userid, gameid, score
+	</sql>
+
+	<!-- 查询单个 -->
+	<select id="selectById" resultMap="BaseResultMap" parameterType="java.lang.Long">
+		select
+		<include refid="Base_Column_List" />
+		from youxipf
+		where id = #{id}
+	</select>
+
+	<!-- 查询指定行数据 -->
+	<select id="selectByMap" resultMap="BaseResultMap" parameterType="java.util.Map">
+		select
+		<include refid="Base_Column_List" />
+		from youxipf
+		where 1=1
+		<if test="userid != null">
+			and userid = #{userid}
+		</if>
+		<if test="gameid != null">
+			and gameid = #{gameid}
+		</if>
+	</select>
+
+	<!-- 统计数量 -->
+	<select id="count" parameterType="java.util.Map" resultType="java.lang.Integer">
+		select count(1) from youxipf
+		where 1=1
+		<if test="userid != null">
+			and userid = #{userid}
+		</if>
+		<if test="gameid != null">
+			and gameid = #{gameid}
+		</if>
+	</select>
+
+	<!-- 插入所有字段 -->
+	<insert id="insert" keyProperty="id" useGeneratedKeys="true" parameterType="com.entity.YouxipfEntity">
+		insert into youxipf
+		(id, addtime, userid, gameid, score)
+		values
+		(#{id}, #{addtime}, #{userid}, #{gameid}, #{score})
+	</insert>
+
+</mapper>

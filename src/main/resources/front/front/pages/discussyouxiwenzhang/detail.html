@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>评论详情</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/common.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <style>
+    body { background:#f6f8fc; }
+    .shell { width:min(1080px, calc(100% - 32px)); margin:24px auto 40px; }
+    .panel { background:#fff; border-radius:18px; box-shadow:0 12px 28px rgba(15,23,42,.08); padding:18px; }
+    .title { font-size:24px; font-weight:700; margin-bottom:12px; }
+    .card { border:1px solid #e2e8f0; border-radius:14px; padding:12px; margin-bottom:10px; }
+    .head { display:flex; align-items:center; gap:8px; margin-bottom:6px; }
+    .avatar { width:36px; height:36px; border-radius:50%; background:#cbd5e1; overflow:hidden; }
+    .avatar img { width:100%; height:100%; object-fit:cover; }
+    .name { font-weight:700; }
+    .meta { color:#64748b; font-size:12px; }
+    .text { line-height:1.8; color:#334155; white-space:pre-wrap; }
+    .reply { margin-left:32px; background:#f8fafc; }
+  </style>
+</head>
+<body>
+<div id="app" class="shell">
+  <div class="panel">
+    <div class="title">评论详情（全部回复）</div>
+    <div class="card" v-for="item in comments" :key="item.id">
+      <div class="head">
+        <div class="avatar"><img :src="img(item.avatar)" alt=""></div>
+        <div class="name">{{ item.nickname || '匿名用户' }}</div>
+        <div class="meta">{{ item.addtime }} <span v-if="item.score">· 评分 {{ item.score }}</span></div>
+      </div>
+      <div class="text">{{ item.content }}</div>
+
+      <div class="card reply" v-for="reply in item.replies" :key="reply.id">
+        <div class="head">
+          <div class="avatar"><img :src="img(reply.avatar)" alt=""></div>
+          <div class="name">{{ reply.nickname || '匿名回复' }}</div>
+          <div class="meta">{{ reply.addtime }}</div>
+        </div>
+        <div class="text">{{ reply.content }}</div>
+      </div>
+    </div>
+    <div v-if="!comments.length" class="meta">暂无评论</div>
+  </div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script>
+var vue = new Vue({
+  el: '#app',
+  data: { baseurl:'', id:'', comments:[] },
+  methods: {
+    img: function(v){ if(!v) return '../../img/avator.png'; return v.indexOf('http')===0 ? v : this.baseurl + v },
+    load: function(){
+      layui.http.request('discussyouxiwenzhang/thread/' + this.id, 'get', { replyLimit: 1000 }, function(res){
+        vue.comments = res.list || []
+      })
+    }
+  }
+})
+layui.use(['http'], function(){
+  vue.baseurl = layui.http.baseurl
+  vue.id = layui.http.getParam('id')
+  vue.load()
+})
+</script>
+</body>
+</html>

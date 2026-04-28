@@ -1,0 +1,23 @@
+﻿[2026-04-23 19:49:32] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=False, newsFilterMode=balanced
+[2026-04-23 19:49:32] [OK] backend reachable
+[2026-04-23 19:49:32] [OK] admin login ok: abo
+[2026-04-23 19:49:32] [OK] game type initialized
+[2026-04-23 19:49:32] [INFO] game type loaded: 22
+[2026-04-23 19:49:36] [INFO] loaded existing data: games=899, articleSource=1349, newsTitle=22, newsSource=22
+[2026-04-23 19:49:36] [INFO] game keyword loaded: 2070
+[2026-04-23 19:49:36] [INFO] bangumi summary: seen=0, skippedNoName=0, keptNonCnName=0
+[2026-04-23 19:49:36] [INFO] type corrected summary: game=0, article=0
+[2026-04-23 19:49:36] [INFO] cover summary: defaultFallback=0, gameCoverCorrected=0, articleCoverCorrected=0
+[2026-04-23 19:49:36] [INFO] repair default cover start
+[2026-04-23 19:49:37] [INFO] repair default cover summary: checked=3, failed=0, gameCoverCorrected=0, articleCoverCorrected=0
+[2026-04-23 19:49:38] [INFO] article type sync by name summary: updated=0, failed=0
+[2026-04-23 19:49:38] [INFO] guide game pool prepared: 899, game keyword now: 2070
+[2026-04-23 19:49:38] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=4
+[2026-04-23 19:49:39] [INFO] news list parsed: https://www.gamersky.com/news/, added=1
+[2026-04-23 19:49:39] [INFO] news list parsed: https://www.gamersky.com/ent/, added=1
+[2026-04-23 19:49:39] [INFO] news parsed: 买车的好时机来了！BBA集体大降价：部分车型直降27万 => cover=1, contentLen=2160, textLen=541, imgCount=3
+[2026-04-23 19:49:39] [INFO] news skipped(not game related): 买车的好时机来了！BBA集体大降价：部分车型直降27万
+[2026-04-23 19:49:39] [INFO] news parsed: 44度高温！印度新德里向学校下达喝水令 => cover=1, contentLen=1679, textLen=370, imgCount=3
+[2026-04-23 19:49:39] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 19:49:39] [INFO] END cn content sync, gameInserted=0, articleInserted=0, newsInserted=0, newsUpdated=0, skipped=2, failed=0
+[2026-04-23 19:49:39] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-194932.log

@@ -1,0 +1,37 @@
+flowchart TB
+  ROOT["游戏分享网站 功能结构"]
+
+  ROOT --> A["1. 前台门户"]
+  A --> A1["首页预览聚合（home/preview）"]
+  A --> A2["游戏文章（列表/详情/feed/自动排序）"]
+  A --> A3["互动行为（点赞/点踩/收藏/评论/评分）"]
+  A --> A4["热门榜单（综合热榜 + 编辑推荐）"]
+  A --> A5["交流论坛（发帖/回复/我的帖子）"]
+  A --> A6["游戏资讯（列表/详情）"]
+  A --> A7["个人中心（资料、收藏、等级称号）"]
+
+  ROOT --> B["2. 后台管理"]
+  B --> B1["账号与权限（users、yonghu、token）"]
+  B --> B2["内容管理（游戏文章/资讯/论坛/评论/收藏）"]
+  B --> B3["基础配置（轮播图 config、文件上传下载）"]
+  B --> B4["榜单管理（remenbangdan）"]
+  B --> B5["游戏类型管理（youxileixing）"]
+
+  ROOT --> C["3. 成长体系"]
+  C --> C1["每日任务（dailytask/usertask）"]
+  C --> C2["经验与等级（userexp/userlevel）"]
+  C --> C3["成就系统（achievement/userachievement）"]
+  C --> C4["称号佩戴（yonghu.currentachievement*）"]
+
+  ROOT --> D["4. 数据采集与治理"]
+  D --> D1["游戏库采集（youxiku/fetchFromApi）"]
+  D --> D2["文章采集与库同步（youxiwenzhang/fetchFromApi、syncFromGameLibrary）"]
+  D --> D3["资讯采集（news/fetchFromApi）"]
+  D --> D4["封面本地化与重绑定（localizeCovers/rebind/manualBind）"]
+  D --> D5["异常游戏名恢复（recoverBadGameNames）"]
+
+  ROOT --> E["5. 系统支撑能力"]
+  E --> E1["统一鉴权拦截（Token + Session）"]
+  E --> E2["通用统计接口（CommonController）"]
+  E --> E3["热榜定时刷新（每5分钟）"]
+  E --> E4["启动时数据库热修复"]

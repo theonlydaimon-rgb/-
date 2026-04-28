@@ -1,0 +1,439 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>文章详情</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/common.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <style>
+    body { margin: 0; background: #f4f7fb; color: #1f2937; }
+    .shell { width: min(1120px, calc(100% - 30px)); margin: 24px auto 40px; }
+    .panel { background: #fff; border-radius: 22px; box-shadow: 0 16px 42px rgba(15, 23, 42, .08); overflow: hidden; }
+    .cover { height: 360px; background: linear-gradient(135deg, #cbd5e1, #94a3b8); }
+    .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .content { padding: 24px; }
+    .type-tag { display: inline-flex; padding: 6px 12px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 13px; margin-bottom: 12px; }
+    h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.3; }
+    .meta { display: flex; gap: 10px; flex-wrap: wrap; color: #64748b; margin-bottom: 14px; }
+    .meta span, .meta a { background: #f8fafc; border-radius: 999px; padding: 6px 10px; color: #64748b; text-decoration: none; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+    .actions button { border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer; }
+    .primary { background: #0f172a; color: #fff; }
+    .secondary { background: #e2e8f0; color: #334155; }
+    .article-content { line-height: 1.9; color: #334155; overflow-wrap: anywhere; }
+    .article-content img { max-width: 100%; border-radius: 12px; }
+    .article-content p { margin: 0 0 14px; }
+    .section { margin-top: 24px; padding: 24px; }
+    .section-title { margin: 0 0 14px; font-size: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .score-box, .comment-form, .reply-box { background: #f8fafc; border-radius: 16px; padding: 14px; margin-bottom: 18px; }
+    textarea { width: 100%; min-height: 90px; border: 1px solid #d8e1ec; border-radius: 12px; padding: 12px; box-sizing: border-box; resize: vertical; background: #fff; }
+    .form-row { margin-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .stars { display: inline-flex; gap: 6px; }
+    .star { font-size: 22px; cursor: pointer; color: #cbd5e1; }
+    .star.active { color: #f59e0b; }
+    .comment-item { border: 1px solid #e2e8f0; border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+    .comment-head { display: flex; gap: 12px; align-items: flex-start; }
+    .avatar { width: 46px; height: 46px; border-radius: 50%; background: #cbd5e1; overflow: hidden; flex-shrink: 0; }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .comment-main { flex: 1; }
+    .comment-author { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .badge { padding: 3px 8px; border-radius: 999px; font-size: 12px; }
+    .badge.level { background: #dbeafe; color: #1d4ed8; }
+    .badge.title { background: #ede9fe; color: #6d28d9; }
+    .badge.score { background: #fef3c7; color: #b45309; }
+    .comment-time { margin-top: 4px; font-size: 12px; color: #94a3b8; }
+    .comment-text { margin-top: 8px; line-height: 1.8; color: #334155; white-space: pre-wrap; }
+    .comment-actions { margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .link-btn { border: 0; background: none; color: #1d4ed8; cursor: pointer; padding: 0; }
+    .reply-list { margin: 12px 0 0 58px; display: flex; flex-direction: column; gap: 8px; }
+    .reply-item { background: #f8fafc; border-radius: 12px; padding: 10px 12px; display: flex; gap: 10px; }
+    .reply-item .avatar { width: 34px; height: 34px; }
+    .reply-box { margin: 10px 0 0 58px; }
+    .empty { text-align: center; color: #64748b; padding: 24px 0; }
+    @media (max-width: 900px) {
+      h1 { font-size: 28px; }
+      .cover { height: 240px; }
+      .reply-list, .reply-box { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="shell" v-if="detail.id">
+    <div class="panel">
+      <div class="cover" v-if="detail.youxifengmian">
+        <img :src="formatImage(detail.youxifengmian)" alt="">
+      </div>
+      <div class="content">
+        <div class="type-tag">{{ detail.youxileixing || '未分类' }}</div>
+        <h1>{{ detail.youximingcheng || '文章详情' }}</h1>
+        <div class="meta">
+          <span>作者 {{ detail.nicheng || detail.yonghuming || '匿名作者' }}</span>
+          <span>发布时间 {{ detail.fabushijian || '-' }}</span>
+          <span>评分 {{ detail.score || 0 }} / 5</span>
+          <span>评分人数 {{ detail.scorenum || 0 }}</span>
+          <span>点赞 {{ detail.thumbsupnum || 0 }}</span>
+          <span>收藏 {{ detail.collectnum || 0 }}</span>
+          <a v-if="detail.laiyuanlianjie" :href="detail.laiyuanlianjie" target="_blank" rel="noopener noreferrer">来源 {{ detail.laiyuanwangzhan || '原网站' }}</a>
+        </div>
+        <div class="actions">
+          <button class="secondary" @click="backToGameDetail">返回游戏详情</button>
+          <button :class="interaction.liked ? 'primary' : 'secondary'" @click="vote('1')">{{ interaction.liked ? '取消点赞' : '点赞' }} {{ detail.thumbsupnum || 0 }}</button>
+          <button :class="interaction.disliked ? 'primary' : 'secondary'" @click="vote('2')">{{ interaction.disliked ? '取消点踩' : '点踩' }} {{ detail.crazilynum || 0 }}</button>
+          <button :class="interaction.collected ? 'primary' : 'secondary'" @click="toggleCollect">{{ interaction.collected ? '已收藏' : '收藏' }} {{ detail.collectnum || 0 }}</button>
+        </div>
+        <div class="article-content" v-if="detail.youxigonglve" v-html="detail.youxigonglve"></div>
+        <div class="empty" v-else>正文正在从原网站同步，暂未获取到内容。</div>
+      </div>
+    </div>
+
+    <div class="section panel">
+      <h2 class="section-title">
+        <span>我的评分</span>
+        <span style="font-size:12px;color:#94a3b8;">评分会直接更新当前文章的综合评分</span>
+      </h2>
+      <div class="score-box">
+        <div style="color:#334155; line-height:1.8;">
+          <div>当前文章评分：{{ detail.score || 0 }} / 5</div>
+          <div>我的评分：{{ myScore || 0 }} / 5</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+          <div class="stars">
+            <span class="star" v-for="star in 5" :key="'article_score_' + star" :class="{active: star <= myScore}" @click="myScore = star">★</span>
+          </div>
+          <button class="primary" @click="submitScore">提交评分</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section panel">
+      <h2 class="section-title">
+        <span>评论与回复</span>
+        <span style="font-size:12px;color:#94a3b8;">{{ comments.length }} 条评论</span>
+      </h2>
+
+      <div class="comment-form">
+        <textarea v-model="commentForm.content" placeholder="写下你的评论"></textarea>
+        <div class="form-row">
+          <div>
+            <div style="margin-bottom:6px;color:#475569;">可选评分（不打分可留空）</div>
+            <div class="stars">
+              <span class="star" v-for="star in 5" :key="'comment_score_' + star" :class="{active: star <= commentForm.score}" @click="commentForm.score = star">★</span>
+            </div>
+          </div>
+          <button class="primary" @click="submitComment">提交评论</button>
+        </div>
+      </div>
+
+      <div v-if="comments.length">
+        <div class="comment-item" v-for="(item,index) in comments" :key="commentKey(item,index)">
+          <div class="comment-head">
+            <div class="avatar"><img :src="formatImage(item.avatar, true)" alt=""></div>
+            <div class="comment-main">
+              <div class="comment-author">
+                <strong>{{ item.nickname || '匿名用户' }}</strong>
+                <span v-if="item.levelName" class="badge level">Lv {{ item.levelName }}</span>
+                <span v-if="item.titleName" class="badge title">{{ item.titleName }}</span>
+                <span v-if="item.score" class="badge score">评分 {{ item.score }}</span>
+              </div>
+              <div class="comment-time">{{ item.addtime }}</div>
+              <div class="comment-text">{{ item.content }}</div>
+              <div class="comment-actions">
+                <button class="link-btn" @click="openReply(item)">回复</button>
+                <button class="link-btn" v-if="item.replyCount > 2 && !replyExpanded[item.id]" @click="expandReplies(item)">查看更多回复（{{ item.replyCount }}）</button>
+                <button class="link-btn" v-if="replyExpanded[item.id] && item.replyCount > 2" @click="collapseReplies(item.id)">收起回复</button>
+              </div>
+            </div>
+          </div>
+          <div class="reply-list" v-if="item.replies && item.replies.length">
+            <div class="reply-item" v-for="(reply,rindex) in item.replies" :key="replyKey(reply,rindex)">
+              <div class="avatar"><img :src="formatImage(reply.avatar, true)" alt=""></div>
+              <div style="flex:1;">
+                <div style="font-weight:600;">{{ reply.nickname || '匿名回复' }}</div>
+                <div class="comment-time">{{ reply.addtime }}</div>
+                <div class="comment-text" style="margin-top:4px;">{{ reply.content }}</div>
+              </div>
+            </div>
+          </div>
+          <div class="reply-box" v-if="replyTarget === item.id">
+            <textarea v-model="replyForm.content" placeholder="输入回复内容"></textarea>
+            <div class="form-row">
+              <span></span>
+              <div style="display:flex; gap:10px;">
+                <button class="secondary" @click="cancelReply">取消</button>
+                <button class="primary" @click="submitReply(item)">发送回复</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div v-else class="empty">暂无评论，来发表第一条评论吧。</div>
+    </div>
+  </div>
+  <div class="shell" v-else>
+    <div class="panel"><div class="empty">文章不存在或已删除。</div></div>
+  </div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script>
+var vue = new Vue({
+  el: '#app',
+  data: {
+    baseurl: '',
+    id: '',
+    gameId: '',
+    gameName: '',
+    gameType: '',
+    detail: { id: 0 },
+    myScore: 0,
+    comments: [],
+    interaction: { liked: false, disliked: false, collected: false },
+    replyTarget: null,
+    replyExpanded: {},
+    commentForm: { content: '', score: 0 },
+    replyForm: { content: '' }
+  },
+  methods: {
+    jump: function(url) { jump(url) },
+    safeId: function(value) {
+      if (value === null || value === undefined) return ''
+      return String(value)
+    },
+    getUserId: function() {
+      return Number(localStorage.getItem('userid') || 0)
+    },
+    isLoggedIn: function() {
+      return this.getUserId() > 0
+    },
+    getNickname: function() {
+      return localStorage.getItem('adminName') || ('用户' + this.getUserId())
+    },
+    formatImage: function(value, isAvatar) {
+      if (!value) return isAvatar ? '../../img/avator.png' : ''
+      var first = String(value).split(',')[0]
+      return first.indexOf('http') === 0 ? first : this.baseurl + first
+    },
+    commentKey: function(item, index) {
+      return this.safeId(item.id) + '_' + this.safeId(item.refid) + '_' + index
+    },
+    replyKey: function(item, index) {
+      return this.safeId(item.id) + '_' + index
+    },
+    ensureLogin: function() {
+      if (!this.isLoggedIn()) {
+        layer.msg('请先登录')
+        return false
+      }
+      return true
+    },
+    loadDetail: function() {
+      if (!this.id || !/^\d+$/.test(String(this.id))) {
+        layer.msg('缺少文章ID')
+        return
+      }
+      layui.http.request('youxiwenzhang/detail/' + this.id, 'get', {}, function(res) {
+        vue.detail = res.data || {}
+        // Keep request id stable. Large Long ids may lose precision in JS numbers.
+        // Do not overwrite current id with detail.id from response.
+        if (!vue.gameName) {
+          vue.gameName = vue.detail.youximingcheng || ''
+        }
+        if (!vue.gameType) {
+          vue.gameType = vue.detail.youxileixing || ''
+        }
+        vue.loadInteraction()
+        vue.loadMyScore()
+        vue.loadComments()
+      })
+    },
+    loadInteraction: function() {
+      this.interaction = { liked: false, disliked: false, collected: false }
+      if (!this.isLoggedIn()) return
+      if (!this.id || !/^\d+$/.test(String(this.id))) return
+      layui.http.request('youxiwenzhang/interaction/' + this.id, 'get', {}, function(res) {
+        var info = res && res.data ? res.data : {}
+        vue.interaction = {
+          liked: !!info.liked,
+          disliked: !!info.disliked,
+          collected: !!info.collected
+        }
+      })
+    },
+    loadMyScore: function() {
+      this.myScore = 0
+      if (!this.isLoggedIn()) return
+      if (!this.id || !/^\d+$/.test(String(this.id))) return
+      layui.http.request('youxipf/list', 'get', {
+        userid: this.getUserId(),
+        gameid: this.id
+      }, function(res) {
+        var list = (res.data && res.data.list) ? res.data.list : []
+        if (list.length && list[0].score) {
+          vue.myScore = Number(list[0].score) || 0
+        }
+      })
+    },
+    vote: function(type) {
+      if (!this.ensureLogin()) return
+      var isLiked = this.interaction.liked
+      var isDisliked = this.interaction.disliked
+      if ((type === '1' && isLiked) || (type === '2' && isDisliked)) {
+        layui.http.request('youxiwenzhang/unthumbsup/' + this.id, 'get', { type: type }, function() {
+          layer.msg(type === '1' ? '已取消点赞' : '已取消点踩')
+          vue.loadDetail()
+          vue.loadInteraction()
+        })
+        return
+      }
+      if (type === '1' && isDisliked) {
+        layui.http.request('youxiwenzhang/unthumbsup/' + this.id, 'get', { type: '2' }, function() {
+          layui.http.request('youxiwenzhang/thumbsup/' + vue.id, 'get', { type: '1' }, function() {
+            layer.msg('点赞成功')
+            vue.loadDetail()
+            vue.loadInteraction()
+          })
+        })
+        return
+      }
+      if (type === '2' && isLiked) {
+        layui.http.request('youxiwenzhang/unthumbsup/' + this.id, 'get', { type: '1' }, function() {
+          layui.http.request('youxiwenzhang/thumbsup/' + vue.id, 'get', { type: '2' }, function() {
+            layer.msg('点踩成功')
+            vue.loadDetail()
+            vue.loadInteraction()
+          })
+        })
+        return
+      }
+      layui.http.request('youxiwenzhang/thumbsup/' + this.id, 'get', { type: type }, function() {
+        layer.msg(type === '1' ? '点赞成功' : '点踩成功')
+        vue.loadDetail()
+        vue.loadInteraction()
+      })
+    },
+    toggleCollect: function() {
+      if (!this.ensureLogin()) return
+      var endpoint = this.interaction.collected ? 'youxiwenzhang/uncollect/' : 'youxiwenzhang/collect/'
+      var message = this.interaction.collected ? '已取消收藏' : '收藏成功'
+      layui.http.request(endpoint + this.id, 'get', {}, function() {
+        layer.msg(message)
+        vue.loadDetail()
+        vue.loadInteraction()
+      })
+    },
+    submitScore: function() {
+      if (!this.ensureLogin()) return
+      if (this.myScore < 1 || this.myScore > 5) {
+        layer.msg('请先选择 1-5 星')
+        return
+      }
+      layui.http.requestJson('youxipf/save', 'post', {
+        userid: this.getUserId(),
+        gameid: String(this.id),
+        score: Number(this.myScore)
+      }, function() {
+        layer.msg('评分成功')
+        vue.loadDetail()
+      })
+    },
+    loadComments: function() {
+      if (!this.id) return
+      layui.http.request('discussyouxiwenzhang/thread/' + this.id, 'get', { replyLimit: 2 }, function(res) {
+        vue.comments = res.list || []
+      })
+    },
+    submitComment: function() {
+      if (!this.ensureLogin()) return
+      var content = (this.commentForm.content || '').trim()
+      if (!content) {
+        layer.msg('请输入评论内容')
+        return
+      }
+      var payload = {
+        refid: String(this.id),
+        userid: this.getUserId(),
+        nickname: this.getNickname(),
+        content: content
+      }
+      if (this.commentForm.score > 0) {
+        payload.score = Number(this.commentForm.score)
+      }
+      layui.http.requestJson('discussyouxiwenzhang/save', 'post', payload, function() {
+        layer.msg('评论成功')
+        vue.commentForm.content = ''
+        vue.commentForm.score = 0
+        vue.loadDetail()
+      })
+    },
+    openReply: function(item) {
+      if (!this.ensureLogin()) return
+      this.replyTarget = item.id
+      this.replyForm.content = ''
+    },
+    cancelReply: function() {
+      this.replyTarget = null
+      this.replyForm.content = ''
+    },
+    submitReply: function(item) {
+      var content = (this.replyForm.content || '').trim()
+      if (!content) {
+        layer.msg('请输入回复内容')
+        return
+      }
+      layui.http.requestJson('discussyouxiwenzhang/save', 'post', {
+        refid: item.refid,
+        parentid: item.id,
+        userid: this.getUserId(),
+        nickname: this.getNickname(),
+        replyuserid: item.userid,
+        replynickname: item.nickname,
+        content: content
+      }, function() {
+        layer.msg('回复成功')
+        vue.replyForm.content = ''
+        vue.replyTarget = null
+        if (vue.replyExpanded[item.id]) {
+          vue.expandReplies(item)
+        } else {
+          vue.loadComments()
+        }
+      })
+    },
+    expandReplies: function(item) {
+      layui.http.request('discussyouxiwenzhang/replies/' + item.id, 'get', {}, function(res) {
+        item.replies = res.list || []
+        vue.$set(vue.replyExpanded, item.id, true)
+      })
+    },
+    collapseReplies: function(commentId) {
+      this.$set(this.replyExpanded, commentId, false)
+      this.loadComments()
+    },
+    backToGameDetail: function() {
+      var gameId = encodeURIComponent(this.gameId || '')
+      var gameName = encodeURIComponent(this.gameName || this.detail.youximingcheng || '')
+      var gameType = encodeURIComponent(this.gameType || this.detail.youxileixing || '')
+      this.jump('../youxiwenzhang/detail.html?gameId=' + gameId + '&gameName=' + gameName + '&gameType=' + gameType)
+    }
+  }
+})
+
+layui.use(['http'], function() {
+  vue.baseurl = layui.http.baseurl
+  vue.id = vue.safeId(layui.http.getParam('id') || '')
+  vue.gameId = layui.http.getParam('gameId') || ''
+  vue.gameName = layui.http.getParam('gameName') || ''
+  vue.gameType = layui.http.getParam('gameType') || ''
+  vue.loadDetail()
+})
+</script>
+</body>
+</html>
+

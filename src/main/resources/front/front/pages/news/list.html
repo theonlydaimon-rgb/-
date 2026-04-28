@@ -1,0 +1,454 @@
+﻿<!DOCTYPE html>
+<html>
+<head lang="en">
+<meta charset="utf-8">
+<title>游戏资讯</title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="../../layui/css/layui.css">
+<link rel="stylesheet" href="../../xznstatic/css/common.css"/>
+<link rel="stylesheet" href="../../xznstatic/css/style.css"/>
+<style>
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(30, 64, 175, 0.12), transparent 26%),
+      linear-gradient(180deg, #f4f7fb 0%, #eef3f9 100%);
+  }
+  #hero-swiper {
+    overflow: hidden;
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.18);
+  }
+  #hero-swiper .layui-carousel-ind li {
+    width: 22px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.6);
+  }
+  #hero-swiper .layui-carousel-ind li.layui-this {
+    background: #00f5d4;
+  }
+  .news-shell {
+    width: 84%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 26px 0 40px;
+  }
+  .news-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 18px 22px;
+    margin: 0 0 22px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #0f172a, #1e293b 54%, #0f766e);
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18);
+    color: #fff;
+  }
+  .news-heading .title-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .news-heading .eyebrow {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.72);
+  }
+  .news-heading .title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .news-heading .summary {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.8;
+  }
+  .news-heading .stat-card {
+    min-width: 210px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+  }
+  .news-heading .stat-card .label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.68);
+    margin-bottom: 6px;
+  }
+  .news-heading .stat-card .value {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+  }
+  .toolbar .path {
+    color: #64748b;
+    font-size: 14px;
+  }
+  .toolbar .search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .toolbar .search-box label {
+    font-size: 15px;
+    color: #0f172a;
+    font-weight: 600;
+  }
+  .toolbar .search-box input {
+    width: 240px;
+    height: 44px;
+    border: 1px solid #dbe3ee;
+    border-radius: 999px;
+    background: #f8fafc;
+    padding: 0 18px;
+    font-size: 14px;
+    color: #0f172a;
+  }
+  .toolbar .search-box button {
+    height: 44px;
+    border: 0;
+    border-radius: 999px;
+    padding: 0 22px;
+    background: linear-gradient(135deg, #bfa35b, #d6bb72);
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(191, 163, 91, 0.32);
+  }
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  .news-card {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 52px rgba(15, 23, 42, 0.14);
+    border-color: rgba(34, 211, 238, 0.36);
+  }
+  .news-content {
+    padding: 20px 22px 22px;
+  }
+  .news-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #64748b;
+  }
+  .news-source {
+    max-width: 46%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .news-title {
+    margin: 0 0 12px;
+    font-size: 29px;
+    line-height: 1.35;
+    color: #0f172a;
+    font-weight: 700;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .news-desc {
+    min-height: 58px;
+    margin-bottom: 16px;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.9;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .news-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .news-footer .source-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #0f766e;
+    font-weight: 600;
+  }
+  .news-footer .more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 96px;
+    height: 38px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: #fff;
+    font-size: 13px;
+  }
+  .empty-box {
+    padding: 70px 20px;
+    border-radius: 24px;
+    text-align: center;
+    color: #64748b;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  }
+  .pager-wrap {
+    margin-top: 28px;
+    text-align: center;
+  }
+  .layui-laypage .layui-laypage-curr .layui-laypage-em {
+    background-color: #bfa35b;
+  }
+  @media (max-width: 1100px) {
+    .news-shell {
+      width: calc(100% - 28px);
+    }
+    .news-grid {
+      grid-template-columns: 1fr;
+    }
+    .news-heading {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  @media (max-width: 640px) {
+    .toolbar {
+      padding: 16px;
+    }
+    .toolbar .search-box {
+      width: 100%;
+    }
+    .toolbar .search-box input {
+      width: 100%;
+    }
+    .news-title {
+      font-size: 24px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div id="app">
+    <div class="banner">
+      <div class="layui-carousel" id="hero-swiper">
+        <div carousel-item>
+          <div v-for="(item,index) in swiperList" :key="index">
+            <img style="width: 100%;height: 100%;object-fit:cover;" :src="item.img" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="news-shell">
+      <div class="news-heading">
+        <div class="title-box">
+          <div class="eyebrow">GAME NEWS FEED</div>
+          <div class="title">游戏资讯</div>
+          <div class="summary">实时聚合游戏资讯，展示标题、摘要、来源和发布时间，点击卡片可查看完整内容。</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">当前资讯数量</div>
+          <div class="value">{{ total || 0 }}</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="path">您现在的位置：游戏资讯</div>
+        <div class="search-box">
+          <label for="title">标题</label>
+          <input type="text" id="title" placeholder="输入资讯标题关键字">
+          <button id="btn-search" type="button">
+            <i class="layui-icon layui-icon-search"></i> 搜索
+          </button>
+        </div>
+      </div>
+
+      <div v-if="dataList.length" class="news-grid">
+        <div class="news-card" v-for="(item,index) in dataList" :key="index" @click="openDetail(item)">
+          <div class="news-content">
+            <div class="news-meta">
+              <span class="news-source">{{ item.sourceSite || '外部来源' }}</span>
+              <span>{{ item.addtime || '-' }}</span>
+            </div>
+            <h3 class="news-title">{{ item.title }}</h3>
+            <div class="news-desc">{{ firstSentence(item.introduction || item.content) }}</div>
+            <div class="news-footer">
+              <span class="source-link">{{ item.sourceUrl ? '来源可追溯' : '来源待补充' }}</span>
+              <span class="more">阅读详情</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div v-else class="empty-box">
+        当前没有可展示的游戏资讯。
+      </div>
+
+      <div class="pager-wrap" id="pager"></div>
+    </div>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script type="text/javascript">
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        swiperList: [],
+        dataList: [],
+        baseurl: '',
+        total: 0,
+        limit: 10,
+        keyword: ''
+      },
+      methods: {
+        jump: function(url) {
+          jump(url)
+        },
+        openDetail: function(item) {
+          if (!item) return
+          var id = item.id == null ? '' : encodeURIComponent(String(item.id))
+          var title = item.title == null ? '' : encodeURIComponent(String(item.title))
+          this.jump('../news/detail.html?id=' + id + '&title=' + title)
+        },
+        stripHtml: function(val) {
+          if (!val) return ''
+          return String(val)
+            .replace(/<[^>]*>/g, ' ')
+            .replace(/&nbsp;/g, ' ')
+            .replace(/\s+/g, ' ')
+            .trim()
+        },
+        firstSentence: function(val) {
+          var text = this.stripHtml(val)
+          if (!text) return '暂无正文摘要'
+          var marks = ['。', '！', '？', '.', '!', '?', '；', ';']
+          var index = -1
+          for (var i = 0; i < marks.length; i++) {
+            var current = text.indexOf(marks[i])
+            if (current !== -1 && (index === -1 || current < index)) {
+              index = current
+            }
+          }
+          if (index !== -1) {
+            return text.substring(0, index + 1)
+          }
+          return text.length > 86 ? text.substring(0, 86) + '...' : text
+        }
+      }
+    });
+
+    layui.use(['layer', 'carousel', 'laypage', 'http', 'jquery'], function() {
+      var carousel = layui.carousel;
+      var laypage = layui.laypage;
+      var http = layui.http;
+      var jquery = layui.jquery;
+
+      vue.baseurl = http.baseurl;
+
+      http.request('config/list', 'get', {
+        page: 1,
+        limit: 5
+      }, function(res) {
+        var rows = res && res.data && res.data.list ? res.data.list : [];
+        var swiperList = [];
+        rows.forEach(function(item) {
+          if (item && item.value) {
+            swiperList.push({
+              img: http.baseurl + item.value
+            });
+          }
+        });
+        if (!swiperList.length) {
+          swiperList.push({ img: '../../img/banner.jpg' });
+        }
+        vue.swiperList = swiperList;
+        vue.$nextTick(function() {
+          carousel.render({
+            elem: '#hero-swiper',
+            width: '100%',
+            height: '312px',
+            arrow: 'hover',
+            anim: 'fade',
+            autoplay: true,
+            interval: 3200,
+            indicator: 'inside'
+          });
+        });
+      });
+
+      function loadPage(page) {
+        http.request('news/list', 'get', {
+          page: page || 1,
+          limit: vue.limit,
+          sort: 'addtime',
+          order: 'desc',
+          title: '%' + (vue.keyword || '') + '%'
+        }, function(res) {
+          var data = res && res.data ? res.data : {};
+          vue.dataList = data.list || [];
+          vue.total = data.total || 0;
+          laypage.render({
+            elem: 'pager',
+            count: vue.total,
+            limit: vue.limit,
+            curr: page || 1,
+            groups: 5,
+            layout: ['prev', 'page', 'next'],
+            theme: '#BFA457',
+            jump: function(obj, first) {
+              if (!first) {
+                loadPage(obj.curr);
+              }
+            }
+          });
+        });
+      }
+
+      jquery('#btn-search').click(function() {
+        vue.keyword = jquery('#title').val() || '';
+        loadPage(1);
+      });
+
+      loadPage(1);
+    });
+  </script>
+</body>
+</html>

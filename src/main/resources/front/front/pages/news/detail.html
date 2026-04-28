@@ -1,0 +1,592 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>游戏资讯详情</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/theme.css" />
+  <link rel="stylesheet" href="../../css/common.css" />
+  <style>
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top right, rgba(15, 118, 110, 0.14), transparent 24%),
+        linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+      color: #0f172a;
+    }
+    #swiper {
+      overflow: hidden;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.14);
+    }
+    .detail-shell {
+      width: 96%;
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 30px 0 46px;
+    }
+    .detail-head {
+      padding: 22px 28px;
+      margin-bottom: 26px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a 58%, #0f766e);
+      color: #fff;
+      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.18);
+    }
+    .detail-head .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 8px;
+    }
+    .detail-head .title {
+      font-size: 54px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+    .detail-head .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .detail-head .meta span {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(60, 89, 163, 0.55);
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 14px;
+    }
+    .detail-card {
+      overflow: hidden;
+      border-radius: 28px;
+      background: #f3f5f9;
+      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.1);
+    }
+    .detail-body {
+      padding: 28px 34px 34px;
+    }
+    .cover-wrap {
+      margin-bottom: 22px;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #dce7ef;
+    }
+    .cover-wrap img {
+      width: 100%;
+      display: block;
+      max-height: 560px;
+      object-fit: cover;
+    }
+    .summary-box {
+      margin-bottom: 20px;
+      padding: 18px 20px;
+      border-radius: 20px;
+      background: #e0e7ec;
+      color: #1e293b;
+      line-height: 1.9;
+      font-size: 15px;
+    }
+    .source-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: #edf2f8;
+      border: 1px solid #cfd9e6;
+    }
+    .source-box .info {
+      color: #1e3a5f;
+      line-height: 1.8;
+      font-size: 15px;
+      word-break: break-all;
+    }
+    .source-box .info strong {
+      color: #0f172a;
+    }
+    .source-box .source-link-text {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    .source-box .source-link-text:hover {
+      text-decoration: underline;
+    }
+    .source-box .source-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 180px;
+      height: 54px;
+      border: 0;
+      border-radius: 999px;
+      padding: 0 24px;
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: #fff;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .article-content {
+      color: #1e293b;
+      line-height: 2.05;
+      font-size: 16px;
+      word-break: break-word;
+    }
+    .article-content p {
+      margin: 0 0 18px;
+    }
+    .article-content img {
+      max-width: 100%;
+      display: block;
+      margin: 18px auto;
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+    }
+    .empty-card {
+      padding: 68px 24px;
+      border-radius: 24px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.95);
+      color: #64748b;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+    @media (max-width: 900px) {
+      .detail-shell {
+        width: calc(100% - 20px);
+      }
+      .detail-head .title {
+        font-size: 34px;
+      }
+      .detail-body {
+        padding: 18px 14px 20px;
+      }
+      .summary-box {
+        font-size: 16px;
+      }
+      .source-box .info {
+        font-size: 16px;
+      }
+      .source-box .source-btn {
+        min-width: 132px;
+        height: 46px;
+        font-size: 15px;
+      }
+      .article-content {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="layui-carousel" id="swiper">
+      <div carousel-item id="swiper-item">
+        <div v-for="(item,index) in swiperList" :key="index">
+          <img style="width: 100%; height: 100%; object-fit: cover;" :src="item.img" />
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-shell" v-if="detail && detail.id">
+      <div class="detail-head">
+        <div class="eyebrow">GAME NEWS DETAIL</div>
+        <div class="title">{{ detail.title }}</div>
+        <div class="meta">
+          <span>发布时间：{{ detail.addtime || '-' }}</span>
+          <span>来源：{{ detail.sourceSite || '外部来源' }}</span>
+          <span>点赞：{{ detail.thumbsupnum || 0 }}</span>
+          <span>踩：{{ detail.crazilynum || 0 }}</span>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <div class="detail-body">
+          <div class="cover-wrap" v-if="detail.coverImage">
+            <img :src="detail.coverImage" :alt="detail.title || '资讯封面'" referrerpolicy="no-referrer" />
+          </div>
+
+          <div class="summary-box">{{ buildSummary(detail.introduction || detail.content) }}</div>
+
+          <div class="source-box">
+            <div class="info">
+              <div><strong>资讯来源：</strong>{{ detail.sourceSite || '外部来源' }}</div>
+              <div>
+                <strong>来源链接：</strong>
+                <a class="source-link-text" v-if="detail.sourceUrl" :href="detail.sourceUrl" target="_blank" rel="noopener noreferrer">{{ detail.sourceUrl }}</a>
+                <span v-else>未提供</span>
+              </div>
+            </div>
+            <a class="source-btn" v-if="detail.sourceUrl" :href="detail.sourceUrl" target="_blank" rel="noopener noreferrer">访问原文</a>
+          </div>
+
+          <div class="article-content" v-html="detail.content"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-shell" v-else>
+      <div class="empty-card">资讯不存在或已被删除。</div>
+    </div>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script>
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        swiperList: [{ img: '../../img/banner.jpg' }],
+        detail: {},
+        baseurl: '',
+        titleParam: ''
+      },
+      methods: {
+        stripHtml: function(value) {
+          if (!value) return ''
+          return String(value)
+            .replace(/<[^>]*>/g, ' ')
+            .replace(/&nbsp;/g, ' ')
+            .replace(/\s+/g, ' ')
+            .trim()
+        },
+        buildSummary: function(value) {
+          var text = this.stripHtml(value)
+          if (!text) return '暂无摘要'
+          var marks = ['。', '！', '？', '；', '.', '!', '?', ';']
+          var idx = -1
+          for (var i = 0; i < marks.length; i++) {
+            var current = text.indexOf(marks[i])
+            if (current !== -1 && (idx === -1 || current < idx)) {
+              idx = current
+            }
+          }
+          if (idx !== -1) return text.substring(0, idx + 1)
+          return text.length > 120 ? text.substring(0, 120) + '...' : text
+        },
+        resolveBySourceUrl: function(path, sourceUrl) {
+          var target = (path || '').toString().trim()
+          var source = (sourceUrl || '').toString().trim()
+          if (!target || !source) {
+            return ''
+          }
+          try {
+            return new URL(target, source).href
+          } catch (e) {
+            return ''
+          }
+        },
+        normalizeInlineImageSource: function(src, sourceUrl) {
+          var p = (src || '').toString().trim().replace(/&amp;/g, '&')
+          if (!p) {
+            return ''
+          }
+          if (/^https?:\/\//i.test(p) || /^data:image\//i.test(p) || /^blob:/i.test(p)) {
+            return p
+          }
+          if (p.indexOf('//') === 0) {
+            return window.location.protocol + p
+          }
+          var base = (this.baseurl || '').replace(/\/+$/, '')
+          if (p.charAt(0) === '/') {
+            if (/^\/upload\//i.test(p) || /^\/static\//i.test(p)) {
+              return base + p
+            }
+            var bySourceRoot = this.resolveBySourceUrl(p, sourceUrl)
+            return bySourceRoot || (base + p)
+          }
+          if (p.indexOf('upload/') === 0 || p.indexOf('static/') === 0) {
+            return base + '/' + p.replace(/^\/+/, '')
+          }
+          if (p.indexOf('./') === 0 || p.indexOf('../') === 0 || p.indexOf('/') !== -1) {
+            var bySource = this.resolveBySourceUrl(p, sourceUrl)
+            if (bySource) {
+              return bySource
+            }
+            return base + '/' + p.replace(/^\/+/, '')
+          }
+          if (/\.(png|jpe?g|gif|webp|bmp|svg|avif)(\?|#|$)/i.test(p)) {
+            return base + '/upload/' + p
+          }
+          return p
+        },
+        normalizeCoverImage: function(picture, sourceUrl) {
+          var value = (picture || '').toString().trim()
+          if (!value) {
+            return ''
+          }
+          var first = value.split(',')[0]
+          return this.normalizeInlineImageSource(first, sourceUrl)
+        },
+        normalizeImageIdentity: function(src) {
+          return (src || '')
+            .toString()
+            .trim()
+            .replace(/^https?:/i, '')
+            .replace(/[?#].*$/, '')
+            .replace(/\/+$/, '')
+            .toLowerCase()
+        },
+        isImageOnlyBlock: function(node) {
+          if (!node || node.nodeType !== 1) {
+            return false
+          }
+          if (node.tagName === 'IMG') {
+            return true
+          }
+          var text = (node.textContent || '').replace(/\s+/g, '')
+          if (text) {
+            return false
+          }
+          return node.querySelectorAll('img').length > 0
+        },
+        removeImageNode: function(img) {
+          if (!img || !img.parentNode) {
+            return
+          }
+          var parent = img.parentNode
+          if (parent && parent.nodeType === 1) {
+            var tag = parent.tagName
+            var isSimpleWrapper = /^(A|P|DIV|FIGURE)$/i.test(tag)
+            if (isSimpleWrapper && this.isImageOnlyBlock(parent) && parent.parentNode) {
+              parent.parentNode.removeChild(parent)
+              return
+            }
+          }
+          img.parentNode.removeChild(img)
+        },
+        removeLeadingCoverImage: function(container, coverImage, sourceUrl) {
+          if (!container) {
+            return
+          }
+          var firstImage = container.querySelector('img')
+          if (!firstImage) {
+            return
+          }
+          var firstImageIdentity = this.normalizeImageIdentity(firstImage.getAttribute('data-news-src') || firstImage.getAttribute('src') || '')
+          var coverIdentity = this.normalizeImageIdentity(this.normalizeInlineImageSource(coverImage, sourceUrl))
+          if (coverIdentity && firstImageIdentity && (firstImageIdentity === coverIdentity || firstImageIdentity.indexOf(coverIdentity) !== -1 || coverIdentity.indexOf(firstImageIdentity) !== -1)) {
+            this.removeImageNode(firstImage)
+            return
+          }
+          var top = container.firstElementChild
+          while (top && top.tagName === 'BR') {
+            top = top.nextElementSibling
+          }
+          if (top && this.isImageOnlyBlock(top)) {
+            var topImage = top.tagName === 'IMG' ? top : top.querySelector('img')
+            if (topImage) {
+              this.removeImageNode(topImage)
+            }
+          }
+        },
+        extractOriginImageFromLink: function(href) {
+          var link = (href || '').toString().trim().replace(/&amp;/g, '&')
+          if (!link) {
+            return ''
+          }
+          if (/^https?:\/\/www\.gamersky\.com\/showimage\/id_gamersky\.shtml\?/i.test(link)) {
+            var query = link.substring(link.indexOf('?') + 1)
+            try {
+              query = decodeURIComponent(query)
+            } catch (e) {}
+            if (/^https?:\/\//i.test(query)) {
+              return query
+            }
+          }
+          if (/^https?:\/\/.+\.(png|jpe?g|gif|webp|bmp|svg|avif)(\?|#|$)/i.test(link)) {
+            return link
+          }
+          return ''
+        },
+        deriveFallbackImage: function(src) {
+          var imageSrc = (src || '').toString().trim()
+          if (!imageSrc) {
+            return ''
+          }
+          if (imageSrc.indexOf('/small_') !== -1) {
+            return imageSrc.replace('/small_', '/origin_')
+          }
+          return ''
+        },
+        handleImageLoadFailure: function(img) {
+          if (!img) {
+            return
+          }
+          if (img.getAttribute('data-origin-tried') !== '1') {
+            var fallback = (img.getAttribute('data-origin-src') || '').trim()
+            if (fallback && fallback !== img.src) {
+              img.setAttribute('data-origin-tried', '1')
+              img.src = fallback
+              return
+            }
+          }
+          this.removeImageNode(img)
+        },
+        bindContentImages: function() {
+          var nodes = document.querySelectorAll('.article-content img')
+          for (var i = 0; i < nodes.length; i++) {
+            (function(img) {
+              if (img.getAttribute('data-news-bound') === '1') {
+                return
+              }
+              img.setAttribute('data-news-bound', '1')
+              var actualSrc = (img.getAttribute('data-news-src') || img.getAttribute('src') || '').trim()
+              if (!actualSrc) {
+                vue.removeImageNode(img)
+                return
+              }
+              img.setAttribute('loading', 'lazy')
+              img.setAttribute('decoding', 'async')
+              img.setAttribute('referrerpolicy', 'no-referrer')
+              img.style.maxWidth = '100%'
+              img.style.height = 'auto'
+              img.onerror = function() {
+                vue.handleImageLoadFailure(img)
+              }
+              if (img.getAttribute('src') !== actualSrc) {
+                img.setAttribute('src', actualSrc)
+              }
+              if (img.complete && img.naturalWidth === 0) {
+                vue.handleImageLoadFailure(img)
+              }
+            })(nodes[i])
+          }
+        },
+        enhanceContent: function(content, sourceUrl, coverImage) {
+          var html = content == null ? '' : String(content)
+          if (!html) {
+            return '<p>暂无内容</p>'
+          }
+          var container = document.createElement('div')
+          container.innerHTML = html
+          var images = container.querySelectorAll('img')
+          for (var i = 0; i < images.length; i++) {
+            var img = images[i]
+            var src = this.normalizeInlineImageSource(img.getAttribute('src'), sourceUrl)
+            if (src) {
+              img.setAttribute('data-news-src', src)
+              img.removeAttribute('src')
+            } else {
+              this.removeImageNode(img)
+              continue
+            }
+            img.setAttribute('style', 'max-width:100%;height:auto;')
+            img.setAttribute('loading', 'lazy')
+            img.setAttribute('decoding', 'async')
+            img.setAttribute('referrerpolicy', 'no-referrer')
+            var parentLink = ''
+            if (img.parentElement && img.parentElement.tagName === 'A') {
+              parentLink = img.parentElement.getAttribute('href') || ''
+            }
+            var origin = this.extractOriginImageFromLink(parentLink) || this.deriveFallbackImage(src)
+            if (origin) {
+              img.setAttribute('data-origin-src', origin)
+            }
+          }
+          this.removeLeadingCoverImage(container, coverImage, sourceUrl)
+          return container.innerHTML || '<p>暂无内容</p>'
+        },
+        applyDetail: function(detail) {
+          detail = detail || {}
+          if (detail && detail.id) {
+            detail.coverImage = this.normalizeCoverImage(detail.picture, detail.sourceUrl)
+            detail.content = this.enhanceContent(detail.content, detail.sourceUrl, detail.coverImage || detail.picture)
+          }
+          this.detail = detail
+          this.$nextTick(function() {
+            this.bindContentImages()
+          })
+        },
+        loadDetailFallback: function(http) {
+          if (!this.titleParam) {
+            this.applyDetail({})
+            return
+          }
+          http.request('news/list', 'get', {
+            page: 1,
+            limit: 1,
+            sort: 'addtime',
+            order: 'desc',
+            title: this.titleParam
+          }, function(res) {
+            var data = res && res.data ? res.data : {}
+            var list = data.list || []
+            if (list.length) {
+              vue.applyDetail(list[0])
+            } else {
+              vue.applyDetail({})
+            }
+          })
+        }
+      }
+    })
+
+    layui.use(['carousel', 'http'], function() {
+      var carousel = layui.carousel
+      var http = layui.http
+      var id = http.getParam('id')
+      vue.titleParam = decodeURIComponent(http.getParam('title') || '')
+
+      vue.baseurl = http.baseurl
+
+      http.request('config/list', 'get', { page: 1, limit: 5 }, function(res) {
+        var rows = res && res.data && res.data.list ? res.data.list : []
+        var swiperList = []
+        for (var i = 0; i < rows.length; i++) {
+          var item = rows[i]
+          if (item && item.value) {
+            swiperList.push({
+              img: http.baseurl + item.value
+            })
+          }
+        }
+        if (!swiperList.length) {
+          swiperList.push({ img: '../../img/banner.jpg' })
+        }
+        vue.swiperList = swiperList
+        vue.$nextTick(function() {
+          carousel.render({
+            elem: '#swiper',
+            width: '100%',
+            height: '250px',
+            arrow: 'hover',
+            anim: 'fade',
+            autoplay: true,
+            interval: 3200,
+            indicator: 'inside'
+          })
+        })
+      })
+
+      if (id) {
+        var detailUrl = 'news/detail/' + id
+        if (vue.titleParam) {
+          detailUrl += '?title=' + encodeURIComponent(vue.titleParam)
+        }
+        http.request(detailUrl, 'get', {}, function(res) {
+          var detail = res && res.data ? res.data : {}
+          if (detail && detail.id) {
+            vue.applyDetail(detail)
+          } else {
+            vue.loadDetailFallback(http)
+          }
+        })
+      } else {
+        vue.loadDetailFallback(http)
+      }
+    })
+  </script>
+</body>
+</html>
+

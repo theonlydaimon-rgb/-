@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.YouxikuDao">
+
+    <resultMap type="com.entity.YouxikuEntity" id="youxikuMap">
+        <result property="youximingcheng" column="youximingcheng"/>
+        <result property="youxileixing" column="youxileixing"/>
+        <result property="pingtai" column="pingtai"/>
+        <result property="changshang" column="changshang"/>
+        <result property="fengmian" column="fengmian"/>
+        <result property="jianjie" column="jianjie"/>
+        <result property="sourceSite" column="source_site"/>
+        <result property="sourceUrl" column="source_url"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+    <select id="selectListVO" resultType="com.entity.vo.YouxikuVO">
+        SELECT * FROM youxiku youxiku
+        <where> 1=1 ${ew.sqlSegment}</where>
+    </select>
+
+    <select id="selectVO" resultType="com.entity.vo.YouxikuVO">
+        SELECT youxiku.* FROM youxiku youxiku
+        <where> 1=1 ${ew.sqlSegment}</where>
+    </select>
+
+    <select id="selectListView" resultType="com.entity.view.YouxikuView">
+        SELECT youxiku.* FROM youxiku youxiku
+        <where> 1=1 ${ew.sqlSegment}</where>
+    </select>
+
+    <select id="selectView" resultType="com.entity.view.YouxikuView">
+        SELECT * FROM youxiku youxiku <where> 1=1 ${ew.sqlSegment}</where>
+    </select>
+
+</mapper>
+

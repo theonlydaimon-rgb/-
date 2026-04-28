@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>帖子详情</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/theme.css" />
+  <link rel="stylesheet" href="../../css/common.css" />
+  <style>
+    body {
+      margin: 0;
+      color: #e2e8f0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(45, 212, 191, 0.14), transparent 22%),
+        radial-gradient(circle at 90% 18%, rgba(56, 189, 248, 0.14), transparent 24%),
+        linear-gradient(180deg, #061022 0%, #0f172a 100%);
+      padding-bottom: 24px;
+    }
+    .detail-shell {
+      width: min(1080px, calc(100% - 28px));
+      margin: 18px auto 20px;
+    }
+    #swiper {
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 16px 40px rgba(2, 8, 23, 0.36);
+    }
+    #swiper .layui-carousel-ind ul {
+      background: rgba(2, 8, 23, 0.45);
+      border-radius: 999px;
+      padding: 4px 8px;
+    }
+    #swiper .layui-carousel-ind li {
+      width: 14px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.65);
+    }
+    #swiper .layui-carousel-ind li.layui-this {
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .post-card {
+      margin-top: 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.7));
+      box-shadow: 0 14px 36px rgba(2, 8, 23, 0.34);
+      padding: 18px;
+    }
+    .post-title {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.25;
+      color: #e2e8f0;
+    }
+    .post-meta {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: #67e8f9;
+    }
+    .post-status {
+      border-radius: 999px;
+      padding: 3px 10px;
+      border: 1px solid rgba(148, 163, 184, 0.45);
+    }
+    .post-status.public {
+      color: #bbf7d0;
+      border-color: rgba(34, 197, 94, 0.5);
+      background: rgba(34, 197, 94, 0.14);
+    }
+    .post-status.private {
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.5);
+      background: rgba(245, 158, 11, 0.14);
+    }
+    .post-content {
+      margin-top: 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      background: rgba(2, 6, 23, 0.45);
+      padding: 14px;
+      font-size: 15px;
+      color: #cbd5e1;
+      line-height: 1.9;
+      word-break: break-word;
+    }
+    .post-content p {
+      margin: 0 0 10px;
+    }
+    .post-content img {
+      max-width: 100%;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+    .actions {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .actions button {
+      border: 0;
+      border-radius: 999px;
+      height: 40px;
+      padding: 0 16px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn-main {
+      color: #031321;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .btn-sub {
+      color: #dbeafe;
+      border: 1px solid rgba(148, 163, 184, 0.48) !important;
+      background: rgba(15, 23, 42, 0.66);
+    }
+    .comment-card {
+      margin-top: 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.84), rgba(2, 6, 23, 0.68));
+      box-shadow: 0 14px 34px rgba(2, 8, 23, 0.34);
+      padding: 16px;
+    }
+    .comment-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .comment-head h2 {
+      margin: 0;
+      font-size: 22px;
+    }
+    .comment-list {
+      display: grid;
+      gap: 10px;
+    }
+    .comment-item {
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      background: rgba(2, 6, 23, 0.5);
+      padding: 12px;
+    }
+    .comment-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: #67e8f9;
+      margin-bottom: 6px;
+    }
+    .comment-content {
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .empty {
+      border: 1px dashed rgba(148, 163, 184, 0.36);
+      border-radius: 12px;
+      text-align: center;
+      color: #94a3b8;
+      padding: 26px 12px;
+    }
+    @media (max-width: 768px) {
+      .detail-shell {
+        width: calc(100% - 16px);
+      }
+      .post-title {
+        font-size: 25px;
+      }
+      .comment-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="detail-shell">
+    <div class="layui-carousel" id="swiper">
+      <div carousel-item id="swiper-item">
+        <div v-for="(item,index) in swiperList" :key="index">
+          <img style="width:100%;height:100%;object-fit:cover;" :src="item.img" alt="banner" />
+        </div>
+      </div>
+    </div>
+
+    <section class="post-card" v-if="detail.id">
+      <h1 class="post-title">{{ detail.title || '未命名帖子' }}</h1>
+      <div class="post-meta">
+        <span>发布人 {{ detail.username || '匿名用户' }}</span>
+        <span>{{ detail.addtime || '-' }}</span>
+        <span class="post-status" :class="statusClass(detail.isdone)">{{ statusText(detail.isdone) }}</span>
+      </div>
+      <div class="post-content" v-html="detail.content || '<p>暂无正文</p>'"></div>
+      <div class="actions">
+        <button class="btn-sub" type="button" @click="jump('../forum/list.html')">返回列表</button>
+        <button class="btn-main" type="button" @click="openComment">发表评论</button>
+      </div>
+    </section>
+    <section class="post-card" v-else>
+      <div class="empty">帖子不存在或已删除</div>
+    </section>
+
+    <section class="comment-card">
+      <div class="comment-head">
+        <h2>评论列表</h2>
+        <button class="btn-main" type="button" @click="openComment">评论本帖</button>
+      </div>
+      <div v-if="commentList.length" class="comment-list">
+        <article class="comment-item" v-for="(item,index) in commentList" :key="index">
+          <div class="comment-meta">
+            <span>{{ item.username || '匿名用户' }}</span>
+            <span>{{ item.addtime || '-' }}</span>
+          </div>
+          <div class="comment-content">{{ item.content || '暂无评论内容' }}</div>
+        </article>
+      </div>
+      <div v-else class="empty">暂无评论，点击上方按钮参与讨论</div>
+    </section>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script>
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        id: '',
+        detail: {},
+        commentList: [],
+        swiperList: [{ img: '../../img/banner.jpg' }]
+      },
+      methods: {
+        jump: function(url) {
+          jump(url)
+        },
+        statusText: function(status) {
+          var raw = (status || '').toString();
+          if (!raw) return '公开';
+          if (/(关|private|closed|鍏抽棴)/i.test(raw)) return '私密';
+          return '公开';
+        },
+        statusClass: function(status) {
+          return this.statusText(status) === '私密' ? 'private' : 'public';
+        },
+        openComment: function() {
+          if (!this.id) {
+            layui.layer.msg('帖子ID缺失');
+            return;
+          }
+          layui.layer.open({
+            type: 2,
+            title: '发表评论',
+            area: ['640px', '360px'],
+            content: './add-comment.html?pid=' + this.id
+          });
+        },
+        loadDetail: function() {
+          var self = this;
+          if (!self.id) return;
+          layui.http.request('forum/list/' + self.id, 'get', {}, function(res) {
+            self.detail = res && res.data ? res.data : {};
+            self.commentList = self.detail && self.detail.childs ? self.detail.childs : [];
+          });
+        },
+        initSwiper: function() {
+          layui.http.request('config/list', 'get', { page: 1, limit: 6 }, function(res) {
+            var rows = res && res.data && res.data.list ? res.data.list : [];
+            var banners = [];
+            for (var i = 0; i < rows.length; i++) {
+              var item = rows[i];
+              if (item && item.value) {
+                banners.push({ img: layui.http.baseurl + item.value });
+              }
+            }
+            if (!banners.length) {
+              banners.push({ img: '../../img/banner.jpg' });
+            }
+            vue.swiperList = banners;
+            vue.$nextTick(function() {
+              layui.carousel.render({
+                elem: '#swiper',
+                width: '100%',
+                height: '230px',
+                arrow: 'hover',
+                anim: 'fade',
+                autoplay: true,
+                interval: 3200,
+                indicator: 'inside'
+              });
+            });
+          });
+        }
+      }
+    });
+
+    layui.use(['carousel', 'http'], function() {
+      vue.id = layui.http.getParam('id') || '';
+      vue.initSwiper();
+      vue.loadDetail();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>游戏列表</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/common.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <style>
+    body { margin: 0; background: radial-gradient(circle at 15% 20%, #e6f4ff 0%, #f6f8fc 45%, #eef2ff 100%); color: #0f172a; }
+    .shell { width: min(1220px, calc(100% - 28px)); margin: 24px auto 40px; }
+    .hero { border-radius: 24px; padding: 30px; color: #fff; background: linear-gradient(120deg, #0b1f3a, #124077 48%, #0f766e); box-shadow: 0 18px 56px rgba(15, 23, 42, .24); }
+    .hero h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: .3px; }
+    .hero p { margin: 0; opacity: .9; line-height: 1.8; }
+    .toolbar { margin-top: 20px; background: rgba(255, 255, 255, .92); border: 1px solid #dbe3ee; border-radius: 18px; padding: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; backdrop-filter: blur(4px); }
+    .toolbar input, .toolbar select { height: 40px; border: 1px solid #d4dce8; border-radius: 10px; padding: 0 12px; background: #fff; min-width: 180px; }
+    .toolbar button { height: 40px; border: 0; border-radius: 999px; padding: 0 16px; cursor: pointer; }
+    .btn-main { background: #0f172a; color: #fff; }
+    .btn-light { background: #e2e8f0; color: #334155; }
+    .section-title { margin: 26px 0 12px; font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .section-title small { font-size: 13px; color: #64748b; font-weight: 400; }
+    .games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .game-card { border-radius: 18px; overflow: hidden; background: #fff; border: 1px solid #e2e8f0; box-shadow: 0 10px 22px rgba(15, 23, 42, .08); cursor: pointer; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+    .game-card:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(15, 23, 42, .12); border-color: #1d4ed8; }
+    .game-cover { height: 154px; background: linear-gradient(135deg, #d7e0ea, #9fb3c8); }
+    .game-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .game-body { padding: 12px 14px 14px; }
+    .game-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .type-badge { display: inline-flex; padding: 3px 10px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 12px; margin-bottom: 8px; }
+    .game-meta { font-size: 12px; color: #64748b; margin-bottom: 8px; line-height: 1.7; }
+    .game-intro { color: #334155; font-size: 13px; line-height: 1.7; min-height: 44px; }
+    .empty { margin-top: 12px; background: #fff; border: 1px dashed #cad5e3; border-radius: 14px; color: #64748b; text-align: center; padding: 30px 12px; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="shell">
+    <div class="hero">
+      <h1>游戏文章中心</h1>
+      <p>点击游戏进入游戏详情页，先看游戏介绍、评分和评论，再在同页下方浏览相关文章。</p>
+    </div>
+
+    <div class="toolbar">
+      <input v-model.trim="filters.keyword" placeholder="搜索游戏名称">
+      <select v-model="filters.type">
+        <option value="">全部类型</option>
+        <option v-for="item in typeOptions" :key="item" :value="item">{{ item }}</option>
+      </select>
+      <button class="btn-main" @click="applyFilters">筛选游戏</button>
+      <button class="btn-light" @click="resetFilters">重置</button>
+      <button class="btn-light" @click="loadGames">刷新游戏库</button>
+    </div>
+
+    <div class="section-title">游戏列表 <small>共 {{ filteredGames.length }} 个，点击卡片进入详情</small></div>
+    <div v-if="filteredGames.length" class="games-grid">
+      <div class="game-card" v-for="(item,index) in filteredGames" :key="gameKey(item,index)" @click="openGameDetail(item)">
+        <div class="game-cover"><img :src="formatImage(item.fengmian)" alt=""></div>
+        <div class="game-body">
+          <div class="game-title">{{ item.youximingcheng || '未命名游戏' }}</div>
+          <div class="type-badge">{{ item.youxileixing || '未分类' }}</div>
+          <div class="game-meta">平台：{{ item.pingtai || '未知' }} | 厂商：{{ item.changshang || '未知' }}</div>
+          <div class="game-intro">{{ brief(item.jianjie) }}</div>
+        </div>
+      </div>
+    </div>
+    <div v-else class="empty">当前没有可展示的游戏，请先在后台“游戏库”或“游戏文章”中补充数据。</div>
+  </div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script>
+var vue = new Vue({
+  el: '#app',
+  data: {
+    baseurl: '',
+    gameList: [],
+    filteredGames: [],
+    typeOptions: [],
+    filters: {
+      keyword: '',
+      type: ''
+    }
+  },
+  methods: {
+    jump: function(url) { jump(url) },
+    formatImage: function(value) {
+      if (!value) return ''
+      var first = String(value).split(',')[0]
+      return first.indexOf('http') === 0 ? first : this.baseurl + first
+    },
+    stripHtml: function(text) {
+      if (!text) return ''
+      return String(text).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()
+    },
+    normalizeIntro: function(text) {
+      var s = this.stripHtml(text)
+      if (!s) return ''
+      // 清理来源文本中常见的 10 分制描述，避免和站内 5 分制混淆
+      s = s.replace(/参考评分\s*[:：]?\s*\d+(?:\.\d+)?\s*\/\s*10(?:分)?/gi, '')
+      s = s.replace(/评分\s*[:：]?\s*\d+(?:\.\d+)?\s*\/\s*10(?:分)?/gi, '')
+      s = s.replace(/(^|[\s，。;；])\d+(?:\.\d+)?\s*\/\s*10(?=[\s，。;；]|$)/g, ' ')
+      return s.replace(/\s+/g, ' ').trim()
+    },
+    brief: function(text) {
+      var s = this.normalizeIntro(text)
+      if (!s) return '暂无简介'
+      return s.length > 48 ? (s.substring(0, 48) + '...') : s
+    },
+    normalizeGame: function(raw) {
+      return {
+        id: this.safeId(raw.id),
+        sourceType: 'game',
+        articleId: '',
+        youximingcheng: raw.youximingcheng || '',
+        youxileixing: raw.youxileixing || '',
+        pingtai: raw.pingtai || '',
+        changshang: raw.changshang || '',
+        fengmian: raw.fengmian || raw.youxifengmian || '',
+        jianjie: raw.jianjie || '',
+        sourceSite: raw.sourceSite || raw.laiyuanwangzhan || '',
+        sourceUrl: raw.sourceUrl || raw.laiyuanlianjie || ''
+      }
+    },
+    safeId: function(value) {
+      if (value === null || value === undefined) return ''
+      return String(value)
+    },
+    gameKey: function(item, index) {
+      var name = (item.youximingcheng || '').trim()
+      var type = (item.youxileixing || '').trim()
+      var source = item.sourceType || 'game'
+      return source + '_' + name + '_' + type + '_' + index
+    },
+    uniqueGames: function(rows) {
+      var map = {}
+      var list = []
+      for (var i = 0; i < rows.length; i++) {
+        var game = this.normalizeGame(rows[i])
+        var key = ((game.youximingcheng || '').trim() + '|' + (game.youxileixing || '').trim()).toLowerCase()
+        if (!key || map[key]) continue
+        map[key] = true
+        list.push(game)
+      }
+      return list
+    },
+    refreshTypeOptions: function() {
+      var typeMap = {}
+      for (var i = 0; i < this.gameList.length; i++) {
+        var t = (this.gameList[i].youxileixing || '').trim()
+        if (t) typeMap[t] = true
+      }
+      this.typeOptions = Object.keys(typeMap).sort()
+    },
+    applyFilters: function() {
+      var keyword = (this.filters.keyword || '').toLowerCase()
+      var type = this.filters.type || ''
+      this.filteredGames = this.gameList.filter(function(g) {
+        var okKeyword = !keyword || (g.youximingcheng || '').toLowerCase().indexOf(keyword) !== -1
+        var okType = !type || g.youxileixing === type
+        return okKeyword && okType
+      })
+    },
+    resetFilters: function() {
+      this.filters.keyword = ''
+      this.filters.type = ''
+      this.applyFilters()
+    },
+    fetchPagedRows: function(api, fixedParams, maxLimit, done) {
+      var page = 1
+      var rowsAll = []
+      // Some environments cap backend page size to 500 even when limit is larger.
+      // Pull in 500-sized pages to reliably accumulate up to maxLimit.
+      var pageLimit = Math.min(maxLimit, 500)
+      var pull = function() {
+        var req = Object.assign({}, fixedParams || {}, {
+          page: page,
+          limit: pageLimit
+        })
+        layui.http.request(api, 'get', req, function(res) {
+          var data = res.data || {}
+          var rows = data.list || []
+          if (rows.length) rowsAll = rowsAll.concat(rows)
+          var total = Number(data.total || 0)
+          var hitLimit = rowsAll.length >= maxLimit
+          var hitTotal = total > 0 && rowsAll.length >= total
+          var noMore = rows.length === 0
+          var lastPage = rows.length < pageLimit
+          if (hitLimit || hitTotal || noMore || lastPage) {
+            done(rowsAll.slice(0, maxLimit), data)
+            return
+          }
+          page += 1
+          pull()
+        })
+      }
+      pull()
+    },
+    loadGamesFromArticles: function() {
+      this.fetchPagedRows('youxiwenzhang/list', {
+        sort: 'id',
+        order: 'asc'
+      }, 1000, function(rows) {
+        var uniqueMap = {}
+        for (var i = 0; i < rows.length; i++) {
+          var r = rows[i]
+          var key = (r.youximingcheng || '').trim()
+          if (!key || uniqueMap[key]) continue
+          uniqueMap[key] = {
+            id: 'a_' + vue.safeId(r.id),
+            sourceType: 'article',
+            articleId: vue.safeId(r.id),
+            youximingcheng: r.youximingcheng,
+            youxileixing: r.youxileixing || '',
+            pingtai: '',
+            changshang: r.faxingshang || '',
+            fengmian: r.youxifengmian || '',
+            jianjie: vue.stripHtml(r.youxigonglve || ''),
+            sourceSite: r.laiyuanwangzhan || '',
+            sourceUrl: r.laiyuanlianjie || ''
+          }
+        }
+        vue.gameList = Object.keys(uniqueMap).map(function(k) { return uniqueMap[k] })
+        vue.refreshTypeOptions()
+        vue.applyFilters()
+      })
+    },
+    loadGames: function() {
+      this.fetchPagedRows('youxiku/list', {
+        sort: 'id',
+        order: 'asc'
+      }, 1000, function(rows) {
+        if (rows.length) {
+          vue.gameList = vue.uniqueGames(rows)
+          vue.refreshTypeOptions()
+          vue.applyFilters()
+          return
+        }
+        vue.loadGamesFromArticles()
+      })
+    },
+    openGameDetail: function(game) {
+      if (!game) return
+      var gid = encodeURIComponent(game.id || '')
+      var gname = encodeURIComponent(game.youximingcheng || '')
+      var gtype = encodeURIComponent(game.youxileixing || '')
+      this.jump('../youxiwenzhang/detail.html?gameId=' + gid + '&gameName=' + gname + '&gameType=' + gtype)
+    }
+  }
+})
+
+layui.use(['http'], function() {
+  vue.baseurl = layui.http.baseurl
+  vue.loadGames()
+})
+</script>
+</body>
+</html>
+
+

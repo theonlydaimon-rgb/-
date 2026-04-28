@@ -1,0 +1,56 @@
+﻿# Tomcat
+server:
+    tomcat:
+        uri-encoding: UTF-8
+    port: ${SERVER_PORT:8080}
+    servlet:
+        context-path: /springboot49c2c
+
+spring:
+    http:
+        encoding:
+            charset: UTF-8
+            enabled: true
+            force: true
+    datasource:
+        driverClassName: com.mysql.cj.jdbc.Driver
+        url: jdbc:mysql://127.0.0.1:3306/springboot49c2c?useUnicode=true&characterEncoding=utf-8&connectionCollation=utf8mb4_general_ci&useSSL=false&useJDBCCompliantTimezoneShift=true&useLegacyDatetimeCode=false&serverTimezone=GMT%2B8
+        username: root
+        password: 123456
+
+#        driverClassName: com.microsoft.sqlserver.jdbc.SQLServerDriver
+#        url: jdbc:sqlserver://127.0.0.1:1433;DatabaseName=springboot49c2c
+#        username: sa
+#        password: 123456
+
+    servlet:
+      multipart:
+        max-file-size: 300MB
+        max-request-size: 300MB
+    resources:
+      static-locations: classpath:static/,file:static/,classpath:front/
+
+# MyBatis
+mybatis-plus:
+  mapper-locations: classpath*:mapper/*.xml
+  # 实体扫描，多个 package 用逗号或分号分隔
+  typeAliasesPackage: com.entity
+  global-config:
+    # 主键类型 0:数据库ID自增 1:用户输入ID 2:全局唯一数字ID 3:UUID
+    id-type: 1
+    # 字段策略 0:忽略判断 1:非NULL判断 2:非空判断
+    field-strategy: 1
+    db-column-underline: true
+    # 刷新 mapper，便于调试
+    refresh-mapper: true
+    logic-delete-value: -1
+    logic-not-delete-value: 0
+    # 自定义 SQL 注入器
+    sql-injector: com.baomidou.mybatisplus.mapper.LogicSqlInjector
+  configuration:
+    map-underscore-to-camel-case: true
+    cache-enabled: false
+    call-setters-on-nulls: true
+    # Oracle 场景可按需改为 JdbcType.NULL
+    jdbc-type-for-null: 'null'
+

@@ -1,0 +1,7 @@
+{com.dao.RemenbangdanDao.selectById} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.RemenbangdanDao.insert} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.RemenbangdanDao.update} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.RemenbangdanDao.selectByMap} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.YouxipfDao.selectById} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.YouxipfDao.insert} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.
+{com.dao.YouxipfDao.selectByMap} Has been loaded by XML or SqlProvider, ignoring the injection of the SQL.

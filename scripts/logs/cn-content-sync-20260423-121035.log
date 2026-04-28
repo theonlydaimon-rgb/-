@@ -1,0 +1,4 @@
+﻿[2026-04-23 12:10:35] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=True
+[2026-04-23 12:10:35] [OK] backend reachable
+[2026-04-23 12:10:35] [OK] admin login ok: abo
+[2026-04-23 12:10:35] [OK] game type initialized

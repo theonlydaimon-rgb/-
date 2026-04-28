@@ -1,0 +1,646 @@
+﻿[2026-04-23 16:47:41] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=False, newsFilterMode=balanced
+[2026-04-23 16:47:41] [OK] backend reachable
+[2026-04-23 16:47:41] [OK] admin login ok: abo
+[2026-04-23 16:47:41] [OK] game type initialized
+[2026-04-23 16:47:41] [INFO] game type loaded: 22
+[2026-04-23 16:47:44] [INFO] loaded existing data: games=600, articleSource=1049, newsTitle=23, newsSource=23
+[2026-04-23 16:47:44] [INFO] game keyword loaded: 1415
+[2026-04-23 16:47:47] [INFO] bangumi page offset=0, count=30
+[2026-04-23 16:47:51] [INFO] bangumi page offset=30, count=30
+[2026-04-23 16:47:54] [INFO] bangumi page offset=60, count=30
+[2026-04-23 16:47:58] [INFO] bangumi page offset=90, count=30
+[2026-04-23 16:48:01] [INFO] bangumi page offset=120, count=30
+[2026-04-23 16:48:05] [INFO] bangumi page offset=150, count=30
+[2026-04-23 16:48:08] [INFO] bangumi page offset=180, count=30
+[2026-04-23 16:48:12] [INFO] bangumi page offset=210, count=30
+[2026-04-23 16:48:15] [INFO] bangumi page offset=240, count=30
+[2026-04-23 16:48:19] [INFO] bangumi page offset=270, count=30
+[2026-04-23 16:48:23] [INFO] bangumi page offset=300, count=30
+[2026-04-23 16:48:26] [INFO] bangumi page offset=330, count=30
+[2026-04-23 16:48:30] [INFO] bangumi page offset=360, count=30
+[2026-04-23 16:48:34] [INFO] bangumi page offset=390, count=30
+[2026-04-23 16:48:37] [INFO] bangumi page offset=420, count=30
+[2026-04-23 16:48:40] [INFO] bangumi page offset=450, count=30
+[2026-04-23 16:48:44] [INFO] bangumi page offset=480, count=30
+[2026-04-23 16:48:47] [INFO] bangumi page offset=510, count=30
+[2026-04-23 16:48:50] [INFO] bangumi page offset=540, count=30
+[2026-04-23 16:48:53] [INFO] bangumi page offset=570, count=30
+[2026-04-23 16:48:57] [INFO] bangumi page offset=600, count=30
+[2026-04-23 16:48:57] [OK] game inserted: 纪元1404
+[2026-04-23 16:48:57] [OK] article inserted: 纪元1404
+[2026-04-23 16:48:57] [OK] game inserted: 真·三国无双5
+[2026-04-23 16:48:57] [OK] article inserted: 真·三国无双5
+[2026-04-23 16:48:57] [OK] game inserted: 燃料
+[2026-04-23 16:48:57] [OK] article inserted: 燃料
+[2026-04-23 16:48:57] [OK] game inserted: 实况足球 灵魂人物 2009
+[2026-04-23 16:48:57] [OK] article inserted: 实况足球 灵魂人物 2009
+[2026-04-23 16:48:57] [OK] game inserted: 孤岛危机：弹头
+[2026-04-23 16:48:57] [OK] article inserted: 孤岛危机：弹头
+[2026-04-23 16:48:57] [OK] game inserted: 勇者斗恶龙9 星空的守护者
+[2026-04-23 16:48:57] [OK] article inserted: 勇者斗恶龙9 星空的守护者
+[2026-04-23 16:48:57] [OK] game inserted: .hack//G.U. Vol.1 再诞
+[2026-04-23 16:48:57] [OK] article inserted: .hack//G.U. Vol.1 再诞
+[2026-04-23 16:48:57] [OK] game inserted: .hack//G.U. Vol.2 思君之声
+[2026-04-23 16:48:57] [OK] article inserted: .hack//G.U. Vol.2 思君之声
+[2026-04-23 16:48:57] [OK] game inserted: 洛奇
+[2026-04-23 16:48:57] [OK] article inserted: 洛奇
+[2026-04-23 16:48:57] [OK] game inserted: .hack//G.U. Vol.3 漫步之速
+[2026-04-23 16:48:57] [OK] article inserted: .hack//G.U. Vol.3 漫步之速
+[2026-04-23 16:48:57] [OK] game inserted: 勇者30
+[2026-04-23 16:48:57] [OK] article inserted: 勇者30
+[2026-04-23 16:48:57] [OK] game inserted: 植物大战僵尸
+[2026-04-23 16:48:57] [OK] article inserted: 植物大战僵尸
+[2026-04-23 16:48:57] [OK] game inserted: 异色代码：双重记忆
+[2026-04-23 16:48:57] [OK] article inserted: 异色代码：双重记忆
+[2026-04-23 16:48:57] [OK] game inserted: 命令与征服：红色警戒
+[2026-04-23 16:48:57] [OK] article inserted: 命令与征服：红色警戒
+[2026-04-23 16:48:57] [OK] game inserted: 朋友收藏集
+[2026-04-23 16:48:57] [OK] article inserted: 朋友收藏集
+[2026-04-23 16:48:57] [OK] game inserted: 仙境传说
+[2026-04-23 16:48:57] [OK] article inserted: 仙境传说
+[2026-04-23 16:48:57] [OK] game inserted: 使命召唤4：现代战争
+[2026-04-23 16:48:57] [OK] article inserted: 使命召唤4：现代战争
+[2026-04-23 16:48:57] [OK] game inserted: 轩辕剑外传：汉之云
+[2026-04-23 16:48:57] [OK] article inserted: 轩辕剑外传：汉之云
+[2026-04-23 16:48:57] [OK] game inserted: 伊苏：菲尔迦纳的誓约
+[2026-04-23 16:48:57] [OK] article inserted: 伊苏：菲尔迦纳的誓约
+[2026-04-23 16:48:57] [OK] game inserted: 轩辕剑五：一剑凌云山海情
+[2026-04-23 16:48:57] [OK] article inserted: 轩辕剑五：一剑凌云山海情
+[2026-04-23 16:48:57] [OK] game inserted: 轩辕剑外传—苍之涛
+[2026-04-23 16:48:57] [OK] article inserted: 轩辕剑外传—苍之涛
+[2026-04-23 16:48:57] [OK] game inserted: 轩辕剑叁外传 天之痕
+[2026-04-23 16:48:57] [OK] article inserted: 轩辕剑叁外传 天之痕
+[2026-04-23 16:48:57] [OK] game inserted: 新・英雄传说3：白发魔女
+[2026-04-23 16:48:57] [OK] article inserted: 新・英雄传说3：白发魔女
+[2026-04-23 16:48:57] [OK] game inserted: 英雄传说5：海之槛歌
+[2026-04-23 16:48:57] [OK] article inserted: 英雄传说5：海之槛歌
+[2026-04-23 16:48:57] [OK] game inserted: 迷城的国度Next
+[2026-04-23 16:48:57] [OK] article inserted: 迷城的国度Next
+[2026-04-23 16:48:57] [OK] game inserted: 咕噜小天使
+[2026-04-23 16:48:57] [OK] article inserted: 咕噜小天使
+[2026-04-23 16:48:57] [OK] game inserted: 最终幻想15
+[2026-04-23 16:48:57] [OK] article inserted: 最终幻想15
+[2026-04-23 16:48:57] [OK] game inserted: 精灵宝可梦 珍珠
+[2026-04-23 16:48:57] [OK] article inserted: 精灵宝可梦 珍珠
+[2026-04-23 16:48:57] [OK] game inserted: 战国BASARA 2
+[2026-04-23 16:48:57] [OK] article inserted: 战国BASARA 2
+[2026-04-23 16:48:57] [OK] game inserted: 战国BASARA 2 英雄外传
+[2026-04-23 16:48:57] [OK] article inserted: 战国BASARA 2 英雄外传
+[2026-04-23 16:49:01] [INFO] bangumi page offset=630, count=30
+[2026-04-23 16:49:01] [OK] game inserted: 山脊赛车2
+[2026-04-23 16:49:01] [OK] article inserted: 山脊赛车2
+[2026-04-23 16:49:01] [OK] game inserted: 流
+[2026-04-23 16:49:01] [OK] article inserted: 流
+[2026-04-23 16:49:01] [OK] game inserted: 国际象棋大师：学习的艺术
+[2026-04-23 16:49:01] [OK] article inserted: 国际象棋大师：学习的艺术
+[2026-04-23 16:49:01] [OK] game inserted: 埃及祖玛：法老王的挑战
+[2026-04-23 16:49:01] [OK] article inserted: 埃及祖玛：法老王的挑战
+[2026-04-23 16:49:01] [OK] game inserted: 索尼克：竞争者
+[2026-04-23 16:49:01] [OK] article inserted: 索尼克：竞争者
+[2026-04-23 16:49:01] [OK] game inserted: 寂静岭 起源
+[2026-04-23 16:49:01] [OK] article inserted: 寂静岭 起源
+[2026-04-23 16:49:01] [OK] game inserted: 旋转方块
+[2026-04-23 16:49:01] [OK] article inserted: 旋转方块
+[2026-04-23 16:49:01] [OK] game inserted: 头脑发热/智商狂暴/头脑风暴
+[2026-04-23 16:49:01] [OK] article inserted: 头脑发热/智商狂暴/头脑风暴
+[2026-04-23 16:49:01] [OK] game inserted: 地牢围攻
+[2026-04-23 16:49:01] [OK] article inserted: 地牢围攻
+[2026-04-23 16:49:01] [OK] game inserted: 地牢围攻2
+[2026-04-23 16:49:01] [OK] article inserted: 地牢围攻2
+[2026-04-23 16:49:01] [OK] game inserted: 地牢围攻2: 破碎的世界
+[2026-04-23 16:49:01] [OK] article inserted: 地牢围攻2: 破碎的世界
+[2026-04-23 16:49:01] [OK] game inserted: 求生之路2
+[2026-04-23 16:49:01] [OK] article inserted: 求生之路2
+[2026-04-23 16:49:01] [OK] game inserted: 精灵宝可梦 红
+[2026-04-23 16:49:01] [OK] article inserted: 精灵宝可梦 红
+[2026-04-23 16:49:01] [OK] game inserted: 精灵宝可梦 绿
+[2026-04-23 16:49:01] [OK] article inserted: 精灵宝可梦 绿
+[2026-04-23 16:49:01] [OK] game inserted: 精灵宝可梦 蓝
+[2026-04-23 16:49:01] [OK] article inserted: 精灵宝可梦 蓝
+[2026-04-23 16:49:01] [OK] game inserted: 精灵宝可梦 皮卡丘
+[2026-04-23 16:49:01] [OK] article inserted: 精灵宝可梦 皮卡丘
+[2026-04-23 16:49:01] [OK] game inserted: 精灵宝可梦 水晶
+[2026-04-23 16:49:01] [OK] article inserted: 精灵宝可梦 水晶
+[2026-04-23 16:49:01] [OK] game inserted: 黄金太阳 漆黑的黎明
+[2026-04-23 16:49:01] [OK] article inserted: 黄金太阳 漆黑的黎明
+[2026-04-23 16:49:01] [OK] game inserted: 我的设计师
+[2026-04-23 16:49:01] [OK] article inserted: 我的设计师
+[2026-04-23 16:49:01] [OK] game inserted: 夏之扉·零
+[2026-04-23 16:49:01] [OK] article inserted: 夏之扉·零
+[2026-04-23 16:49:01] [OK] game inserted: 反重力赛车 2 脉搏 / 反重力赛车 脉冲
+[2026-04-23 16:49:01] [OK] article inserted: 反重力赛车 2 脉搏 / 反重力赛车 脉冲
+[2026-04-23 16:49:01] [OK] game inserted: 马里奥与路易RPG2
+[2026-04-23 16:49:01] [OK] article inserted: 马里奥与路易RPG2
+[2026-04-23 16:49:01] [OK] game inserted: 马里奥与路易RPG3!!!
+[2026-04-23 16:49:01] [OK] article inserted: 马里奥与路易RPG3!!!
+[2026-04-23 16:49:01] [OK] game inserted: 塞尔达传说：众神的三角力量
+[2026-04-23 16:49:01] [OK] article inserted: 塞尔达传说：众神的三角力量
+[2026-04-23 16:49:01] [OK] game inserted: 塞尔达传说
+[2026-04-23 16:49:01] [OK] article inserted: 塞尔达传说
+[2026-04-23 16:49:01] [OK] game inserted: 塞尔达传说2：林克的冒险
+[2026-04-23 16:49:01] [OK] article inserted: 塞尔达传说2：林克的冒险
+[2026-04-23 16:49:01] [OK] game inserted: 塞尔达传说：织梦岛
+[2026-04-23 16:49:01] [OK] article inserted: 塞尔达传说：织梦岛
+[2026-04-23 16:49:01] [OK] game inserted: 塞尔达传说 -时光之笛-
+[2026-04-23 16:49:01] [OK] article inserted: 塞尔达传说 -时光之笛-
+[2026-04-23 16:49:02] [OK] game inserted: 塞尔达传说：姆吉拉的假面
+[2026-04-23 16:49:02] [OK] article inserted: 塞尔达传说：姆吉拉的假面
+[2026-04-23 16:49:02] [OK] game inserted: 塞尔达传说：不可思议的果实 大地之章
+[2026-04-23 16:49:02] [OK] article inserted: 塞尔达传说：不可思议的果实 大地之章
+[2026-04-23 16:49:05] [INFO] bangumi page offset=660, count=30
+[2026-04-23 16:49:05] [OK] game inserted: 塞尔达传说：不可思议的果实 时空之章
+[2026-04-23 16:49:05] [OK] article inserted: 塞尔达传说：不可思议的果实 时空之章
+[2026-04-23 16:49:05] [OK] game inserted: 塞尔达传说：风之杖
+[2026-04-23 16:49:05] [OK] article inserted: 塞尔达传说：风之杖
+[2026-04-23 16:49:05] [OK] game inserted: 蜡笔物理学
+[2026-04-23 16:49:05] [OK] article inserted: 蜡笔物理学
+[2026-04-23 16:49:05] [OK] game inserted: 我们的块魂
+[2026-04-23 16:49:05] [OK] article inserted: 我们的块魂
+[2026-04-23 16:49:05] [OK] game inserted: 东方非想天则 ～ 追寻特大型人偶之谜
+[2026-04-23 16:49:05] [OK] article inserted: 东方非想天则 ～ 追寻特大型人偶之谜
+[2026-04-23 16:49:05] [OK] game inserted: 刻痕
+[2026-04-23 16:49:05] [OK] article inserted: 刻痕
+[2026-04-23 16:49:05] [OK] game inserted: 刻痕Ⅱ -The Origin of the Abyss Crime-
+[2026-04-23 16:49:05] [OK] article inserted: 刻痕Ⅱ -The Origin of the Abyss Crime-
+[2026-04-23 16:49:05] [OK] game inserted: 异域镇魂曲
+[2026-04-23 16:49:05] [OK] article inserted: 异域镇魂曲
+[2026-04-23 16:49:05] [OK] game inserted: 疯人院
+[2026-04-23 16:49:05] [OK] article inserted: 疯人院
+[2026-04-23 16:49:05] [OK] game inserted: 遥远的时空中3 with 十六夜记
+[2026-04-23 16:49:05] [OK] article inserted: 遥远的时空中3 with 十六夜记
+[2026-04-23 16:49:05] [OK] game inserted: osu!
+[2026-04-23 16:49:05] [OK] article inserted: osu!
+[2026-04-23 16:49:05] [OK] game inserted: 火焰之纹章 苍炎的轨迹
+[2026-04-23 16:49:05] [OK] article inserted: 火焰之纹章 苍炎的轨迹
+[2026-04-23 16:49:05] [OK] game inserted: 霸天开拓史：永恒之翼与失落之海
+[2026-04-23 16:49:05] [OK] article inserted: 霸天开拓史：永恒之翼与失落之海
+[2026-04-23 16:49:05] [OK] game inserted: 霸天开拓史2：创始之翼与诸神之子
+[2026-04-23 16:49:05] [OK] article inserted: 霸天开拓史2：创始之翼与诸神之子
+[2026-04-23 16:49:05] [OK] game inserted: 符文
+[2026-04-23 16:49:05] [OK] article inserted: 符文
+[2026-04-23 16:49:05] [OK] game inserted: 符文2
+[2026-04-23 16:49:05] [OK] article inserted: 符文2
+[2026-04-23 16:49:05] [OK] game inserted: 恶魔之魂
+[2026-04-23 16:49:05] [OK] article inserted: 恶魔之魂
+[2026-04-23 16:49:05] [OK] game inserted: 魔界战记3
+[2026-04-23 16:49:05] [OK] article inserted: 魔界战记3
+[2026-04-23 16:49:05] [OK] game inserted: 罗罗娜的工作室 ～阿兰德的炼金术士～
+[2026-04-23 16:49:05] [OK] article inserted: 罗罗娜的工作室 ～阿兰德的炼金术士～
+[2026-04-23 16:49:05] [OK] game inserted: Folklore -异魂传承-
+[2026-04-23 16:49:05] [OK] article inserted: Folklore -异魂传承-
+[2026-04-23 16:49:05] [OK] game inserted: 怪物猎人3
+[2026-04-23 16:49:05] [OK] article inserted: 怪物猎人3
+[2026-04-23 16:49:05] [OK] game inserted: 放学后少年
+[2026-04-23 16:49:05] [OK] article inserted: 放学后少年
+[2026-04-23 16:49:05] [OK] game inserted: 洞窟物语
+[2026-04-23 16:49:05] [OK] article inserted: 洞窟物语
+[2026-04-23 16:49:05] [OK] game inserted: 最终幻想10
+[2026-04-23 16:49:05] [OK] article inserted: 最终幻想10
+[2026-04-23 16:49:05] [OK] game inserted: eden* They were only two, on the planet.
+[2026-04-23 16:49:05] [OK] article inserted: eden* They were only two, on the planet.
+[2026-04-23 16:49:05] [OK] game inserted: 机动战士高达：高达 VS.高达
+[2026-04-23 16:49:05] [OK] article inserted: 机动战士高达：高达 VS.高达
+[2026-04-23 16:49:05] [OK] game inserted: 高达 战斗领域
+[2026-04-23 16:49:05] [OK] article inserted: 高达 战斗领域
+[2026-04-23 16:49:05] [OK] game inserted: 绯雪千夜～之后…千夜一夜～
+[2026-04-23 16:49:05] [OK] article inserted: 绯雪千夜～之后…千夜一夜～
+[2026-04-23 16:49:05] [OK] game inserted: 120日元之冬
+[2026-04-23 16:49:05] [OK] article inserted: 120日元之冬
+[2026-04-23 16:49:05] [OK] game inserted: 120日元之夏
+[2026-04-23 16:49:05] [OK] article inserted: 120日元之夏
+[2026-04-23 16:49:08] [INFO] bangumi page offset=690, count=30
+[2026-04-23 16:49:08] [OK] game inserted: 120日元之秋
+[2026-04-23 16:49:08] [OK] article inserted: 120日元之秋
+[2026-04-23 16:49:08] [OK] game inserted: 洛克人 Zero
+[2026-04-23 16:49:08] [OK] article inserted: 洛克人 Zero
+[2026-04-23 16:49:08] [OK] game inserted: らき☆ばと ～LuckyBattleChronicle～
+[2026-04-23 16:49:08] [OK] article inserted: らき☆ばと ～LuckyBattleChronicle～
+[2026-04-23 16:49:09] [OK] game inserted: 秋之回忆：雨后
+[2026-04-23 16:49:09] [OK] article inserted: 秋之回忆：雨后
+[2026-04-23 16:49:09] [OK] game inserted: SD高达G世纪 战争
+[2026-04-23 16:49:09] [OK] article inserted: SD高达G世纪 战争
+[2026-04-23 16:49:09] [OK] game inserted: 羊之方舟
+[2026-04-23 16:49:09] [OK] article inserted: 羊之方舟
+[2026-04-23 16:49:09] [OK] game inserted: 仙境传说：格斗版
+[2026-04-23 16:49:09] [OK] article inserted: 仙境传说：格斗版
+[2026-04-23 16:49:09] [OK] game inserted: 冥宫行星desParaiso
+[2026-04-23 16:49:09] [OK] article inserted: 冥宫行星desParaiso
+[2026-04-23 16:49:09] [OK] game inserted: 粘粘世界
+[2026-04-23 16:49:09] [OK] article inserted: 粘粘世界
+[2026-04-23 16:49:09] [OK] game inserted: 怪盗瓦里奥 变相七杰
+[2026-04-23 16:49:09] [OK] article inserted: 怪盗瓦里奥 变相七杰
+[2026-04-23 16:49:09] [OK] game inserted: 牧场物语 欢迎来到风之集市
+[2026-04-23 16:49:09] [OK] article inserted: 牧场物语 欢迎来到风之集市
+[2026-04-23 16:49:09] [OK] game inserted: 勇者的故事: 新的冒险者
+[2026-04-23 16:49:09] [OK] article inserted: 勇者的故事: 新的冒险者
+[2026-04-23 16:49:09] [OK] game inserted: 三位一体
+[2026-04-23 16:49:09] [OK] article inserted: 三位一体
+[2026-04-23 16:49:09] [OK] game inserted: 轩辕剑肆 黑龙舞兮云飞扬
+[2026-04-23 16:49:09] [OK] article inserted: 轩辕剑肆 黑龙舞兮云飞扬
+[2026-04-23 16:49:09] [OK] game inserted: 地下城与勇士
+[2026-04-23 16:49:09] [OK] article inserted: 地下城与勇士
+[2026-04-23 16:49:09] [OK] game inserted: 弧光幻想曲
+[2026-04-23 16:49:09] [OK] article inserted: 弧光幻想曲
+[2026-04-23 16:49:09] [OK] game inserted: 爱相随
+[2026-04-23 16:49:09] [OK] article inserted: 爱相随
+[2026-04-23 16:49:09] [OK] game inserted: L2 Love×Loop
+[2026-04-23 16:49:09] [OK] article inserted: L2 Love×Loop
+[2026-04-23 16:49:09] [OK] game inserted: 圣恩传说
+[2026-04-23 16:49:09] [OK] article inserted: 圣恩传说
+[2026-04-23 16:49:09] [OK] game inserted: 永恒传说
+[2026-04-23 16:49:09] [OK] article inserted: 永恒传说
+[2026-04-23 16:49:09] [OK] game inserted: 梦幻俱乐部 ZERO
+[2026-04-23 16:49:09] [OK] article inserted: 梦幻俱乐部 ZERO
+[2026-04-23 16:49:09] [OK] game inserted: 对战传说
+[2026-04-23 16:49:09] [OK] article inserted: 对战传说
+[2026-04-23 16:49:09] [OK] game inserted: 红侠乔伊
+[2026-04-23 16:49:09] [OK] article inserted: 红侠乔伊
+[2026-04-23 16:49:09] [OK] game inserted: 东方幻想麻将2
+[2026-04-23 16:49:09] [OK] article inserted: 东方幻想麻将2
+[2026-04-23 16:49:09] [OK] game inserted: 奥丁领域
+[2026-04-23 16:49:09] [OK] article inserted: 奥丁领域
+[2026-04-23 16:49:09] [OK] game inserted: 最终幻想12
+[2026-04-23 16:49:09] [OK] article inserted: 最终幻想12
+[2026-04-23 16:49:09] [OK] game inserted: 王国之心 358/2天
+[2026-04-23 16:49:09] [OK] article inserted: 王国之心 358/2天
+[2026-04-23 16:49:09] [OK] game inserted: 雾之歌
+[2026-04-23 16:49:09] [OK] article inserted: 雾之歌
+[2026-04-23 16:49:09] [OK] game inserted: 心跳回忆女生版
+[2026-04-23 16:49:09] [OK] article inserted: 心跳回忆女生版
+[2026-04-23 16:49:09] [OK] game inserted: 精灵宝可梦 心金
+[2026-04-23 16:49:09] [OK] article inserted: 精灵宝可梦 心金
+[2026-04-23 16:49:13] [INFO] bangumi page offset=720, count=30
+[2026-04-23 16:49:13] [OK] game inserted: 精灵宝可梦 魂银
+[2026-04-23 16:49:13] [OK] article inserted: 精灵宝可梦 魂银
+[2026-04-23 16:49:13] [OK] game inserted: 超级马力欧兄弟
+[2026-04-23 16:49:13] [OK] article inserted: 超级马力欧兄弟
+[2026-04-23 16:49:13] [OK] game inserted: 玛娜传奇2：学园的炼金术士们携带版+
+[2026-04-23 16:49:13] [OK] article inserted: 玛娜传奇2：学园的炼金术士们携带版+
+[2026-04-23 16:49:13] [OK] game inserted: 魔兽争霸3：冰封王座
+[2026-04-23 16:49:13] [OK] article inserted: 魔兽争霸3：冰封王座
+[2026-04-23 16:49:13] [OK] game inserted: 薄樱鬼 ～新选组奇谭～
+[2026-04-23 16:49:13] [OK] article inserted: 薄樱鬼 ～新选组奇谭～
+[2026-04-23 16:49:13] [OK] game inserted: 星色礼物
+[2026-04-23 16:49:13] [OK] article inserted: 星色礼物
+[2026-04-23 16:49:13] [OK] game inserted: 空梦
+[2026-04-23 16:49:13] [OK] article inserted: 空梦
+[2026-04-23 16:49:13] [OK] game inserted: 幕末恋华：花柳剑士传
+[2026-04-23 16:49:13] [OK] article inserted: 幕末恋华：花柳剑士传
+[2026-04-23 16:49:13] [OK] game inserted: 幕末恋华 新选组
+[2026-04-23 16:49:13] [OK] article inserted: 幕末恋华 新选组
+[2026-04-23 16:49:13] [OK] game inserted: 网球王子 心跳求生 山麓的Mystic
+[2026-04-23 16:49:13] [OK] article inserted: 网球王子 心跳求生 山麓的Mystic
+[2026-04-23 16:49:13] [OK] game inserted: 网球王子 心跳求生 海边的Secret
+[2026-04-23 16:49:13] [OK] article inserted: 网球王子 心跳求生 海边的Secret
+[2026-04-23 16:49:13] [OK] game inserted: 石榴石的摇篮
+[2026-04-23 16:49:13] [OK] article inserted: 石榴石的摇篮
+[2026-04-23 16:49:13] [OK] game inserted: 断罪的玛利亚～THE EXORCISM OF MARIA～
+[2026-04-23 16:49:13] [OK] article inserted: 断罪的玛利亚～THE EXORCISM OF MARIA～
+[2026-04-23 16:49:13] [OK] game inserted: 悠久之樱
+[2026-04-23 16:49:13] [OK] article inserted: 悠久之樱
+[2026-04-23 16:49:13] [OK] game inserted: 風色海浪
+[2026-04-23 16:49:13] [OK] article inserted: 風色海浪
+[2026-04-23 16:49:13] [OK] game inserted: 孢子
+[2026-04-23 16:49:13] [OK] article inserted: 孢子
+[2026-04-23 16:49:13] [OK] game inserted: 梦幻奇缘
+[2026-04-23 16:49:13] [OK] article inserted: 梦幻奇缘
+[2026-04-23 16:49:13] [OK] game inserted: 深红帝国
+[2026-04-23 16:49:13] [OK] article inserted: 深红帝国
+[2026-04-23 16:49:13] [OK] game inserted: 魔法飞球
+[2026-04-23 16:49:13] [OK] article inserted: 魔法飞球
+[2026-04-23 16:49:13] [OK] game inserted: 鹰击长空
+[2026-04-23 16:49:13] [OK] article inserted: 鹰击长空
+[2026-04-23 16:49:13] [OK] game inserted: 光环2
+[2026-04-23 16:49:13] [OK] article inserted: 光环2
+[2026-04-23 16:49:13] [OK] game inserted: 超时空要塞：王牌边界
+[2026-04-23 16:49:13] [OK] article inserted: 超时空要塞：王牌边界
+[2026-04-23 16:49:13] [OK] game inserted: 魔兽世界：燃烧的远征
+[2026-04-23 16:49:13] [OK] article inserted: 魔兽世界：燃烧的远征
+[2026-04-23 16:49:13] [OK] game inserted: 魔兽世界：巫妖王之怒
+[2026-04-23 16:49:13] [OK] article inserted: 魔兽世界：巫妖王之怒
+[2026-04-23 16:49:13] [OK] game inserted: 超时空要塞：终极边界
+[2026-04-23 16:49:13] [OK] article inserted: 超时空要塞：终极边界
+[2026-04-23 16:49:13] [OK] game inserted: 東京マグニチュード
+[2026-04-23 16:49:13] [OK] article inserted: 東京マグニチュード
+[2026-04-23 16:49:13] [OK] game inserted: 金色琴弦 2f 安可
+[2026-04-23 16:49:13] [OK] article inserted: 金色琴弦 2f 安可
+[2026-04-23 16:49:13] [OK] game inserted: Dream i Club
+[2026-04-23 16:49:13] [OK] article inserted: Dream i Club
+[2026-04-23 16:49:13] [OK] game inserted: 魔法门之英雄无敌5
+[2026-04-23 16:49:13] [OK] article inserted: 魔法门之英雄无敌5
+[2026-04-23 16:49:13] [OK] game inserted: 英雄无敌V：命运之锤
+[2026-04-23 16:49:13] [OK] article inserted: 英雄无敌V：命运之锤
+[2026-04-23 16:49:17] [INFO] bangumi page offset=750, count=30
+[2026-04-23 16:49:17] [OK] game inserted: 魔法门之英雄无敌5：东方部落
+[2026-04-23 16:49:17] [OK] article inserted: 魔法门之英雄无敌5：东方部落
+[2026-04-23 16:49:17] [OK] game inserted: 幻想大陆 王之觉醒
+[2026-04-23 16:49:17] [OK] article inserted: 幻想大陆 王之觉醒
+[2026-04-23 16:49:17] [OK] game inserted: 心跳回忆女生版2
+[2026-04-23 16:49:17] [OK] article inserted: 心跳回忆女生版2
+[2026-04-23 16:49:17] [OK] game inserted: 心跳回忆女生版1 加强版
+[2026-04-23 16:49:17] [OK] article inserted: 心跳回忆女生版1 加强版
+[2026-04-23 16:49:17] [OK] game inserted: Vanguard Princess
+[2026-04-23 16:49:17] [OK] article inserted: Vanguard Princess
+[2026-04-23 16:49:17] [OK] game inserted: 轩辕伏魔录
+[2026-04-23 16:49:17] [OK] article inserted: 轩辕伏魔录
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车 便携版
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车 便携版
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车2
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车2
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车3 A-Spec
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车3 A-Spec
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车 2001 概念版
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车 2001 概念版
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车4 预告
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车4 预告
+[2026-04-23 16:49:17] [OK] game inserted: GT赛车 HD
+[2026-04-23 16:49:17] [OK] article inserted: GT赛车 HD
+[2026-04-23 16:49:17] [OK] game inserted: 怪物猎人
+[2026-04-23 16:49:17] [OK] article inserted: 怪物猎人
+[2026-04-23 16:49:17] [OK] game inserted: 怪物猎人2
+[2026-04-23 16:49:17] [OK] article inserted: 怪物猎人2
+[2026-04-23 16:49:17] [OK] article inserted: 怪物猎人G
+[2026-04-23 16:49:17] [OK] game inserted: 怪物猎人携带版2
+[2026-04-23 16:49:17] [OK] article inserted: 怪物猎人携带版2
+[2026-04-23 16:49:17] [OK] game inserted: 怪物猎人携带版
+[2026-04-23 16:49:17] [OK] article inserted: 怪物猎人携带版
+[2026-04-23 16:49:17] [OK] game inserted: 时空幻境
+[2026-04-23 16:49:17] [OK] article inserted: 时空幻境
+[2026-04-23 16:49:17] [OK] game inserted: 博德之门
+[2026-04-23 16:49:17] [OK] article inserted: 博德之门
+[2026-04-23 16:49:17] [OK] game inserted: 博德之门II：安姆的阴影
+[2026-04-23 16:49:17] [OK] article inserted: 博德之门II：安姆的阴影
+[2026-04-23 16:49:17] [OK] game inserted: 好想告诉你～栽培感情～
+[2026-04-23 16:49:17] [OK] article inserted: 好想告诉你～栽培感情～
+[2026-04-23 16:49:17] [OK] game inserted: 使命召唤：现代战争2
+[2026-04-23 16:49:17] [OK] article inserted: 使命召唤：现代战争2
+[2026-04-23 16:49:17] [OK] game inserted: 花宵罗曼史 爱与悲伤——为你而唱
+[2026-04-23 16:49:17] [OK] article inserted: 花宵罗曼史 爱与悲伤——为你而唱
+[2026-04-23 16:49:17] [OK] game inserted: 真・女神转生 奇幻之旅
+[2026-04-23 16:49:17] [OK] article inserted: 真・女神转生 奇幻之旅
+[2026-04-23 16:49:17] [OK] game inserted: 仙乐传说 拉塔特斯克的骑士
+[2026-04-23 16:49:17] [OK] article inserted: 仙乐传说 拉塔特斯克的骑士
+[2026-04-23 16:49:17] [OK] game inserted: 北欧女神2 希尔梅丽娅
+[2026-04-23 16:49:17] [OK] article inserted: 北欧女神2 希尔梅丽娅
+[2026-04-23 16:49:17] [OK] game inserted: 龙士传说 无限 加强版
+[2026-04-23 16:49:17] [OK] article inserted: 龙士传说 无限 加强版
+[2026-04-23 16:49:17] [OK] game inserted: 命运石之门
+[2026-04-23 16:49:17] [OK] article inserted: 命运石之门
+[2026-04-23 16:49:17] [OK] game inserted: 高达战记0081
+[2026-04-23 16:49:17] [OK] article inserted: 高达战记0081
+[2026-04-23 16:49:21] [INFO] bangumi page offset=780, count=30
+[2026-04-23 16:49:21] [OK] game inserted: 机械迷城
+[2026-04-23 16:49:21] [OK] article inserted: 机械迷城
+[2026-04-23 16:49:21] [OK] game inserted: 无主之地
+[2026-04-23 16:49:21] [OK] article inserted: 无主之地
+[2026-04-23 16:49:21] [OK] game inserted: 火炬之光
+[2026-04-23 16:49:21] [OK] article inserted: 火炬之光
+[2026-04-23 16:49:21] [OK] game inserted: 维多利亚：阳光下的帝国
+[2026-04-23 16:49:21] [OK] article inserted: 维多利亚：阳光下的帝国
+[2026-04-23 16:49:21] [OK] game inserted: 钢铁雄心2
+[2026-04-23 16:49:21] [OK] article inserted: 钢铁雄心2
+[2026-04-23 16:49:21] [OK] game inserted: 命令与征服：红色警戒（iOS版）
+[2026-04-23 16:49:21] [OK] article inserted: 命令与征服：红色警戒（iOS版）
+[2026-04-23 16:49:21] [OK] game inserted: 太鼓之达人12 亚洲版
+[2026-04-23 16:49:21] [OK] article inserted: 太鼓之达人12 亚洲版
+[2026-04-23 16:49:21] [OK] game inserted: 女神异闻录3 携带版
+[2026-04-23 16:49:21] [OK] article inserted: 女神异闻录3 携带版
+[2026-04-23 16:49:21] [OK] game inserted: 召唤之夜X ～泪之皇冠～
+[2026-04-23 16:49:21] [OK] article inserted: 召唤之夜X ～泪之皇冠～
+[2026-04-23 16:49:21] [OK] game inserted: 薄樱鬼 随想录
+[2026-04-23 16:49:21] [OK] article inserted: 薄樱鬼 随想录
+[2026-04-23 16:49:21] [OK] game inserted: 梦幻之星携带版2 / Phantasy Star Portable 2
+[2026-04-23 16:49:21] [OK] article inserted: 梦幻之星携带版2 / Phantasy Star Portable 2
+[2026-04-23 16:49:21] [OK] game inserted: 符文工房3
+[2026-04-23 16:49:21] [OK] article inserted: 符文工房3
+[2026-04-23 16:49:21] [OK] game inserted: 逆转检事
+[2026-04-23 16:49:21] [OK] article inserted: 逆转检事
+[2026-04-23 16:49:21] [OK] game inserted: 异度装甲
+[2026-04-23 16:49:21] [OK] article inserted: 异度装甲
+[2026-04-23 16:49:21] [OK] game inserted: 格兰蒂亚2
+[2026-04-23 16:49:21] [OK] article inserted: 格兰蒂亚2
+[2026-04-23 16:49:21] [OK] game inserted: 噬神者
+[2026-04-23 16:49:21] [OK] article inserted: 噬神者
+[2026-04-23 16:49:21] [OK] game inserted: 弧光之源3 瞳
+[2026-04-23 16:49:21] [OK] article inserted: 弧光之源3 瞳
+[2026-04-23 16:49:21] [OK] game inserted: 龙腾世纪：起源
+[2026-04-23 16:49:21] [OK] article inserted: 龙腾世纪：起源
+[2026-04-23 16:49:21] [OK] game inserted: 蓓优妮塔 猎天使魔女
+[2026-04-23 16:49:21] [OK] article inserted: 蓓优妮塔 猎天使魔女
+[2026-04-23 16:49:21] [OK] game inserted: 塞尔达传说：大地的汽笛
+[2026-04-23 16:49:21] [OK] article inserted: 塞尔达传说：大地的汽笛
+[2026-04-23 16:49:21] [OK] game inserted: 偶像大师 深情之星
+[2026-04-23 16:49:21] [OK] article inserted: 偶像大师 深情之星
+[2026-04-23 16:49:21] [OK] game inserted: 永恒蔚蓝 大海的呼声
+[2026-04-23 16:49:21] [OK] article inserted: 永恒蔚蓝 大海的呼声
+[2026-04-23 16:49:21] [OK] game inserted: 恶魔召唤师：葛叶雷道对阿巴顿王
+[2026-04-23 16:49:21] [OK] article inserted: 恶魔召唤师：葛叶雷道对阿巴顿王
+[2026-04-23 16:49:21] [OK] game inserted: 鸑鷟：镜花水月
+[2026-04-23 16:49:21] [OK] article inserted: 鸑鷟：镜花水月
+[2026-04-23 16:49:21] [OK] game inserted: 铁血联盟2
+[2026-04-23 16:49:21] [OK] article inserted: 铁血联盟2
+[2026-04-23 16:49:21] [OK] game inserted: 致命伪装2
+[2026-04-23 16:49:21] [OK] article inserted: 致命伪装2
+[2026-04-23 16:49:21] [OK] game inserted: 月姬格斗 MBAC
+[2026-04-23 16:49:21] [OK] article inserted: 月姬格斗 MBAC
+[2026-04-23 16:49:21] [OK] game inserted: 金庸群侠传
+[2026-04-23 16:49:21] [OK] article inserted: 金庸群侠传
+[2026-04-23 16:49:21] [OK] game inserted: 放浪冒险谭
+[2026-04-23 16:49:21] [OK] article inserted: 放浪冒险谭
+[2026-04-23 16:49:21] [OK] game inserted: 辐射2
+[2026-04-23 16:49:21] [OK] article inserted: 辐射2
+[2026-04-23 16:49:24] [INFO] bangumi page offset=810, count=30
+[2026-04-23 16:49:24] [OK] game inserted: 狮心王：十字军遗产
+[2026-04-23 16:49:24] [OK] article inserted: 狮心王：十字军遗产
+[2026-04-23 16:49:24] [OK] game inserted: 暗黑破坏神：地狱火
+[2026-04-23 16:49:24] [OK] article inserted: 暗黑破坏神：地狱火
+[2026-04-23 16:49:24] [OK] game inserted: 魔法门7：血统与荣耀
+[2026-04-23 16:49:24] [OK] article inserted: 魔法门7：血统与荣耀
+[2026-04-23 16:49:24] [OK] game inserted: 魔法门8：毁灭者之日
+[2026-04-23 16:49:24] [OK] article inserted: 魔法门8：毁灭者之日
+[2026-04-23 16:49:24] [OK] game inserted: 太阁立志传3
+[2026-04-23 16:49:24] [OK] article inserted: 太阁立志传3
+[2026-04-23 16:49:24] [OK] game inserted: 太阁立志传4
+[2026-04-23 16:49:25] [OK] article inserted: 太阁立志传4
+[2026-04-23 16:49:25] [OK] game inserted: 太阁立志传5
+[2026-04-23 16:49:25] [OK] article inserted: 太阁立志传5
+[2026-04-23 16:49:25] [OK] game inserted: 新神奇传说3
+[2026-04-23 16:49:25] [OK] article inserted: 新神奇传说3
+[2026-04-23 16:49:25] [OK] game inserted: 街头篮球
+[2026-04-23 16:49:25] [OK] article inserted: 街头篮球
+[2026-04-23 16:49:25] [OK] game inserted: 梦幻俱乐部
+[2026-04-23 16:49:25] [OK] article inserted: 梦幻俱乐部
+[2026-04-23 16:49:25] [OK] game inserted: 薄樱鬼 携带版
+[2026-04-23 16:49:25] [OK] article inserted: 薄樱鬼 携带版
+[2026-04-23 16:49:25] [OK] game inserted: 小小大星球 携带版
+[2026-04-23 16:49:25] [OK] article inserted: 小小大星球 携带版
+[2026-04-23 16:49:25] [OK] game inserted: 心跳回忆4
+[2026-04-23 16:49:25] [OK] article inserted: 心跳回忆4
+[2026-04-23 16:49:25] [OK] game inserted: 大正野球娘：乙女达乃青春日记
+[2026-04-23 16:49:25] [OK] article inserted: 大正野球娘：乙女达乃青春日记
+[2026-04-23 16:49:25] [OK] game inserted: 燃烧驱动
+[2026-04-23 16:49:25] [OK] article inserted: 燃烧驱动
+[2026-04-23 16:49:25] [OK] game inserted: 女皇之刃：螺旋混沌
+[2026-04-23 16:49:25] [OK] article inserted: 女皇之刃：螺旋混沌
+[2026-04-23 16:49:25] [OK] game inserted: 荒野大镖客：救赎
+[2026-04-23 16:49:25] [OK] article inserted: 荒野大镖客：救赎
+[2026-04-23 16:49:25] [OK] game inserted: RefRain ～prism memories～
+[2026-04-23 16:49:25] [OK] article inserted: RefRain ～prism memories～
+[2026-04-23 16:49:25] [OK] game inserted: 龙机传承
+[2026-04-23 16:49:25] [OK] article inserted: 龙机传承
+[2026-04-23 16:49:25] [OK] game inserted: 永恒格斗零
+[2026-04-23 16:49:25] [OK] article inserted: 永恒格斗零
+[2026-04-23 16:49:25] [OK] game inserted: 游戏王5D's Tag Force 4
+[2026-04-23 16:49:25] [OK] article inserted: 游戏王5D's Tag Force 4
+[2026-04-23 16:49:25] [OK] game inserted: 星之海洋4：最后的希望
+[2026-04-23 16:49:25] [OK] article inserted: 星之海洋4：最后的希望
+[2026-04-23 16:49:25] [OK] game inserted: New 超级马力欧兄弟 Wii
+[2026-04-23 16:49:25] [OK] article inserted: New 超级马力欧兄弟 Wii
+[2026-04-23 16:49:25] [OK] game inserted: 命运召唤尔茄的精灵石
+[2026-04-23 16:49:25] [OK] article inserted: 命运召唤尔茄的精灵石
+[2026-04-23 16:49:25] [OK] game inserted: 梦日记
+[2026-04-23 16:49:25] [OK] article inserted: 梦日记
+[2026-04-23 16:49:25] [OK] game inserted: 智代After ～It's a Wonderful Life～
+[2026-04-23 16:49:25] [OK] article inserted: 智代After ～It's a Wonderful Life～
+[2026-04-23 16:49:25] [OK] game inserted: 最终幻想8
+[2026-04-23 16:49:25] [OK] article inserted: 最终幻想8
+[2026-04-23 16:49:25] [OK] game inserted: 金色のコルダ
+[2026-04-23 16:49:25] [OK] article inserted: 金色のコルダ
+[2026-04-23 16:49:25] [OK] game inserted: 金色琴弦2
+[2026-04-23 16:49:25] [OK] article inserted: 金色琴弦2
+[2026-04-23 16:49:25] [OK] game inserted: 幻想水浒传
+[2026-04-23 16:49:25] [OK] article inserted: 幻想水浒传
+[2026-04-23 16:49:29] [INFO] bangumi page offset=840, count=30
+[2026-04-23 16:49:29] [OK] game inserted: 天使恋曲
+[2026-04-23 16:49:29] [OK] article inserted: 天使恋曲
+[2026-04-23 16:49:29] [OK] game inserted: 科林麦克雷拉力赛：尘埃2
+[2026-04-23 16:49:29] [OK] article inserted: 科林麦克雷拉力赛：尘埃2
+[2026-04-23 16:49:29] [OK] game inserted: 寂静岭：破碎的记忆
+[2026-04-23 16:49:29] [OK] article inserted: 寂静岭：破碎的记忆
+[2026-04-23 16:49:29] [OK] game inserted: 寂静岭
+[2026-04-23 16:49:29] [OK] article inserted: 寂静岭
+[2026-04-23 16:49:29] [OK] game inserted: 寂静岭2
+[2026-04-23 16:49:29] [OK] article inserted: 寂静岭2
+[2026-04-23 16:49:29] [OK] game inserted: 寂静岭3
+[2026-04-23 16:49:29] [OK] article inserted: 寂静岭3
+[2026-04-23 16:49:29] [OK] game inserted: 寂静岭4 密室
+[2026-04-23 16:49:29] [OK] article inserted: 寂静岭4 密室
+[2026-04-23 16:49:29] [OK] game inserted: BLEACH 死神 〜灵魂狂欢节〜2
+[2026-04-23 16:49:29] [OK] article inserted: BLEACH 死神 〜灵魂狂欢节〜2
+[2026-04-23 16:49:29] [OK] game inserted: Dear Girl~Stories~ 響 響特訓大作戦!
+[2026-04-23 16:49:29] [OK] article inserted: Dear Girl~Stories~ 響 響特訓大作戦!
+[2026-04-23 16:49:29] [OK] game inserted: 最后之窗: 真夜中的约定
+[2026-04-23 16:49:29] [OK] article inserted: 最后之窗: 真夜中的约定
+[2026-04-23 16:49:29] [OK] game inserted: 光之4战士 最终幻想外传
+[2026-04-23 16:49:29] [OK] article inserted: 光之4战士 最终幻想外传
+[2026-04-23 16:49:29] [OK] game inserted: eXceed3rd-翡翠击破
+[2026-04-23 16:49:29] [OK] article inserted: eXceed3rd-翡翠击破
+[2026-04-23 16:49:29] [OK] game inserted: 轩辕剑外传：云之遥
+[2026-04-23 16:49:29] [OK] article inserted: 轩辕剑外传：云之遥
+[2026-04-23 16:49:29] [OK] game inserted: 圣战群英传3：复兴
+[2026-04-23 16:49:29] [OK] article inserted: 圣战群英传3：复兴
+[2026-04-23 16:49:29] [OK] game inserted: 战国无双3
+[2026-04-23 16:49:29] [OK] article inserted: 战国无双3
+[2026-04-23 16:49:29] [OK] game inserted: 雷顿教授与魔神之笛
+[2026-04-23 16:49:29] [OK] article inserted: 雷顿教授与魔神之笛
+[2026-04-23 16:49:29] [OK] game inserted: 雷顿教授与奇迹的面具
+[2026-04-23 16:49:29] [OK] article inserted: 雷顿教授与奇迹的面具
+[2026-04-23 16:49:29] [OK] game inserted: 花园皇后
+[2026-04-23 16:49:29] [OK] article inserted: 花园皇后
+[2026-04-23 16:49:29] [OK] game inserted: 洛奇英雄传
+[2026-04-23 16:49:29] [OK] article inserted: 洛奇英雄传
+[2026-04-23 16:49:29] [OK] game inserted: 洛奇2
+[2026-04-23 16:49:29] [OK] article inserted: 洛奇2
+[2026-04-23 16:49:29] [OK] game inserted: 极限脱出 9小时9人9扇门
+[2026-04-23 16:49:29] [OK] article inserted: 极限脱出 9小时9人9扇门
+[2026-04-23 16:49:29] [OK] game inserted: 钢铁雄心3
+[2026-04-23 16:49:29] [OK] article inserted: 钢铁雄心3
+[2026-04-23 16:49:29] [OK] game inserted: 古剑奇谭 琴心剑魄今何在
+[2026-04-23 16:49:29] [OK] article inserted: 古剑奇谭 琴心剑魄今何在
+[2026-04-23 16:49:29] [OK] game inserted: 星座彼氏-春季篇
+[2026-04-23 16:49:29] [OK] article inserted: 星座彼氏-春季篇
+[2026-04-23 16:49:29] [OK] game inserted: 真・女神转生 Online IMAGINE
+[2026-04-23 16:49:29] [OK] article inserted: 真・女神转生 Online IMAGINE
+[2026-04-23 16:49:29] [OK] game inserted: D.C.F.S. ~ダ・カーポ~フォーシーズンズ
+[2026-04-23 16:49:29] [OK] article inserted: D.C.F.S. ~ダ・カーポ~フォーシーズンズ
+[2026-04-23 16:49:29] [OK] game inserted: 生化奇兵2
+[2026-04-23 16:49:29] [OK] article inserted: 生化奇兵2
+[2026-04-23 16:49:29] [OK] game inserted: 真菌世界
+[2026-04-23 16:49:29] [OK] article inserted: 真菌世界
+[2026-04-23 16:49:29] [OK] game inserted: 欧陆风云 3
+[2026-04-23 16:49:29] [OK] article inserted: 欧陆风云 3
+[2026-04-23 16:49:29] [OK] game inserted: 魔法门之英雄无敌3：埃拉西亚的光复
+[2026-04-23 16:49:29] [OK] article inserted: 魔法门之英雄无敌3：埃拉西亚的光复
+[2026-04-23 16:49:33] [INFO] bangumi page offset=870, count=30
+[2026-04-23 16:49:33] [OK] game inserted: 遥远的时空中3 命运的迷宫
+[2026-04-23 16:49:33] [OK] article inserted: 遥远的时空中3 命运的迷宫
+[2026-04-23 16:49:33] [OK] game inserted: 极品飞车12：无间风云
+[2026-04-23 16:49:33] [OK] article inserted: 极品飞车12：无间风云
+[2026-04-23 16:49:33] [OK] game inserted: 极品飞车13：变速
+[2026-04-23 16:49:33] [OK] article inserted: 极品飞车13：变速
+[2026-04-23 16:49:33] [OK] game inserted: 英雄不再2 绝望抗争
+[2026-04-23 16:49:33] [OK] article inserted: 英雄不再2 绝望抗争
+[2026-04-23 16:49:33] [OK] game inserted: 金色琴弦2f
+[2026-04-23 16:49:33] [OK] article inserted: 金色琴弦2f
+[2026-04-23 16:49:33] [OK] game inserted: 琼斯先生的墓园值班
+[2026-04-23 16:49:33] [OK] article inserted: 琼斯先生的墓园值班
+[2026-04-23 16:49:33] [OK] game inserted: 100万吨的啪啦啪啦
+[2026-04-23 16:49:33] [OK] article inserted: 100万吨的啪啦啪啦
+[2026-04-23 16:49:33] [OK] game inserted: 数字恶魔物语 女神转生
+[2026-04-23 16:49:33] [OK] article inserted: 数字恶魔物语 女神转生
+[2026-04-23 16:49:33] [OK] game inserted: 女神转生II
+[2026-04-23 16:49:33] [OK] article inserted: 女神转生II
+[2026-04-23 16:49:33] [OK] game inserted: 真・女神转生
+[2026-04-23 16:49:33] [OK] article inserted: 真・女神转生
+[2026-04-23 16:49:33] [OK] game inserted: 战场女武神2 加利亚王立士官学校
+[2026-04-23 16:49:33] [OK] article inserted: 战场女武神2 加利亚王立士官学校
+[2026-04-23 16:49:33] [OK] game inserted: 真・女神転生II
+[2026-04-23 16:49:33] [OK] article inserted: 真・女神転生II
+[2026-04-23 16:49:33] [OK] game inserted: 真・女神转生if...
+[2026-04-23 16:49:33] [OK] article inserted: 真・女神转生if...
+[2026-04-23 16:49:33] [OK] game inserted: 真·女神转生3：夜想曲
+[2026-04-23 16:49:33] [OK] article inserted: 真·女神转生3：夜想曲
+[2026-04-23 16:49:33] [OK] game inserted: 真・女神转生NINE
+[2026-04-23 16:49:33] [OK] article inserted: 真・女神转生NINE
+[2026-04-23 16:49:33] [OK] game inserted: 魔界战记 魔界王子与红月
+[2026-04-23 16:49:33] [OK] article inserted: 魔界战记 魔界王子与红月
+[2026-04-23 16:49:33] [OK] game inserted: 萌舞
+[2026-04-23 16:49:33] [OK] article inserted: 萌舞
+[2026-04-23 16:49:33] [OK] game inserted: 传颂之物 携带版
+[2026-04-23 16:49:33] [OK] article inserted: 传颂之物 携带版
+[2026-04-23 16:49:33] [OK] game inserted: Rewrite
+[2026-04-23 16:49:33] [OK] article inserted: Rewrite
+[2026-04-23 16:49:33] [OK] game inserted: 向日葵大进发
+[2026-04-23 16:49:33] [OK] article inserted: 向日葵大进发
+[2026-04-23 16:49:33] [OK] game inserted: 勇者斗恶龙6 幻之大地
+[2026-04-23 16:49:33] [OK] article inserted: 勇者斗恶龙6 幻之大地
+[2026-04-23 16:49:33] [OK] game inserted: 汪达与巨像
+[2026-04-23 16:49:33] [OK] article inserted: 汪达与巨像
+[2026-04-23 16:49:33] [OK] game inserted: 白骑士物語 遠古的鼓動
+[2026-04-23 16:49:33] [OK] article inserted: 白骑士物語 遠古的鼓動
+[2026-04-23 16:49:33] [OK] game inserted: 生化危机3 最后的逃亡
+[2026-04-23 16:49:33] [OK] article inserted: 生化危机3 最后的逃亡
+[2026-04-23 16:49:33] [OK] game inserted: 最终幻想水晶编年史：命运之轮
+[2026-04-23 16:49:33] [OK] article inserted: 最终幻想水晶编年史：命运之轮
+[2026-04-23 16:49:33] [OK] game inserted: 精灵宝可梦 金
+[2026-04-23 16:49:33] [OK] article inserted: 精灵宝可梦 金
+[2026-04-23 16:49:33] [OK] game inserted: 蝙蝠侠：阿克汉姆疯人院
+[2026-04-23 16:49:33] [OK] article inserted: 蝙蝠侠：阿克汉姆疯人院
+[2026-04-23 16:49:33] [OK] game inserted: 精灵宝可梦 银
+[2026-04-23 16:49:33] [OK] article inserted: 精灵宝可梦 银
+[2026-04-23 16:49:33] [OK] game inserted: 战锤40K：战争黎明 II
+[2026-04-23 16:49:33] [OK] article inserted: 战锤40K：战争黎明 II
+[2026-04-23 16:49:33] [OK] game inserted: 斩击的女武神
+[2026-04-23 16:49:33] [OK] article inserted: 斩击的女武神
+[2026-04-23 16:49:33] [INFO] bangumi summary: seen=900, skippedNoName=0, keptNonCnName=47
+[2026-04-23 16:49:33] [INFO] type corrected summary: game=0, article=0
+[2026-04-23 16:49:33] [INFO] guide game pool prepared: 899, game keyword now: 2070
+[2026-04-23 16:49:33] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=4
+[2026-04-23 16:49:34] [INFO] news list parsed: https://www.gamersky.com/news/, added=1
+[2026-04-23 16:49:34] [INFO] news list parsed: https://www.gamersky.com/ent/, added=1
+[2026-04-23 16:49:34] [INFO] news skipped(not game related): 2026年艺考结果已公布 脸有观众缘么？
+[2026-04-23 16:49:34] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 16:49:34] [INFO] END cn content sync, gameInserted=299, articleInserted=300, newsInserted=0, skipped=2, failed=0
+[2026-04-23 16:49:34] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-164741.log

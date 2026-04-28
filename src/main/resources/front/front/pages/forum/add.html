@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>发布帖子</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/theme.css" />
+  <link rel="stylesheet" href="../../css/common.css" />
+  <style>
+    body {
+      margin: 0;
+      color: #e2e8f0;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(45, 212, 191, 0.14), transparent 22%),
+        radial-gradient(circle at 90% 18%, rgba(56, 189, 248, 0.14), transparent 24%),
+        linear-gradient(180deg, #061022 0%, #0f172a 100%);
+      padding-bottom: 26px;
+    }
+    .page-shell {
+      width: min(980px, calc(100% - 28px));
+      margin: 18px auto 20px;
+    }
+    #swiper {
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      box-shadow: 0 16px 40px rgba(2, 8, 23, 0.36);
+    }
+    #swiper .layui-carousel-ind ul {
+      background: rgba(2, 8, 23, 0.45);
+      border-radius: 999px;
+      padding: 4px 8px;
+    }
+    #swiper .layui-carousel-ind li {
+      width: 14px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.65);
+    }
+    #swiper .layui-carousel-ind li.layui-this {
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .form-card {
+      margin-top: 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.72));
+      box-shadow: 0 14px 36px rgba(2, 8, 23, 0.34);
+      padding: 18px;
+    }
+    .form-card h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+    .form-card .desc {
+      margin: 8px 0 0;
+      color: #94a3b8;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .layui-form {
+      margin-top: 12px;
+    }
+    .layui-form-item {
+      margin-bottom: 12px;
+    }
+    .layui-form-label {
+      width: 92px;
+      color: #cbd5e1;
+      font-size: 14px;
+      padding: 9px 10px 9px 0;
+    }
+    .layui-input-block {
+      margin-left: 102px;
+    }
+    .layui-input,
+    .layui-textarea {
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.46);
+      background: rgba(15, 23, 42, 0.66);
+      color: #e2e8f0;
+    }
+    .layui-input:focus,
+    .layui-textarea:focus {
+      border-color: rgba(56, 189, 248, 0.72) !important;
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.16);
+    }
+    .layui-textarea {
+      min-height: 210px;
+      line-height: 1.8;
+    }
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .actions button {
+      border: 0;
+      border-radius: 999px;
+      height: 40px;
+      padding: 0 16px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn-main {
+      color: #031321;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #2dd4bf);
+    }
+    .btn-sub {
+      color: #dbeafe;
+      border: 1px solid rgba(148, 163, 184, 0.5) !important;
+      background: rgba(15, 23, 42, 0.66);
+    }
+    @media (max-width: 768px) {
+      .page-shell {
+        width: calc(100% - 16px);
+      }
+      .form-card h1 {
+        font-size: 24px;
+      }
+      .layui-form-label {
+        width: 80px;
+      }
+      .layui-input-block {
+        margin-left: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="page-shell">
+    <div class="layui-carousel" id="swiper">
+      <div carousel-item id="swiper-item">
+        <div v-for="(item,index) in swiperList" :key="index">
+          <img style="width:100%;height:100%;object-fit:cover;" :src="item.img" alt="banner" />
+        </div>
+      </div>
+    </div>
+
+    <section class="form-card">
+      <h1>发布帖子</h1>
+      <p class="desc">请填写标题与正文。帖子发布后可在“我的发布”中编辑或删除。</p>
+
+      <form class="layui-form" lay-filter="postForm">
+        <div class="layui-form-item">
+          <label class="layui-form-label">标题</label>
+          <div class="layui-input-block">
+            <input type="text" name="title" required lay-verify="required" maxlength="200" autocomplete="off" class="layui-input" placeholder="输入帖子标题">
+          </div>
+        </div>
+
+        <div class="layui-form-item">
+          <label class="layui-form-label">状态</label>
+          <div class="layui-input-block">
+            <input type="radio" name="isdone" value="公开" title="公开" checked>
+            <input type="radio" name="isdone" value="关闭" title="私密">
+          </div>
+        </div>
+
+        <div class="layui-form-item">
+          <label class="layui-form-label">正文</label>
+          <div class="layui-input-block">
+            <textarea name="content" required lay-verify="required" class="layui-textarea" placeholder="输入帖子内容"></textarea>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn-sub" @click="jump('../forum/list.html')">返回列表</button>
+          <button type="reset" class="btn-sub">重置</button>
+          <button type="button" class="btn-main" lay-submit lay-filter="submitPost">发布帖子</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="../../layui/layui.js"></script>
+  <script src="../../js/vue.js"></script>
+  <script src="../../js/config.js"></script>
+  <script src="../../modules/config.js"></script>
+  <script src="../../js/utils.js"></script>
+  <script>
+    var vue = new Vue({
+      el: '#app',
+      data: {
+        swiperList: [{ img: '../../img/banner.jpg' }]
+      },
+      methods: {
+        jump: function(url) {
+          jump(url)
+        },
+        initSwiper: function() {
+          layui.http.request('config/list', 'get', { page: 1, limit: 6 }, function(res) {
+            var rows = res && res.data && res.data.list ? res.data.list : [];
+            var banners = [];
+            for (var i = 0; i < rows.length; i++) {
+              var item = rows[i];
+              if (item && item.value) {
+                banners.push({ img: layui.http.baseurl + item.value });
+              }
+            }
+            if (!banners.length) {
+              banners.push({ img: '../../img/banner.jpg' });
+            }
+            vue.swiperList = banners;
+            vue.$nextTick(function() {
+              layui.carousel.render({
+                elem: '#swiper',
+                width: '100%',
+                height: '220px',
+                arrow: 'hover',
+                anim: 'fade',
+                autoplay: true,
+                interval: 3200,
+                indicator: 'inside'
+              });
+            });
+          });
+        }
+      }
+    });
+
+    layui.use(['carousel', 'http', 'form'], function() {
+      var form = layui.form;
+
+      vue.initSwiper();
+
+      form.on('submit(submitPost)', function(data) {
+        var field = data.field || {};
+        field.username = localStorage.getItem('adminName') || '匿名用户';
+        field.userid = Number(localStorage.getItem('userid') || 0);
+        field.parentid = 0;
+
+        layui.http.requestJson('forum/add', 'post', field, function() {
+          layui.layer.msg('发布成功', { time: 1400 }, function() {
+            window.location.href = './list-my.html';
+          });
+        });
+        return false;
+      });
+    });
+  </script>
+</body>
+</html>

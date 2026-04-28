@@ -1,0 +1,601 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>游戏详情</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/common.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <style>
+    body { margin: 0; background: #f4f7fb; color: #1f2937; }
+    .shell { width: min(1180px, calc(100% - 32px)); margin: 24px auto 40px; }
+    .top { display: grid; grid-template-columns: 360px 1fr; gap: 24px; }
+    .panel { background: #fff; border-radius: 22px; box-shadow: 0 16px 42px rgba(15, 23, 42, .08); overflow: hidden; }
+    .cover { min-height: 360px; background: linear-gradient(135deg, #cbd5e1, #94a3b8); }
+    .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .info { padding: 24px; }
+    .type-tag { display: inline-flex; padding: 6px 12px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 13px; margin-bottom: 14px; }
+    h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.3; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; color: #64748b; margin-bottom: 18px; }
+    .meta span { background: #f8fafc; border-radius: 999px; padding: 6px 10px; }
+    .desc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .desc-item { background: #f8fafc; border-radius: 14px; padding: 12px; }
+    .desc-item strong { display: block; color: #0f172a; margin-bottom: 4px; }
+    .intro { margin-top: 12px; background: #f8fafc; border-radius: 14px; padding: 14px; line-height: 1.85; color: #334155; max-height: 220px; overflow: auto; }
+    .tool-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .tool-row button { border: 0; border-radius: 999px; padding: 10px 16px; cursor: pointer; }
+    .primary { background: #0f172a; color: #fff; }
+    .secondary { background: #e2e8f0; color: #334155; }
+    .section { margin-top: 24px; }
+    .section-title { margin: 0 0 14px; font-size: 24px; display: flex; justify-content: space-between; align-items: center; }
+    .score-panel, .comment-panel, .article-panel { padding: 24px; }
+    .score-box { background: #f8fafc; border-radius: 16px; padding: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .score-left { color: #334155; line-height: 1.8; }
+    .stars { display: inline-flex; gap: 6px; }
+    .star { font-size: 24px; cursor: pointer; color: #cbd5e1; }
+    .star.active { color: #f59e0b; }
+    .comment-form { background: #f8fafc; border-radius: 16px; padding: 14px; margin-bottom: 18px; }
+    .comment-form textarea, .reply-box textarea { width: 100%; min-height: 90px; border: 1px solid #d8e1ec; border-radius: 12px; padding: 12px; box-sizing: border-box; resize: vertical; background: #fff; }
+    .form-row { margin-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .comment-item { border: 1px solid #e2e8f0; border-radius: 16px; padding: 14px; margin-bottom: 12px; }
+    .comment-head { display: flex; gap: 12px; align-items: flex-start; }
+    .avatar { width: 46px; height: 46px; border-radius: 50%; background: #cbd5e1; overflow: hidden; flex-shrink: 0; }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .comment-main { flex: 1; }
+    .comment-author { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .badge { padding: 3px 8px; border-radius: 999px; font-size: 12px; }
+    .badge.level { background: #dbeafe; color: #1d4ed8; }
+    .badge.title { background: #ede9fe; color: #6d28d9; }
+    .badge.score { background: #fef3c7; color: #b45309; }
+    .comment-time { margin-top: 4px; font-size: 12px; color: #94a3b8; }
+    .comment-text { margin-top: 8px; line-height: 1.8; color: #334155; white-space: pre-wrap; }
+    .comment-actions { margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .link-btn { border: 0; background: none; color: #1d4ed8; cursor: pointer; padding: 0; }
+    .reply-list { margin: 12px 0 0 58px; display: flex; flex-direction: column; gap: 8px; }
+    .reply-item { background: #f8fafc; border-radius: 12px; padding: 10px 12px; display: flex; gap: 10px; }
+    .reply-item .avatar { width: 34px; height: 34px; }
+    .reply-box { margin: 10px 0 0 58px; background: #f8fafc; border-radius: 12px; padding: 12px; }
+    .article-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+    .article-card { border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; cursor: pointer; background: #fff; box-shadow: 0 8px 20px rgba(15, 23, 42, .06); transition: transform .16s ease, box-shadow .16s ease; }
+    .article-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15, 23, 42, .12); }
+    .article-cover { height: 160px; background: linear-gradient(135deg, #cbd5e1, #94a3b8); }
+    .article-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .article-body { padding: 12px; }
+    .article-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .article-sub { font-size: 12px; color: #64748b; margin-bottom: 6px; }
+    .article-preview { color: #334155; line-height: 1.7; min-height: 42px; }
+    .article-stats { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; font-size: 12px; color: #475569; }
+    .article-stats span { background: #f8fafc; border-radius: 999px; padding: 4px 8px; }
+    .empty { text-align: center; color: #64748b; padding: 24px 12px; }
+    .pager { margin-top: 14px; text-align: center; }
+    @media (max-width: 900px) {
+      .top { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+      .desc-grid { grid-template-columns: 1fr; }
+      .reply-list, .reply-box { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+  <div class="shell" v-if="selectedGame">
+    <div class="top">
+      <div class="panel cover">
+        <img :src="formatImage(selectedGame.fengmian)" alt="">
+      </div>
+      <div class="panel info">
+        <div class="type-tag">{{ selectedGame.youxileixing || '未分类' }}</div>
+        <h1>{{ selectedGame.youximingcheng }}</h1>
+        <div class="meta">
+          <span>平台 {{ selectedGame.pingtai || '未知' }}</span>
+          <span>厂商 {{ selectedGame.changshang || '未知' }}</span>
+          <span>综合评分 {{ formatDecimal(gameStats.avgScore) }} / 5</span>
+          <span>评分人数 {{ gameStats.scoreUserCount || 0 }}</span>
+          <span>评论 {{ gameStats.commentCount || 0 }}</span>
+        </div>
+        <div class="desc-grid">
+          <div class="desc-item"><strong>文章数</strong><span>{{ gameStats.articleCount || 0 }}</span></div>
+          <div class="desc-item"><strong>点赞总数</strong><span>{{ gameStats.thumbsupTotal || 0 }}</span></div>
+          <div class="desc-item"><strong>近期点击</strong><span>{{ gameStats.recentClickTotal || 0 }}</span></div>
+          <div class="desc-item"><strong>最近发布</strong><span>{{ gameStats.lastPublishTime || '-' }}</span></div>
+        </div>
+        <div class="intro">{{ normalizeIntro(selectedGame.jianjie) || '暂无游戏简介。' }}</div>
+        <div class="tool-row">
+          <button class="secondary" @click="jump('../youxiwenzhang/list.html')">返回游戏列表</button>
+          <button class="secondary" v-if="selectedGame.sourceUrl" @click="openSource">访问来源</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section panel score-panel">
+      <h2 class="section-title">
+        <span>给游戏评分</span>
+        <span style="font-size:12px;color:#94a3b8;">评分会写入该游戏主文章并汇总到本页</span>
+      </h2>
+      <div class="score-box">
+        <div class="score-left">
+          <div>当前综合评分：{{ formatDecimal(gameStats.avgScore) }} / 5</div>
+          <div>我的评分：{{ myScore || 0 }} / 5</div>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+          <div class="stars">
+            <span class="star" v-for="star in 5" :key="'gamescore_' + star" :class="{active: star <= myScore}" @click="myScore = star">★</span>
+          </div>
+          <button class="primary" @click="submitGameScore">提交评分</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section panel comment-panel">
+      <h2 class="section-title">
+        <span>评论区</span>
+        <span style="font-size:12px;color:#94a3b8;">汇总该游戏相关文章下的评论</span>
+      </h2>
+
+      <div class="comment-form">
+        <textarea v-model="commentForm.content" placeholder="写评论（将发布到该游戏第一篇文章）"></textarea>
+        <div class="form-row">
+          <div>
+            <div style="margin-bottom:6px;color:#475569;">可选评分（不打分可留空）</div>
+            <div class="stars">
+              <span class="star" v-for="star in 5" :key="'commentscore_' + star" :class="{active: star <= commentForm.score}" @click="commentForm.score = star">★</span>
+            </div>
+          </div>
+          <button class="primary" @click="submitComment">提交评论</button>
+        </div>
+      </div>
+
+      <div v-if="comments.length">
+        <div class="comment-item" v-for="(item,index) in comments" :key="commentKey(item,index)">
+          <div class="comment-head">
+            <div class="avatar"><img :src="formatImage(item.avatar, true)" alt=""></div>
+            <div class="comment-main">
+              <div class="comment-author">
+                <strong>{{ item.nickname || '匿名用户' }}</strong>
+                <span v-if="item.levelName" class="badge level">Lv {{ item.levelName }}</span>
+                <span v-if="item.titleName" class="badge title">{{ item.titleName }}</span>
+                <span v-if="item.score" class="badge score">评分 {{ item.score }}</span>
+              </div>
+              <div class="comment-time">{{ item.addtime }}</div>
+              <div class="comment-text">{{ item.content }}</div>
+              <div class="comment-actions">
+                <button class="link-btn" @click="openReply(item)">回复</button>
+                <button class="link-btn" v-if="item.replyCount > 2 && !replyExpanded[item.id]" @click="expandReplies(item)">查看更多回复（{{ item.replyCount }}）</button>
+                <button class="link-btn" v-if="replyExpanded[item.id] && item.replyCount > 2" @click="collapseReplies(item.id)">收起回复</button>
+              </div>
+            </div>
+          </div>
+          <div class="reply-list" v-if="item.replies && item.replies.length">
+            <div class="reply-item" v-for="(reply,rindex) in item.replies" :key="replyKey(reply,rindex)">
+              <div class="avatar"><img :src="formatImage(reply.avatar, true)" alt=""></div>
+              <div style="flex:1;">
+                <div style="font-weight:600;">{{ reply.nickname || '匿名回复' }}</div>
+                <div class="comment-time">{{ reply.addtime }}</div>
+                <div class="comment-text" style="margin-top:4px;">{{ reply.content }}</div>
+              </div>
+            </div>
+          </div>
+          <div class="reply-box" v-if="replyTarget === item.id">
+            <textarea v-model="replyForm.content" placeholder="输入回复内容"></textarea>
+            <div class="form-row">
+              <span></span>
+              <div style="display:flex; gap:10px;">
+                <button class="secondary" @click="cancelReply">取消</button>
+                <button class="primary" @click="submitReply(item)">发送回复</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div v-else class="empty">该游戏暂无评论。</div>
+    </div>
+
+    <div class="section panel article-panel">
+      <h2 class="section-title">
+        <span>相关文章</span>
+        <span style="font-size:12px;color:#94a3b8;">点击文章进入正文页</span>
+      </h2>
+
+      <div class="article-list" v-if="articleList.length">
+        <div class="article-card" v-for="(item,index) in articleList" :key="articleKey(item,index)" @click="openArticle(item)">
+          <div class="article-cover"><img :src="formatImage(item.youxifengmian)" alt=""></div>
+          <div class="article-body">
+            <div class="article-title">{{ item.youximingcheng }}</div>
+            <div class="article-sub">作者 {{ item.nicheng || item.yonghuming || '匿名' }} · 发布 {{ item.fabushijian || '-' }}</div>
+            <div class="article-preview">{{ item.preview || '暂无摘要' }}</div>
+            <div class="article-stats">
+              <span>点赞 {{ item.thumbsupnum || 0 }}</span>
+              <span>评论 {{ item.commentnum || 0 }}</span>
+              <span>评分 {{ item.score || 0 }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="empty" v-else>该游戏暂时没有相关文章。</div>
+      <div class="pager" id="pager" v-if="articleTotal > articleLimit"></div>
+    </div>
+  </div>
+  <div class="shell" v-else>
+    <div class="panel">
+      <div class="empty">未找到该游戏详情。</div>
+    </div>
+  </div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script>
+var vue = new Vue({
+  el: '#app',
+  data: {
+    baseurl: '',
+    gameId: '',
+    gameName: '',
+    gameType: '',
+    selectedGame: null,
+    articleList: [],
+    articlePage: 1,
+    articleLimit: 8,
+    articleTotal: 0,
+    articleSort: 'fabushijian',
+    commentRefId: '',
+    myScore: 0,
+    gameStats: {
+      articleCount: 0,
+      commentCount: 0,
+      avgScore: 0,
+      scoreUserCount: 0,
+      thumbsupTotal: 0,
+      recentClickTotal: 0,
+      lastPublishTime: ''
+    },
+    comments: [],
+    replyTarget: null,
+    replyExpanded: {},
+    commentForm: { content: '', score: 0 },
+    replyForm: { content: '' }
+  },
+  methods: {
+    jump: function(url) { jump(url) },
+    safeId: function(value) {
+      if (value === null || value === undefined) return ''
+      return String(value)
+    },
+    getUserId: function() {
+      return Number(localStorage.getItem('userid') || 0)
+    },
+    isLoggedIn: function() {
+      return this.getUserId() > 0
+    },
+    getNickname: function() {
+      return localStorage.getItem('adminName') || ('用户' + this.getUserId())
+    },
+    formatImage: function(value, isAvatar) {
+      if (!value) return isAvatar ? '../../img/avator.png' : ''
+      var first = String(value).split(',')[0]
+      return first.indexOf('http') === 0 ? first : this.baseurl + first
+    },
+    formatDecimal: function(value) {
+      var n = Number(value || 0)
+      return isNaN(n) ? '0.0' : n.toFixed(1)
+    },
+    stripHtml: function(text) {
+      if (!text) return ''
+      return String(text).replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()
+    },
+    normalizeIntro: function(text) {
+      var s = this.stripHtml(text)
+      if (!s) return ''
+      // 清理来源文本中的 10 分制描述，避免和站内 5 分制混淆
+      s = s.replace(/参考评分\s*[:：]?\s*\d+(?:\.\d+)?\s*\/\s*10(?:分)?/gi, '')
+      s = s.replace(/评分\s*[:：]?\s*\d+(?:\.\d+)?\s*\/\s*10(?:分)?/gi, '')
+      s = s.replace(/(^|[\s，。;；])\d+(?:\.\d+)?\s*\/\s*10(?=[\s，。;；]|$)/g, ' ')
+      return s.replace(/\s+/g, ' ').trim()
+    },
+    articleKey: function(item, index) {
+      return this.safeId(item.id) + '_' + index
+    },
+    commentKey: function(item, index) {
+      return this.safeId(item.id) + '_' + this.safeId(item.refid) + '_' + index
+    },
+    replyKey: function(item, index) {
+      return this.safeId(item.id) + '_' + index
+    },
+    ensureLogin: function() {
+      if (!this.isLoggedIn()) {
+        layer.msg('请先登录')
+        return false
+      }
+      return true
+    },
+    uniqueByStableKey: function(list, keyBuilder) {
+      var seen = {}
+      var result = []
+      for (var i = 0; i < list.length; i++) {
+        var key = keyBuilder(list[i], i)
+        if (seen[key]) continue
+        seen[key] = true
+        result.push(list[i])
+      }
+      return result
+    },
+    resolveGame: function() {
+      if (this.gameId && /^\d+$/.test(String(this.gameId))) {
+        layui.http.request('youxiku/detail/' + this.gameId, 'get', {}, function(res) {
+          var game = res.data || null
+          if (game && game.id) {
+            vue.onGameResolved(game)
+            return
+          }
+          vue.resolveGameByName()
+        })
+        return
+      }
+      this.resolveGameByName()
+    },
+    resolveGameByName: function() {
+      if (!this.gameName) {
+        layer.msg('缺少游戏参数')
+        return
+      }
+      var params = {
+        page: 1,
+        limit: 1,
+        sort: 'id',
+        order: 'desc',
+        youximingcheng: this.gameName
+      }
+      if (this.gameType) params.youxileixing = this.gameType
+      layui.http.request('youxiku/list', 'get', params, function(res) {
+        var rows = (res.data && res.data.list) ? res.data.list : []
+        if (rows.length) {
+          vue.gameId = rows[0].id
+          vue.onGameResolved(rows[0])
+          return
+        }
+
+        var articleParams = {
+          page: 1,
+          limit: 1,
+          sort: 'id',
+          order: 'desc',
+          youximingcheng: vue.gameName
+        }
+        if (vue.gameType) articleParams.youxileixing = vue.gameType
+
+        layui.http.request('youxiwenzhang/list', 'get', articleParams, function(r2) {
+          var rs = (r2.data && r2.data.list) ? r2.data.list : []
+          if (!rs.length) {
+            layer.msg('未找到该游戏')
+            return
+          }
+          var a = rs[0]
+          vue.onGameResolved({
+            id: 'a_' + a.id,
+            youximingcheng: a.youximingcheng || '',
+            youxileixing: a.youxileixing || '',
+            pingtai: '',
+            changshang: a.faxingshang || '',
+            fengmian: a.youxifengmian || '',
+            jianjie: vue.normalizeIntro(a.youxigonglve || ''),
+            sourceUrl: a.laiyuanlianjie || ''
+          })
+        })
+      })
+    },
+    onGameResolved: function(game) {
+      this.selectedGame = game
+      this.gameName = game.youximingcheng || this.gameName
+      this.gameType = this.gameType || game.youxileixing || ''
+      this.loadGameStats()
+      this.loadArticles(1)
+      this.loadComments()
+    },
+    loadGameStats: function() {
+      if (!this.selectedGame) return
+      var params = { youximingcheng: this.selectedGame.youximingcheng }
+      if (this.gameType) params.youxileixing = this.gameType
+      layui.http.request('youxiwenzhang/gameSummary', 'get', params, function(res) {
+        var s = res.data || {}
+        vue.gameStats = {
+          articleCount: s.articleCount || 0,
+          commentCount: s.commentCount || 0,
+          avgScore: s.avgScore || 0,
+          scoreUserCount: s.scoreUserCount || 0,
+          thumbsupTotal: s.thumbsupTotal || 0,
+          recentClickTotal: s.recentClickTotal || 0,
+          lastPublishTime: s.lastPublishTime || ''
+        }
+      })
+    },
+    loadArticles: function(page) {
+      if (!this.selectedGame) return
+      this.articlePage = page || 1
+      var params = {
+        page: this.articlePage,
+        limit: this.articleLimit,
+        sort: this.articleSort,
+        order: 'desc',
+        youximingcheng: this.selectedGame.youximingcheng
+      }
+      if (this.gameType) params.youxileixing = this.gameType
+      layui.http.request('youxiwenzhang/feed', 'get', params, function(res) {
+        var data = res.data || {}
+        vue.articleList = vue.uniqueByStableKey(data.list || [], function(item, index) {
+          return vue.safeId(item.id) + '|' + index
+        })
+        vue.articleTotal = data.total || 0
+        vue.commentRefId = vue.articleList.length ? vue.safeId(vue.articleList[0].id) : ''
+        vue.renderPager()
+        vue.loadMyScore()
+      })
+    },
+    renderPager: function() {
+      if (this.articleTotal <= this.articleLimit) {
+        var pager = document.getElementById('pager')
+        if (pager) pager.innerHTML = ''
+        return
+      }
+      layui.laypage.render({
+        elem: 'pager',
+        count: this.articleTotal,
+        limit: this.articleLimit,
+        curr: this.articlePage,
+        layout: ['prev', 'page', 'next'],
+        jump: function(obj, first) {
+          if (!first) vue.loadArticles(obj.curr)
+        }
+      })
+    },
+    loadMyScore: function() {
+      this.myScore = 0
+      if (!this.isLoggedIn()) return
+      if (!this.commentRefId || !/^\d+$/.test(String(this.commentRefId))) return
+      layui.http.request('youxipf/list', 'get', {
+        userid: this.getUserId(),
+        gameid: this.commentRefId
+      }, function(res) {
+        var list = (res.data && res.data.list) ? res.data.list : []
+        if (list.length && list[0].score) {
+          vue.myScore = Number(list[0].score) || 0
+        }
+      })
+    },
+    submitGameScore: function() {
+      if (!this.ensureLogin()) return
+      if (!this.commentRefId || !/^\d+$/.test(String(this.commentRefId))) {
+        layer.msg('当前游戏没有可评分的文章')
+        return
+      }
+      if (this.myScore < 1 || this.myScore > 5) {
+        layer.msg('请先选择 1-5 星')
+        return
+      }
+      layui.http.requestJson('youxipf/save', 'post', {
+        userid: this.getUserId(),
+        gameid: String(this.commentRefId),
+        score: Number(this.myScore)
+      }, function() {
+        layer.msg('评分成功')
+        vue.loadArticles(vue.articlePage)
+        vue.loadGameStats()
+      })
+    },
+    openArticle: function(item) {
+      var id = encodeURIComponent(item.id || '')
+      var gameId = encodeURIComponent(this.selectedGame ? this.selectedGame.id || '' : '')
+      var gameName = encodeURIComponent(this.selectedGame ? this.selectedGame.youximingcheng || '' : '')
+      var gameType = encodeURIComponent(this.gameType || '')
+      this.jump('../youxiwenzhang/article.html?id=' + id + '&gameId=' + gameId + '&gameName=' + gameName + '&gameType=' + gameType)
+    },
+    openSource: function() {
+      if (!this.selectedGame || !this.selectedGame.sourceUrl) return
+      window.open(this.selectedGame.sourceUrl, '_blank')
+    },
+    loadComments: function() {
+      if (!this.selectedGame) return
+      var params = {
+        youximingcheng: this.selectedGame.youximingcheng,
+        replyLimit: 2
+      }
+      if (this.gameType) params.youxileixing = this.gameType
+      layui.http.request('discussyouxiwenzhang/threadByGame', 'get', params, function(res) {
+        vue.comments = vue.uniqueByStableKey(res.list || [], function(item, index) {
+          return vue.safeId(item.id) + '|' + vue.safeId(item.refid) + '|' + index
+        })
+      })
+    },
+    submitComment: function() {
+      if (!this.ensureLogin()) return
+      var content = (this.commentForm.content || '').trim()
+      if (!content) {
+        layer.msg('请输入评论内容')
+        return
+      }
+      if (!this.commentRefId || !/^\d+$/.test(String(this.commentRefId))) {
+        layer.msg('该游戏暂无文章，无法评论')
+        return
+      }
+      var payload = {
+        refid: String(this.commentRefId),
+        userid: this.getUserId(),
+        nickname: this.getNickname(),
+        content: content
+      }
+      if (this.commentForm.score > 0) {
+        payload.score = Number(this.commentForm.score)
+      }
+      layui.http.requestJson('discussyouxiwenzhang/save', 'post', payload, function() {
+        layer.msg('评论成功')
+        vue.commentForm.content = ''
+        vue.commentForm.score = 0
+        vue.loadArticles(vue.articlePage)
+        vue.loadGameStats()
+        vue.loadComments()
+      })
+    },
+    openReply: function(item) {
+      if (!this.ensureLogin()) return
+      this.replyTarget = item.id
+      this.replyForm.content = ''
+    },
+    cancelReply: function() {
+      this.replyTarget = null
+      this.replyForm.content = ''
+    },
+    submitReply: function(item) {
+      var content = (this.replyForm.content || '').trim()
+      if (!content) {
+        layer.msg('请输入回复内容')
+        return
+      }
+      layui.http.requestJson('discussyouxiwenzhang/save', 'post', {
+        refid: item.refid,
+        parentid: item.id,
+        userid: this.getUserId(),
+        nickname: this.getNickname(),
+        replyuserid: item.userid,
+        replynickname: item.nickname,
+        content: content
+      }, function() {
+        layer.msg('回复成功')
+        vue.replyForm.content = ''
+        vue.replyTarget = null
+        if (vue.replyExpanded[item.id]) {
+          vue.expandReplies(item)
+        } else {
+          vue.loadComments()
+        }
+      })
+    },
+    expandReplies: function(item) {
+      layui.http.request('discussyouxiwenzhang/replies/' + item.id, 'get', {}, function(res) {
+        item.replies = vue.uniqueByStableKey(res.list || [], function(reply, index) {
+          return vue.safeId(reply.id) + '|' + index
+        })
+        vue.$set(vue.replyExpanded, item.id, true)
+      })
+    },
+    collapseReplies: function(commentId) {
+      this.$set(this.replyExpanded, commentId, false)
+      this.loadComments()
+    }
+  }
+})
+
+layui.use(['http', 'laypage'], function() {
+  vue.baseurl = layui.http.baseurl
+  vue.gameId = vue.safeId(layui.http.getParam('gameId') || layui.http.getParam('id') || '')
+  vue.gameName = layui.http.getParam('gameName') || layui.http.getParam('youximingcheng') || ''
+  vue.gameType = layui.http.getParam('gameType') || ''
+  vue.resolveGame()
+})
+</script>
+</body>
+</html>
+
+

@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>热门榜单</title>
+  <link rel="stylesheet" href="../../layui/css/layui.css">
+  <link rel="stylesheet" href="../../css/common.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+  <style>
+    body { background:#f5f7fb; color:#1f2937; }
+    .shell { width:min(1120px, calc(100% - 32px)); margin:24px auto 40px; }
+    .hero { background:linear-gradient(135deg,#0f172a,#1e293b 55%,#2563eb); color:#fff; border-radius:20px; padding:26px; }
+    .hero h1 { margin:0 0 8px; font-size:30px; }
+    .hero p { margin:0; opacity:.9; }
+    .toolbar { margin-top:16px; background:#fff; border-radius:16px; padding:14px; display:flex; gap:10px; align-items:center; box-shadow:0 12px 30px rgba(15,23,42,.08); }
+    .toolbar .chip { padding:8px 14px; border-radius:999px; background:#edf2f7; cursor:pointer; }
+    .toolbar .chip.active { background:#111827; color:#fff; }
+    .toolbar button { margin-left:auto; border:0; border-radius:999px; padding:10px 14px; background:#2563eb; color:#fff; cursor:pointer; }
+    .list { margin-top:18px; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; }
+    .card { background:#fff; border-radius:18px; box-shadow:0 12px 28px rgba(15,23,42,.08); overflow:hidden; cursor:pointer; }
+    .cover { height:180px; background:#cbd5e1; }
+    .cover img { width:100%; height:100%; object-fit:cover; display:block; }
+    .body { padding:14px; }
+    .rank { font-weight:700; color:#f59e0b; margin-bottom:6px; }
+    .title { font-size:20px; font-weight:700; margin-bottom:8px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; font-size:12px; color:#475569; }
+    .meta span { padding:5px 8px; border-radius:999px; background:#f8fafc; }
+    .empty { margin-top:16px; text-align:center; background:#fff; border-radius:16px; padding:30px; color:#64748b; }
+  </style>
+</head>
+<body>
+<div id="app" class="shell">
+  <div class="hero">
+    <h1>热门榜单</h1>
+    <p>综合榜按评分、近期点击与评论热度实时计算，小编推荐榜由后台手动维护。</p>
+  </div>
+
+  <div class="toolbar">
+    <span class="chip" :class="{active:type==='1'}" @click="changeType('1')">综合热门</span>
+    <span class="chip" :class="{active:type==='2'}" @click="changeType('2')">小编推荐</span>
+    <button @click="refreshHot" v-if="type==='1'">刷新综合榜</button>
+  </div>
+
+  <div class="list" v-if="list.length">
+    <div class="card" v-for="item in list" :key="item.id" @click="openGameArticleList(item)">
+      <div class="cover"><img :src="formatImage(item.youxifengmian)" alt=""></div>
+      <div class="body">
+        <div class="rank">#{{ item.paiming }}</div>
+        <div class="title">{{ item.youximingcheng || ('游戏ID:' + item.youxiid) }}</div>
+        <div class="meta">
+          <span v-if="type==='1'">热度 {{ item.hotscore || 0 }}</span>
+          <span v-if="type==='1'">评分 {{ item.score || 0 }}</span>
+          <span v-if="type==='1'">点击 {{ item.recentclicknum || 0 }}</span>
+          <span v-if="type==='1'">评论 {{ item.commentnum || 0 }}</span>
+          <span v-if="type==='2'">{{ item.beizhu || '暂无推荐理由' }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div v-else class="empty">暂无榜单数据</div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script>
+var vue = new Vue({
+  el: '#app',
+  data: { baseurl: '', type: '1', list: [] },
+  methods: {
+    jump: function(url){ jump(url) },
+    openGameArticleList: function(item){
+      if (!item) return
+      var gameId = encodeURIComponent(item.youxiid || '')
+      var gameName = encodeURIComponent(item.youximingcheng || '')
+      var gameType = encodeURIComponent(item.youxileixing || '')
+      this.jump('../youxiwenzhang/detail.html?gameId=' + gameId + '&gameName=' + gameName + '&gameType=' + gameType)
+    },
+    formatImage: function(v){ if(!v) return ''; return v.indexOf('http')===0 ? v : this.baseurl + v },
+    changeType: function(t){ this.type=t; this.loadList() },
+    loadList: function(){
+      layui.http.request('remenbangdan/list','get',{leixing:this.type},function(res){ vue.list = res.list || [] })
+    },
+    refreshHot: function(){
+      layui.http.request('remenbangdan/updateHot','post',{},function(){
+        layer.msg('已刷新综合榜');
+        vue.loadList();
+      })
+    }
+  }
+})
+
+layui.use(['http'], function(){
+  vue.baseurl = layui.http.baseurl;
+  vue.loadList();
+})
+</script>
+</body>
+</html>

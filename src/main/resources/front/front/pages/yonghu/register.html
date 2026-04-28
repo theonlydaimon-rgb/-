@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+        <title>用户注册</title>
+		<link rel="stylesheet" type="text/css" href="../../layui/css/layui.css">
+	    <link rel="stylesheet" type="text/css" href="../../xznstatic/css/public.css"/>
+	    <link rel="stylesheet" type="text/css" href="../../xznstatic/css/login.css"/>
+	    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+			    <style type="text/css">
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', 'Microsoft YaHei', sans-serif;
+    overflow: hidden;
+}
+
+.register {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.18), transparent 26%),
+        radial-gradient(circle at 88% 18%, rgba(45, 212, 191, 0.16), transparent 24%),
+        linear-gradient(180deg, #050b19 0%, #0b1223 46%, #0f172a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.register::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 18% 78%, rgba(45, 212, 191, 0.14) 0%, transparent 52%),
+        radial-gradient(circle at 82% 20%, rgba(56, 189, 248, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 42% 38%, rgba(14, 165, 233, 0.1) 0%, transparent 42%);
+    animation: bgPulse 8s ease-in-out infinite;
+}
+
+@keyframes bgPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+.particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(0, 255, 204, 0.6);
+    border-radius: 50%;
+    animation: float 15s infinite;
+    box-shadow: 0 0 10px rgba(0, 255, 204, 0.8);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% {
+        transform: translateY(-100vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+.register form {
+    position: relative;
+    z-index: 10;
+    box-sizing: border-box;
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center !important;
+    padding: 50px 40px;
+    background: rgba(15, 15, 35, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 24px;
+    border: 1px solid rgba(0, 255, 204, 0.2);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.5),
+        0 0 60px rgba(0, 255, 204, 0.1),
+        inset 0 0 60px rgba(0, 255, 204, 0.05);
+    width: 400px;
+}
+
+.register .title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #00ffcc;
+    text-shadow: 0 0 20px rgba(0, 255, 204, 0.5);
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+}
+
+.register .form-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    position: relative;
+    width: 100%;
+}
+
+.register .form-label {
+    display: none;
+}
+
+.register .form-item input {
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 12px;
+    border: 2px solid rgba(0, 255, 204, 0.2);
+    background: rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.register .form-item input:focus {
+    border-color: #00ffcc;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.register .form-item input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.register .btn-submit {
+    display: block;
+    width: 100%;
+    height: 50px !important;
+    margin: 30px auto 15px;
+    background: linear-gradient(135deg, #00ffcc 0%, #00b8b0 100%);
+    color: #0f0c29;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0, 255, 204, 0.3);
+    text-transform: uppercase;
+}
+
+.register .btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(0, 255, 204, 0.5);
+}
+
+.register .btn-submit:active {
+    transform: translateY(0);
+}
+
+.register form p.txt {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.register form p.txt a {
+    color: #00ffcc;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.register form p.txt a:hover {
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.8);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ffcc;
+    border-radius: 4px;
+}
+			</style>
+	</head>
+	<body>
+				<div class="register" id="app" style="position:relative">
+			<div class="particles" id="particles"></div>
+			<form class="layui-form login-form">
+                <p class="title" v-if="true">用户注册</p>
+				<div class="form-item layui-form-text">
+                    <label v-if="false" class="form-label">用户名：</label>
+                    <input type="text" id="yonghuming" name="yonghuming" placeholder="请输入用户名" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item">
+                    <label v-if="false" class="form-label">密码：</label>
+                    <input type="password" name="mima" required lay-verify="required" placeholder="请输入密码" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item">
+                    <label v-if="false" class="form-label">确认密码：</label>
+                    <input type="password" name="mima2" required lay-verify="required" placeholder="请再次输入密码" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item layui-form-text">
+                    <label v-if="false" class="form-label">昵称：</label>
+                    <input type="text" id="nicheng" name="nicheng" placeholder="请输入昵称" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item layui-form-text">
+                    <label v-if="false" class="form-label">姓名：</label>
+                    <input type="text" id="xingming" name="xingming" placeholder="请输入姓名" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item layui-form-text">
+                    <label v-if="false" class="form-label">邮箱：</label>
+                    <input type="text" id="youxiang" name="youxiang" placeholder="请输入邮箱" autocomplete="off" class="layui-input">
+				</div>
+				<div class="form-item layui-form-text">
+                    <label v-if="false" class="form-label">手机：</label>
+                    <input type="text" id="shouji" name="shouji" placeholder="请输入手机" autocomplete="off" class="layui-input">
+				</div>
+                <button class="layui-btn layui-btn-fluid layui-btn-danger btn-submit" lay-submit lay-filter="register">注册</button>
+                <p class="txt"><a href="javascript:window.location.href='../login/login.html'">已有账号登录</a></p>
+			</form>
+		</div>
+
+		<script src="../../layui/layui.js"></script>
+		<script src="../../js/vue.js"></script>
+		<!-- 组件配置信息 -->
+		<script src="../../js/config.js"></script>
+		<!-- 扩展插件配置信息 -->
+		<script src="../../modules/config.js"></script>
+		<!-- 工具方法 -->
+		<script src="../../js/utils.js"></script>
+		<!-- 校验格式工具类 -->
+		<script src="../../js/validate.js"></script>
+				<script>
+				function createParticles() {
+					var container = document.getElementById('particles');
+					if (!container) return;
+					for (var i = 0; i < 30; i++) {
+						var particle = document.createElement('div');
+						particle.className = 'particle';
+						particle.style.left = Math.random() * 100 + '%';
+						particle.style.animationDelay = Math.random() * 15 + 's';
+						particle.style.animationDuration = (15 + Math.random() * 10) + 's';
+						container.appendChild(particle);
+					}
+				}
+
+				var vue = new Vue({
+				  el: '#app',
+				  data: {
+				  },
+				  created() {
+					createParticles();
+				  },
+				  methods: {
+				    
+				  },
+				});
+			
+			layui.use(['layer', 'element', 'carousel', 'form', 'http', 'jquery'], function() {
+				var layer = layui.layer;
+				var element = layui.element;
+				var carousel = layui.carousel;
+				var form = layui.form;
+				var http = layui.http;
+				var jquery = layui.jquery;
+
+                var tablename = http.getParam('tablename') || 'yonghu';
+
+								
+                // 注册
+				form.on('submit(register)', function(data) {
+					data = data.field;
+                    if(!data.yonghuming){
+                        layer.msg('用户名不能为空', {
+							time: 2000,
+							icon: 5
+						});
+                        return false
+                    }
+                    if(!data.mima){
+                        layer.msg('密码不能为空', {
+							time: 2000,
+							icon: 5
+						});
+                        return false
+                    }
+                    if(!data.nicheng){
+                        layer.msg('昵称不能为空', {
+							time: 2000,
+							icon: 5
+						});
+                        return false
+                    }
+                    if(!isEmail(data.youxiang)){
+                        layer.msg('邮箱格式不正确', {
+							time: 2000,
+							icon: 5
+						});
+                        return false
+                    }
+                    if(!isMobile(data.shouji)){
+                        layer.msg('手机号格式不正确', {
+							time: 2000,
+							icon: 5
+						});
+                        return false
+                    }
+
+                    if(data.mima!=data.mima2) {
+                        layer.msg('两次密码输入不一致', {
+                                time: 2000,
+                                icon: 5
+                        });
+                        return false
+                    }
+
+		    var url = tablename + '/register';
+                    http.requestJson(url, 'post', data, function(res) {
+                        layer.msg('注册成功', {
+							time: 2000,
+							icon: 6
+						},function(){
+                            // 路径访问设置
+							window.location.href = '../login/login.html';
+						});
+					});
+					return false
+				});
+			});
+		</script>
+	</body>
+</html>

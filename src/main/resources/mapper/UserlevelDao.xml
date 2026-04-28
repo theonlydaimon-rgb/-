@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.UserlevelDao">
+
+	<resultMap type="com.entity.UserlevelEntity" id="userlevelMap">
+		<result property="id" column="id"/>
+		<result property="addtime" column="addtime"/>
+		<result property="levelname" column="levelname"/>
+		<result property="minExp" column="min_exp"/>
+		<result property="maxExp" column="max_exp"/>
+		<result property="status" column="status"/>
+	</resultMap>
+
+</mapper>

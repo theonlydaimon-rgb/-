@@ -1,0 +1,630 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>个人中心</title>
+    <link rel="stylesheet" href="../../layui/css/layui.css">
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/common.css" />
+    <style>
+        :root {
+            --panel-bg: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.72));
+            --panel-border: rgba(148, 163, 184, 0.30);
+            --text-main: #e2e8f0;
+            --text-sub: #94a3b8;
+            --accent: #38bdf8;
+            --accent-2: #2dd4bf;
+            --danger: #ef4444;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body.profile-page {
+            margin: 0;
+            color: var(--text-main);
+            background:
+                radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.18), transparent 26%),
+                radial-gradient(circle at 88% 18%, rgba(45, 212, 191, 0.16), transparent 24%),
+                linear-gradient(180deg, #050b19 0%, #0b1223 46%, #0f172a 100%);
+        }
+
+        .profile-shell {
+            width: min(1180px, calc(100% - 28px));
+            margin: 18px auto 30px;
+        }
+
+        .hero-banner {
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid var(--panel-border);
+            box-shadow: 0 16px 40px rgba(2, 8, 23, 0.36);
+        }
+
+        #swiper {
+            border-radius: 18px;
+        }
+
+        #swiper .layui-carousel-ind ul {
+            background: rgba(2, 8, 23, 0.45);
+            border-radius: 999px;
+            padding: 4px 9px;
+        }
+
+        #swiper .layui-carousel-ind li {
+            width: 14px;
+            height: 6px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.62);
+        }
+
+        #swiper .layui-carousel-ind li.layui-this {
+            width: 22px;
+            background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        }
+
+        .profile-header {
+            margin-top: 14px;
+            border-radius: 18px;
+            border: 1px solid var(--panel-border);
+            background: var(--panel-bg);
+            box-shadow: 0 14px 34px rgba(2, 8, 23, 0.34);
+            padding: 20px;
+        }
+
+        .profile-header h1 {
+            margin: 0;
+            font-size: 30px;
+            line-height: 1.2;
+            letter-spacing: 0.6px;
+        }
+
+        .profile-header p {
+            margin: 8px 0 0;
+            color: var(--text-sub);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .profile-layout {
+            margin-top: 14px;
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 14px;
+        }
+
+        .profile-menu {
+            border-radius: 16px;
+            border: 1px solid var(--panel-border);
+            background: var(--panel-bg);
+            box-shadow: 0 12px 30px rgba(2, 8, 23, 0.32);
+            padding: 12px;
+            align-self: start;
+            position: sticky;
+            top: 12px;
+        }
+
+        .profile-menu .layui-nav {
+            background: transparent;
+        }
+
+        .profile-menu .layui-nav-tree {
+            width: 100%;
+        }
+
+        .profile-menu .layui-nav-tree .layui-nav-item {
+            margin-bottom: 8px;
+            line-height: 1;
+        }
+
+        .profile-menu .layui-nav-tree .layui-nav-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .profile-menu .layui-nav-tree .layui-nav-item a {
+            height: 42px;
+            line-height: 42px;
+            border-radius: 11px;
+            text-align: center;
+            font-size: 14px;
+            color: #cbd5e1;
+            background: rgba(2, 6, 23, 0.42);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            transition: all .16s ease;
+        }
+
+        .profile-menu .layui-nav-tree .layui-nav-item a:hover,
+        .profile-menu .layui-nav-tree .layui-nav-item.layui-this a {
+            color: #031321;
+            border-color: transparent;
+            background: linear-gradient(90deg, var(--accent), var(--accent-2));
+            box-shadow: 0 8px 18px rgba(45, 212, 191, 0.28);
+        }
+
+        .profile-menu .layui-nav-tree .layui-nav-bar {
+            display: none;
+        }
+
+        .profile-content {
+            border-radius: 16px;
+            border: 1px solid var(--panel-border);
+            background: var(--panel-bg);
+            box-shadow: 0 12px 30px rgba(2, 8, 23, 0.32);
+            padding: 20px;
+        }
+
+        .profile-form .layui-form-item {
+            margin-bottom: 12px;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            background: rgba(2, 6, 23, 0.38);
+            display: flex;
+            align-items: center;
+        }
+
+        .profile-form .layui-form-label {
+            width: 110px;
+            padding: 0 12px 0 0;
+            line-height: 40px;
+            color: #cbd5e1;
+            font-size: 14px;
+            text-align: right;
+        }
+
+        .profile-form .layui-input-block {
+            margin-left: 0;
+            flex: 1;
+        }
+
+        .profile-form .layui-input,
+        .profile-form .layui-select-title input {
+            height: 40px;
+            line-height: 40px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.40);
+            background: rgba(15, 23, 42, 0.66);
+            color: #e2e8f0;
+        }
+
+        .profile-form .layui-input::placeholder {
+            color: #94a3b8;
+        }
+
+        .profile-form .layui-form-select dl {
+            border: 1px solid rgba(148, 163, 184, 0.42);
+            background: rgba(15, 23, 42, 0.95);
+        }
+
+        .profile-form .layui-form-select dl dd {
+            color: #e2e8f0;
+        }
+
+        .profile-form .layui-form-select dl dd:hover {
+            background: rgba(56, 189, 248, 0.16);
+        }
+
+        .profile-form .avatar-preview {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .profile-form .avatar-preview img {
+            width: 92px;
+            height: 92px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(148, 163, 184, 0.52);
+            box-shadow: 0 8px 20px rgba(2, 8, 23, 0.36);
+            background: rgba(15, 23, 42, 0.8);
+        }
+
+        .profile-form .avatar-preview .hint {
+            margin: 0;
+            font-size: 12px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+
+        .profile-form .actions {
+            margin-top: 16px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .profile-form .actions .layui-btn {
+            height: 42px;
+            line-height: 42px;
+            border-radius: 999px;
+            padding: 0 20px;
+            border: 0;
+            font-size: 14px;
+        }
+
+        .profile-form .btn-primary {
+            color: #031321;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        }
+
+        .profile-form .btn-ghost {
+            color: #e2e8f0;
+            border: 1px solid rgba(148, 163, 184, 0.48) !important;
+            background: rgba(15, 23, 42, 0.66);
+        }
+
+        .profile-form .btn-danger {
+            color: #fff;
+            border: 1px solid rgba(248, 113, 113, 0.5) !important;
+            background: rgba(239, 68, 68, 0.2);
+        }
+
+        @media (max-width: 960px) {
+            .profile-shell {
+                width: calc(100% - 16px);
+                margin-top: 10px;
+            }
+
+            .profile-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-menu {
+                position: static;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .profile-header h1 {
+                font-size: 24px;
+            }
+
+            .profile-form .layui-form-item {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 8px;
+            }
+
+            .profile-form .layui-form-label {
+                width: 100%;
+                text-align: left;
+                line-height: 1.4;
+                padding: 0;
+            }
+
+            .profile-form .avatar-preview {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body class="profile-page">
+<div id="app" class="profile-shell">
+    <section class="hero-banner">
+        <div class="layui-carousel" id="swiper">
+            <div carousel-item id="swiper-item">
+                <div v-for="(item,index) in swiperList" :key="index">
+                    <img style="width:100%;height:100%;object-fit:cover;" :src="item.img" alt="banner" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <header class="profile-header">
+        <h1>USER / CENTER</h1>
+        <p>管理头像、昵称和联系方式，保持资料完整，方便在社区中被其他玩家识别。</p>
+    </header>
+
+    <div class="profile-layout">
+        <aside class="profile-menu">
+            <ul class="layui-nav layui-nav-tree">
+                <li v-for="(item,index) in centerMenu" :key="index" class="layui-nav-item" :class="isActiveMenu(item, index) ? 'layui-this' : ''">
+                    <a :href="'javascript:jump(\''+item.url+'\')'">{{item.name}}</a>
+                </li>
+            </ul>
+        </aside>
+
+        <section class="profile-content">
+            <form class="layui-form profile-form" lay-filter="myForm">
+                <input type="hidden" name="id" id="id" />
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">用户名</label>
+                    <div class="layui-input-block">
+                        <input type="text" readonly="readonly" name="yonghuming" id="yonghuming" placeholder="用户名" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">密码</label>
+                    <div class="layui-input-block">
+                        <input type="password" name="mima" id="mima" placeholder="密码" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">昵称</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="nicheng" id="nicheng" placeholder="昵称" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">姓名</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="xingming" id="xingming" placeholder="姓名" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">性别</label>
+                    <div class="layui-input-block">
+                        <select name="xingbie" id="xingbie">
+                            <option value="">请选择</option>
+                            <option v-for="(item,index) in xingbie" :key="index" :value="item">{{item}}</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">头像</label>
+                    <div class="layui-input-block avatar-preview">
+                        <img id="touxiangImg" src="../../img/avator.png" alt="头像" />
+                        <p class="hint">建议上传清晰的正方形图片。<br>图片将显示在帖子和评论中。</p>
+                        <input type="hidden" id="touxiang" name="touxiang" />
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">上传头像</label>
+                    <div class="layui-input-block">
+                        <button type="button" class="layui-btn btn-primary" id="touxiangUpload">
+                            <i class="layui-icon">&#xe67c;</i> 上传图片
+                        </button>
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">邮箱</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="youxiang" id="youxiang" placeholder="邮箱" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="layui-form-item">
+                    <label class="layui-form-label">手机</label>
+                    <div class="layui-input-block">
+                        <input type="text" name="shouji" id="shouji" placeholder="手机" autocomplete="off" class="layui-input">
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="layui-btn btn-primary" lay-submit lay-filter="*">更新信息</button>
+                    <button type="button" @click.prevent="logout" class="layui-btn btn-ghost">退出登录</button>
+                </div>
+            </form>
+        </section>
+    </div>
+</div>
+
+<script src="../../layui/layui.js"></script>
+<script src="../../js/vue.js"></script>
+<script src="../../js/config.js"></script>
+<script src="../../modules/config.js"></script>
+<script src="../../js/utils.js"></script>
+<script src="../../js/validate.js"></script>
+
+<script>
+    var vue = new Vue({
+        el: '#app',
+        data: {
+            swiperList: [{ img: '../../img/banner.jpg' }],
+            xingbie: [],
+            centerMenu: centerMenu,
+            baseurl: ''
+        },
+        updated: function() {
+            if (window.layui && layui.form) {
+                layui.form.render(null, 'myForm');
+            }
+        },
+        methods: {
+            jump: function(url) {
+                jump(url);
+            },
+            isActiveMenu: function(item, index) {
+                if (!item || !item.url) {
+                    return index === 0;
+                }
+                var iframeUrl = (localStorage.getItem('iframeUrl') || '').toString();
+                if (iframeUrl && iframeUrl.indexOf(item.url) > -1) {
+                    return true;
+                }
+                return index === 0;
+            },
+            logout: function() {
+                localStorage.removeItem('Token');
+                localStorage.removeItem('role');
+                localStorage.removeItem('sessionTable');
+                localStorage.removeItem('adminName');
+                localStorage.removeItem('userid');
+                localStorage.removeItem('vip');
+                localStorage.removeItem('userTable');
+                localStorage.removeItem('iframeUrl');
+                window.parent.location.href = '../login/login.html';
+            }
+        }
+    });
+
+    layui.use(['layer', 'element', 'carousel', 'http', 'jquery', 'form', 'upload', 'laydate'], function() {
+        var layer = layui.layer;
+        var element = layui.element;
+        var carousel = layui.carousel;
+        var http = layui.http;
+        var jquery = layui.jquery;
+        var form = layui.form;
+        var upload = layui.upload;
+
+        vue.baseurl = http.baseurl;
+        vue.xingbie = '男,女'.split(',');
+
+        function renderSwiper() {
+            vue.$nextTick(function() {
+                carousel.render({
+                    elem: '#swiper',
+                    width: '100%',
+                    height: '250px',
+                    arrow: 'hover',
+                    anim: 'fade',
+                    autoplay: true,
+                    interval: 3000,
+                    indicator: 'inside'
+                });
+            });
+        }
+
+        http.request('config/list', 'get', {
+            page: 1,
+            limit: 8
+        }, function(res) {
+            var list = [];
+            var dataList = (res && res.data && res.data.list) ? res.data.list : [];
+            for (var i = 0; i < dataList.length; i++) {
+                var item = dataList[i];
+                if (!item || !item.value) {
+                    continue;
+                }
+                if (item.name && item.name.indexOf('picture') === -1) {
+                    continue;
+                }
+                list.push({
+                    img: http.baseurl + item.value
+                });
+            }
+            if (list.length) {
+                vue.swiperList = list;
+            }
+            renderSwiper();
+        });
+
+        upload.render({
+            elem: '#touxiangUpload',
+            url: http.baseurl + 'file/upload',
+            headers: {
+                Token: localStorage.getItem('Token')
+            },
+            accept: 'images',
+            before: function() {
+                layer.load(1, {
+                    shade: [0.1, '#fff']
+                });
+            },
+            done: function(res) {
+                layer.closeAll();
+                if (res.code === 0) {
+                    layer.msg('上传成功', {
+                        time: 2000,
+                        icon: 6
+                    });
+                    var url = 'upload/' + res.file;
+                    jquery('#touxiang').val(url);
+                    jquery('#touxiangImg').attr('src', http.baseurl + url);
+                } else {
+                    layer.msg(res.msg, {
+                        time: 2000,
+                        icon: 5
+                    });
+                }
+            },
+            error: function() {
+                layer.closeAll();
+                layer.msg('请求接口异常', {
+                    time: 2000,
+                    icon: 5
+                });
+            }
+        });
+
+        var table = localStorage.getItem('userTable');
+        if (!table) {
+            layer.msg('请先登录', {
+                time: 2000,
+                icon: 5
+            }, function() {
+                window.parent.location.href = '../login/login.html';
+            });
+            return;
+        }
+
+        http.request(table + '/session', 'get', {}, function(data) {
+            if (!data || !data.data) {
+                return;
+            }
+            form.val('myForm', data.data);
+            if (data.data.touxiang) {
+                jquery('#touxiangImg').attr('src', http.baseurl + data.data.touxiang);
+            }
+        });
+
+        form.on('submit(*)', function(data) {
+            data = data.field;
+
+            if (!data.yonghuming) {
+                layer.msg('用户名不能为空', {
+                    time: 2000,
+                    icon: 5
+                });
+                return false;
+            }
+            if (!data.mima) {
+                layer.msg('密码不能为空', {
+                    time: 2000,
+                    icon: 5
+                });
+                return false;
+            }
+            if (!data.nicheng) {
+                layer.msg('昵称不能为空', {
+                    time: 2000,
+                    icon: 5
+                });
+                return false;
+            }
+            if (!isEmail(data.youxiang)) {
+                layer.msg('邮箱格式不正确', {
+                    time: 2000,
+                    icon: 5
+                });
+                return false;
+            }
+            if (!isMobile(data.shouji)) {
+                layer.msg('手机格式不正确', {
+                    time: 2000,
+                    icon: 5
+                });
+                return false;
+            }
+
+            http.requestJson(table + '/update', 'post', data, function() {
+                layer.msg('修改成功', {
+                    time: 2000,
+                    icon: 6
+                }, function() {
+                    window.location.reload();
+                });
+            });
+            return false;
+        });
+
+        element.render('nav');
+    });
+</script>
+</body>
+</html>

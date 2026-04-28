@@ -1,0 +1,136 @@
+﻿[2026-04-23 19:13:39] [INFO] START cn content sync, baseUrl=http://localhost:8080/springboot49c2c, dryRun=True, newsFilterMode=balanced
+[2026-04-23 19:13:39] [OK] backend reachable
+[2026-04-23 19:13:39] [OK] admin login ok: abo
+[2026-04-23 19:13:39] [OK] game type initialized
+[2026-04-23 19:13:39] [INFO] game type loaded: 22
+[2026-04-23 19:13:43] [INFO] loaded existing data: games=899, articleSource=1349, newsTitle=22, newsSource=22
+[2026-04-23 19:13:43] [INFO] game keyword loaded: 2070
+[2026-04-23 19:13:43] [INFO] bangumi summary: seen=0, skippedNoName=0, keptNonCnName=0
+[2026-04-23 19:13:43] [INFO] type corrected summary: game=0, article=0
+[2026-04-23 19:13:44] [INFO] article type sync by name summary: updated=0, failed=0
+[2026-04-23 19:13:44] [INFO] guide game pool prepared: 899, game keyword now: 2070
+[2026-04-23 19:13:44] [INFO] guide fill start: min=0, max=0, searchPagesPerGame=1
+[2026-04-23 19:13:44] [INFO] news list parsed: https://www.gamersky.com/news/, added=30
+[2026-04-23 19:13:45] [INFO] news list parsed: https://www.gamersky.com/ent/, added=30
+[2026-04-23 19:13:45] [INFO] news parsed: 《我是传奇2》导演敲定 威尔·史密斯也宣布回归！ => cover=1, contentLen=1630, textLen=839, imgCount=1
+[2026-04-23 19:13:45] [OK] news inserted: 《我是传奇2》导演敲定 威尔·史密斯也宣布回归！
+[2026-04-23 19:13:45] [INFO] news parsed: 爆了！知名3A之父称游戏社区烂完 已彻底退出 => cover=1, contentLen=2476, textLen=794, imgCount=3
+[2026-04-23 19:13:45] [OK] news inserted: 爆了！知名3A之父称游戏社区烂完 已彻底退出
+[2026-04-23 19:13:45] [INFO] news parsed: 中国最大五座SUV！岚图泰山X8开启预售：30.29万起 => cover=1, contentLen=2961, textLen=615, imgCount=6
+[2026-04-23 19:13:45] [INFO] news skipped(not game related): 中国最大五座SUV！岚图泰山X8开启预售：30.29万起
+[2026-04-23 19:13:46] [INFO] news parsed: 一群年轻的老二次元，正在做一款你没见过的二游 => cover=1, contentLen=7274, textLen=3322, imgCount=12
+[2026-04-23 19:13:46] [INFO] news skipped(not game related): 一群年轻的老二次元，正在做一款你没见过的二游
+[2026-04-23 19:13:46] [INFO] news parsed: 《GTA6》真能准时？舅舅党曝：没有跳票的迹象！ => cover=1, contentLen=1920, textLen=457, imgCount=3
+[2026-04-23 19:13:46] [OK] news inserted: 《GTA6》真能准时？舅舅党曝：没有跳票的迹象！
+[2026-04-23 19:13:46] [INFO] news parsed: 《桌面副本物语：放置好时光》现已推出全新免费DLC：极品神装+专属技能！ => cover=1, contentLen=3321, textLen=1025, imgCount=6
+[2026-04-23 19:13:46] [OK] news inserted: 《桌面副本物语：放置好时光》现已推出全新免费DLC：极品神装+专属技能！
+[2026-04-23 19:13:47] [INFO] news parsed: "瑜伽裤面包"走红 号称"万物皆可夹"的恰巴塔面包 => cover=1, contentLen=1198, textLen=216, imgCount=2
+[2026-04-23 19:13:47] [INFO] news skipped(not game related): "瑜伽裤面包"走红 号称"万物皆可夹"的恰巴塔面包
+[2026-04-23 19:13:47] [INFO] news parsed: 一锤八十，中世纪锻造神器！细节拉满《大锻造师》正式发售 => cover=1, contentLen=3733, textLen=1265, imgCount=4
+[2026-04-23 19:13:47] [OK] news inserted: 一锤八十，中世纪锻造神器！细节拉满《大锻造师》正式发售
+[2026-04-23 19:13:47] [INFO] news parsed: 索尼PS5最新独占大作《沙罗周期》预购销量惨淡！日服还不如科乐美 => cover=1, contentLen=2019, textLen=251, imgCount=4
+[2026-04-23 19:13:47] [OK] news inserted: 索尼PS5最新独占大作《沙罗周期》预购销量惨淡！日服还不如科乐美
+[2026-04-23 19:13:47] [INFO] news parsed: 这个好评如潮的推理游戏系列，又要玩点新花样 => cover=1, contentLen=4513, textLen=1674, imgCount=7
+[2026-04-23 19:13:47] [OK] news inserted: 这个好评如潮的推理游戏系列，又要玩点新花样
+[2026-04-23 19:13:47] [INFO] news parsed: 美国女子28年不剪指甲总长超13米 承载对女儿的思念 => cover=1, contentLen=1672, textLen=951, imgCount=1
+[2026-04-23 19:13:47] [INFO] news skipped(not game related): 美国女子28年不剪指甲总长超13米 承载对女儿的思念
+[2026-04-23 19:13:47] [INFO] news parsed: 《红色沙漠》更新严重Bug！稀有坐骑全消失只剩马 => cover=1, contentLen=2640, textLen=530, imgCount=5
+[2026-04-23 19:13:47] [OK] news inserted: 《红色沙漠》更新严重Bug！稀有坐骑全消失只剩马
+[2026-04-23 19:13:48] [INFO] news parsed: kun哥重磅爆料！《刺客信条4：黑旗 记忆重置》实体版价格曝光 => cover=1, contentLen=2053, textLen=294, imgCount=4
+[2026-04-23 19:13:48] [OK] news inserted: kun哥重磅爆料！《刺客信条4：黑旗 记忆重置》实体版价格曝光
+[2026-04-23 19:13:48] [INFO] news parsed: 三吉彩花惊晒后背巨型纹身！中国刺青师操刀 => cover=1, contentLen=2428, textLen=724, imgCount=4
+[2026-04-23 19:13:48] [INFO] news skipped(not game related): 三吉彩花惊晒后背巨型纹身！中国刺青师操刀
+[2026-04-23 19:13:48] [INFO] news parsed: 《黎明行者之血》定档直播来袭 终极情报解禁 => cover=1, contentLen=5776, textLen=764, imgCount=13
+[2026-04-23 19:13:48] [OK] news inserted: 《黎明行者之血》定档直播来袭 终极情报解禁
+[2026-04-23 19:13:49] [INFO] news parsed: 《代号三国：龙起》甄宓角色曲《爱与谋》 甄宓为谁吟爱恨痴缠！ => cover=1, contentLen=6844, textLen=285, imgCount=18
+[2026-04-23 19:13:49] [OK] news inserted: 《代号三国：龙起》甄宓角色曲《爱与谋》 甄宓为谁吟爱恨痴缠！
+[2026-04-23 19:13:49] [INFO] news parsed: IGN9分神作再进化！NS2独占作品《宝可梦Pokopia》迎来重磅内容更新 => cover=1, contentLen=2602, textLen=710, imgCount=4
+[2026-04-23 19:13:49] [OK] news inserted: IGN9分神作再进化！NS2独占作品《宝可梦Pokopia》迎来重磅内容更新
+[2026-04-23 19:13:49] [INFO] news parsed: 凯莉·里帕公开指责妮基·格拉泽在直播中不小心走光 => cover=1, contentLen=2371, textLen=309, imgCount=5
+[2026-04-23 19:13:49] [INFO] news skipped(not game related): 凯莉·里帕公开指责妮基·格拉泽在直播中不小心走光
+[2026-04-23 19:13:49] [INFO] news parsed: 最低难度被打到抱头鼠窜，但我却仍想给这款游戏打好评 => cover=1, contentLen=25, textLen=18, imgCount=0
+[2026-04-23 19:13:49] [OK] news inserted: 最低难度被打到抱头鼠窜，但我却仍想给这款游戏打好评
+[2026-04-23 19:13:50] [INFO] news parsed: 她让士官长摘下头盔！微软高层震动：资深制作人离职 => cover=1, contentLen=2269, textLen=458, imgCount=4
+[2026-04-23 19:13:50] [INFO] news skipped(not game related): 她让士官长摘下头盔！微软高层震动：资深制作人离职
+[2026-04-23 19:13:50] [INFO] news parsed: 国产麻将游戏《雀姬》新角色：唐娜·特朗佩！“让麻将再次伟大” => cover=1, contentLen=1971, textLen=267, imgCount=4
+[2026-04-23 19:13:50] [OK] news inserted: 国产麻将游戏《雀姬》新角色：唐娜·特朗佩！“让麻将再次伟大”
+[2026-04-23 19:13:50] [INFO] news parsed: 索尼PS5最新第一方独占大作新片!预载开启 83GB => cover=1, contentLen=2741, textLen=332, imgCount=5
+[2026-04-23 19:13:50] [OK] news inserted: 索尼PS5最新第一方独占大作新片!预载开启 83GB
+[2026-04-23 19:13:51] [INFO] news parsed: 姜文代言猛攻节？《三角洲行动》要的就是不被定义！ => cover=1, contentLen=6439, textLen=2404, imgCount=12
+[2026-04-23 19:13:51] [OK] news inserted: 姜文代言猛攻节？《三角洲行动》要的就是不被定义！
+[2026-04-23 19:13:51] [INFO] news parsed: 悉尼妹《亢奋》第三季露骨戏惹争议！粉丝直呼"太过了" 本人回应来了 => cover=1, contentLen=2196, textLen=805, imgCount=3
+[2026-04-23 19:13:51] [OK] news inserted: 悉尼妹《亢奋》第三季露骨戏惹争议！粉丝直呼"太过了" 本人回应来了
+[2026-04-23 19:13:51] [INFO] news parsed: PS第一方《地平线》新作实机曝光！画风突变索尼豪赌 => cover=1, contentLen=3132, textLen=698, imgCount=5
+[2026-04-23 19:13:51] [OK] news inserted: PS第一方《地平线》新作实机曝光！画风突变索尼豪赌
+[2026-04-23 19:13:52] [INFO] news parsed: 2026年艺考结果已公布 脸有观众缘么？ => cover=1, contentLen=1790, textLen=438, imgCount=3
+[2026-04-23 19:13:52] [INFO] news skipped(not game related): 2026年艺考结果已公布 脸有观众缘么？
+[2026-04-23 19:13:52] [INFO] news parsed: 中国僧人玩CS2修行走红！电脑价值4万 用RTX4090 => cover=1, contentLen=3002, textLen=566, imgCount=6
+[2026-04-23 19:13:52] [INFO] news skipped(not game related): 中国僧人玩CS2修行走红！电脑价值4万 用RTX4090
+[2026-04-23 19:13:52] [INFO] news parsed: 苹果库克离任前复盘！承认一次重大错误 产品成灾难 => cover=1, contentLen=2198, textLen=587, imgCount=3
+[2026-04-23 19:13:52] [INFO] news skipped(not game related): 苹果库克离任前复盘！承认一次重大错误 产品成灾难
+[2026-04-23 19:13:52] [INFO] news parsed: 内衣背心微露 《生化危机9》格蕾丝COS => cover=1, contentLen=3555, textLen=119, imgCount=10
+[2026-04-23 19:13:52] [OK] news inserted: 内衣背心微露 《生化危机9》格蕾丝COS
+[2026-04-23 19:13:53] [INFO] news parsed: 卡普空新作画面引争议：跟老黄勾结卖显卡？ => cover=1, contentLen=2490, textLen=591, imgCount=4
+[2026-04-23 19:13:53] [INFO] news skipped(not game related): 卡普空新作画面引争议：跟老黄勾结卖显卡？
+[2026-04-23 19:13:53] [INFO] news parsed: 44度高温！印度新德里向学校下达喝水令 => cover=1, contentLen=1679, textLen=370, imgCount=3
+[2026-04-23 19:13:53] [INFO] news skipped(not game related): 44度高温！印度新德里向学校下达喝水令
+[2026-04-23 19:13:53] [INFO] news parsed: 李小冉双臂写满小抄 曾自嘲自己50岁记不住歌词 => cover=1, contentLen=1589, textLen=294, imgCount=3
+[2026-04-23 19:13:53] [INFO] news skipped(not game related): 李小冉双臂写满小抄 曾自嘲自己50岁记不住歌词
+[2026-04-23 19:13:53] [INFO] news parsed: 98年女大学生做保洁爸妈认为扫大街 质疑学历什么用 => cover=1, contentLen=1410, textLen=403, imgCount=2
+[2026-04-23 19:13:53] [INFO] news skipped(not game related): 98年女大学生做保洁爸妈认为扫大街 质疑学历什么用
+[2026-04-23 19:13:53] [INFO] news parsed: “虞书欣戛纳生图”登上热搜 戛纳官方迅速辟谣 => cover=1, contentLen=4356, textLen=383, imgCount=11
+[2026-04-23 19:13:53] [INFO] news skipped(not game related): “虞书欣戛纳生图”登上热搜 戛纳官方迅速辟谣
+[2026-04-23 19:13:54] [INFO] news parsed: 朱之文回应翻红：是网友太优秀喜欢普通的我 => cover=1, contentLen=1610, textLen=307, imgCount=3
+[2026-04-23 19:13:54] [INFO] news skipped(not game related): 朱之文回应翻红：是网友太优秀喜欢普通的我
+[2026-04-23 19:13:54] [INFO] news parsed: 查理兹塞隆自述家庭惨剧：我妈妈为救我杀了爸爸 => cover=1, contentLen=2380, textLen=1300, imgCount=2
+[2026-04-23 19:13:54] [INFO] news skipped(not game related): 查理兹塞隆自述家庭惨剧：我妈妈为救我杀了爸爸
+[2026-04-23 19:13:54] [INFO] news parsed: 华晨宇直播道歉！超级自责直接哭了 演唱会延期 => cover=1, contentLen=1034, textLen=339, imgCount=1
+[2026-04-23 19:13:54] [INFO] news skipped(not game related): 华晨宇直播道歉！超级自责直接哭了 演唱会延期
+[2026-04-23 19:13:54] [INFO] news parsed: 陈妍希告了陈晓粉丝 并申请强制执行：造谣辱骂长达十年 => cover=1, contentLen=2624, textLen=902, imgCount=4
+[2026-04-23 19:13:54] [INFO] news skipped(not game related): 陈妍希告了陈晓粉丝 并申请强制执行：造谣辱骂长达十年
+[2026-04-23 19:13:54] [INFO] news parsed: 千万网红蓝战非复出带货：曾年入9位数 如今蹲直播间卖枸杞汁 => cover=1, contentLen=1447, textLen=413, imgCount=2
+[2026-04-23 19:13:54] [INFO] news skipped(not game related): 千万网红蓝战非复出带货：曾年入9位数 如今蹲直播间卖枸杞汁
+[2026-04-23 19:13:55] [INFO] news parsed: 健身佬对药娘如同新兵蛋子 连裤袜一定要有中锋的囧图 => cover=1, contentLen=2667, textLen=59, imgCount=3
+[2026-04-23 19:13:55] [INFO] news skipped(not game related): 健身佬对药娘如同新兵蛋子 连裤袜一定要有中锋的囧图
+[2026-04-23 19:13:55] [INFO] news parsed: 67岁六小龄童公开表演耍金箍棒 美猴王风采不减当年 => cover=1, contentLen=2793, textLen=515, imgCount=6
+[2026-04-23 19:13:55] [INFO] news skipped(not game related): 67岁六小龄童公开表演耍金箍棒 美猴王风采不减当年
+[2026-04-23 19:13:55] [INFO] news parsed: 卤鹅哥宣布“追随”甲亢哥！向世界传播荣昌美食 => cover=1, contentLen=1408, textLen=402, imgCount=2
+[2026-04-23 19:13:55] [INFO] news skipped(not game related): 卤鹅哥宣布“追随”甲亢哥！向世界传播荣昌美食
+[2026-04-23 19:13:55] [INFO] news parsed: 美食博主做出"玻璃炸鸡" 网友:艺术还是邪术？ => cover=1, contentLen=1893, textLen=527, imgCount=3
+[2026-04-23 19:13:55] [OK] news repaired: id=2047196574467121153, title=美食博主做出"玻璃炸鸡" 网友:艺术还是邪术？
+[2026-04-23 19:13:55] [INFO] news parsed: 直男演同志而出名的杰克·怀特霍尔 婚礼"裤裆开裂" => cover=1, contentLen=2497, textLen=807, imgCount=4
+[2026-04-23 19:13:55] [INFO] news skipped(not game related): 直男演同志而出名的杰克·怀特霍尔 婚礼"裤裆开裂"
+[2026-04-23 19:13:56] [INFO] news parsed: 韩国战机空中相撞原因公布！飞行员掏出手机拍照 => cover=1, contentLen=1764, textLen=756, imgCount=1
+[2026-04-23 19:13:56] [INFO] news skipped(not game related): 韩国战机空中相撞原因公布！飞行员掏出手机拍照
+[2026-04-23 19:13:56] [INFO] news parsed: 美国惊现疑似三角形神秘飞船！诡异光线划破夜空 => cover=1, contentLen=1590, textLen=390, imgCount=3
+[2026-04-23 19:13:56] [INFO] news skipped(not game related): 美国惊现疑似三角形神秘飞船！诡异光线划破夜空
+[2026-04-23 19:13:56] [INFO] news parsed: 3.6米巨鳄闯进津巴布韦餐厅赖着不走 上演“硬核蹭饭”惊险场面 => cover=1, contentLen=2132, textLen=775, imgCount=3
+[2026-04-23 19:13:56] [INFO] news skipped(not game related): 3.6米巨鳄闯进津巴布韦餐厅赖着不走 上演“硬核蹭饭”惊险场面
+[2026-04-23 19:13:56] [INFO] news parsed: 夜店神器！夜光渔网袜火了：直男绝对顶不住 => cover=1, contentLen=2771, textLen=215, imgCount=4
+[2026-04-23 19:13:56] [INFO] news skipped(not game related): 夜店神器！夜光渔网袜火了：直男绝对顶不住
+[2026-04-23 19:13:57] [INFO] news parsed: 王菲：我这个人最怕的就是做作 我受不了 大家肯定也受不了 => cover=1, contentLen=1057, textLen=339, imgCount=1
+[2026-04-23 19:13:57] [INFO] news skipped(not game related): 王菲：我这个人最怕的就是做作 我受不了 大家肯定也受不了
+[2026-04-23 19:13:57] [INFO] news parsed: 只为和“男友”贴贴！狗狗“离家出走”走红网络 => cover=1, contentLen=2922, textLen=566, imgCount=6
+[2026-04-23 19:13:57] [INFO] news skipped(not game related): 只为和“男友”贴贴！狗狗“离家出走”走红网络
+[2026-04-23 19:13:57] [INFO] news parsed: 网传《披荆斩棘6》拟邀何润东 翻红后综艺价值飙升 => cover=1, contentLen=1587, textLen=240, imgCount=3
+[2026-04-23 19:13:57] [OK] news repaired: id=2047196584969658369, title=网传《披荆斩棘6》拟邀何润东 翻红后综艺价值飙升
+[2026-04-23 19:13:58] [INFO] news parsed: 东鹏特饮“0糖”竟是商标 多品牌同类申请遭驳回 => cover=1, contentLen=2087, textLen=744, imgCount=3
+[2026-04-23 19:13:58] [OK] news repaired: id=2047196587339440129, title=东鹏特饮“0糖”竟是商标 多品牌同类申请遭驳回
+[2026-04-23 19:13:58] [INFO] news parsed: 新共享单车10元半小时！正式迎来自动变速时代 => cover=1, contentLen=1433, textLen=397, imgCount=2
+[2026-04-23 19:13:58] [INFO] news skipped(not game related): 新共享单车10元半小时！正式迎来自动变速时代
+[2026-04-23 19:13:58] [INFO] news parsed: 大爷开MPV强闯挂壁公路被刮成裸车：后视镜刮掉、轮胎也爆了 => cover=1, contentLen=1593, textLen=524, imgCount=2
+[2026-04-23 19:13:58] [INFO] news skipped(not game related): 大爷开MPV强闯挂壁公路被刮成裸车：后视镜刮掉、轮胎也爆了
+[2026-04-23 19:13:58] [INFO] news parsed: 身价超15000亿却很会省！顶级富豪绝不把钱浪费在这5件事 => cover=1, contentLen=1336, textLen=577, imgCount=1
+[2026-04-23 19:13:58] [INFO] news skipped(not game related): 身价超15000亿却很会省！顶级富豪绝不把钱浪费在这5件事
+[2026-04-23 19:13:59] [INFO] news parsed: 茶颜悦色落地深圳 代购价炒至88元一杯！品牌回应 => cover=1, contentLen=2325, textLen=954, imgCount=3
+[2026-04-23 19:13:59] [INFO] news skipped(not game related): 茶颜悦色落地深圳 代购价炒至88元一杯！品牌回应
+[2026-04-23 19:13:59] [INFO] news parsed: 星光变卡戴珊？《黑袍》两大女神晒合照:还是喜美子润 => cover=1, contentLen=1425, textLen=102, imgCount=3
+[2026-04-23 19:13:59] [OK] news repaired: id=2047196594759163906, title=星光变卡戴珊？《黑袍》两大女神晒合照:还是喜美子润
+[2026-04-23 19:13:59] [INFO] news parsed: 人类肢体或能再生？科学家发现肢体再生关键基因 => cover=1, contentLen=2182, textLen=1368, imgCount=1
+[2026-04-23 19:13:59] [INFO] news skipped(not game related): 人类肢体或能再生？科学家发现肢体再生关键基因
+[2026-04-23 19:13:59] [INFO] news parsed: 费翔拒绝把脸授权给AI：我比较古板传统 就拒绝了 => cover=1, contentLen=1558, textLen=540, imgCount=2
+[2026-04-23 19:13:59] [INFO] news skipped(not game related): 费翔拒绝把脸授权给AI：我比较古板传统 就拒绝了
+[2026-04-23 19:14:00] [INFO] news parsed: 老詹又一次创造历史！最新单场数据超越贾巴尔 => cover=1, contentLen=932, textLen=238, imgCount=1
+[2026-04-23 19:14:00] [INFO] news skipped(not game related): 老詹又一次创造历史！最新单场数据超越贾巴尔
+[2026-04-23 19:14:00] [INFO] END cn content sync, gameInserted=0, articleInserted=0, newsInserted=19, newsUpdated=4, skipped=37, failed=0
+[2026-04-23 19:14:00] [INFO] log file: C:\baidunetdiskdownload\springboot游戏分享网站\springboot49c2c\scripts\logs\cn-content-sync-20260423-191339.log
